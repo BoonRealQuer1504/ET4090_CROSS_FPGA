@@ -1,0 +1,23 @@
+# Quartus generated files
+**/db/
+**/incremental_db/
+**/output_files/
+*.qws
+*.bak
+*.sof
+*.pof
+*.jdi
+
+# ModelSim generated files
+**/work/
+*.wlf
+transcript
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local reference PDFs
+references/*.pdf
