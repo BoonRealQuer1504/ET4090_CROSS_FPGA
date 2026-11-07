@@ -1,0 +1,14 @@
+# Supplied ModelSim transcript excerpts — 2026-11-07
+# First run (valid-domain tests only)
+run -all
+# PASS: 78549 ALU tests verified.
+# ** Note: $finish    : tb/arithmetic/tb_cross_arithmetic_unit.v(118)
+#    Time: 78549 ns  Iteration: 0  Instance: /tb_cross_arithmetic_unit
+# 1
+# Break in Module tb_cross_arithmetic_unit at tb/arithmetic/tb_cross_arithmetic_unit.v line 118
+
+# Second run (with five invalid-input cases)
+run -all
+# PASS: 78554 ALU tests verified.
+# ** Note: $finish    : tb/arithmetic/tb_cross_arithmetic_unit.v(151)
+#    Time: 78554 ns  Iteration: 0  Instance: /tb_cross_arithmetic_unit
