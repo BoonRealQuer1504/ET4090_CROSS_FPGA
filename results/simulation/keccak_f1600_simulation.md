@@ -2,74 +2,65 @@
 
 ## 1. Hardware and Tools
 
-- Target: Cyclone IV E EP4CE115F29C7
+- Target FPGA: Cyclone IV E EP4CE115F29C7
 - HDL: Verilog-2001
-- Simulator: ModelSim Intel FPGA 10.5b
+- Simulator: ModelSim Intel FPGA Starter Edition 10.5b
+- Architecture: iterative, one round per clock
 
 ## 2. Design Under Test
 
-- cross_keccak_round.v
-- cross_keccak_f1600.v
+- rtl/keccak/cross_keccak_round.v
+- rtl/keccak/cross_keccak_f1600.v
+- tb/keccak/tb_cross_keccak_f1600.v
 
-Architecture:
-- 1600-bit state
-- 25 lanes, 64 bits each
-- 24 rounds
-- One round per clock
-- Start / Busy / Done interface
+The permutation contains 25 lanes of 64 bits
+and performs 24 rounds.
 
-## 3. Verification Method
+## 3. Software Reference
 
-Independent Python reference:
-scripts/gen_keccak_vectors.py
+- scripts/gen_keccak_vectors.py
+- Four SHAKE128/SHAKE256 known-answer tests: PASS
+- Zero-state first-lane check: PASS
 
-Reference cross-check:
-- SHAKE128 empty message
-- SHAKE128 "abc"
-- SHAKE256 empty message
-- SHAKE256 "abc"
+## 4. ModelSim Results
 
-All SHAKE references must match Python hashlib.
+| Test | Result |
+|---|---|
+| Round 0, vector 0 | PASS |
+| Round 0, vector 1 | PASS |
+| Round 0, vector 2 | PASS |
+| Full permutation, vector 0 | PASS |
+| Full permutation, vector 1 | PASS |
+| Full permutation, vector 2 | PASS |
+| 24 processing cycles per permutation | PASS |
 
-## 4. Simulation Tests
+Simulation completed at 796 ns.
+No mismatches reported.
 
-| Test | Description | Status |
-|---|---|---|
-| K01 | Zero state, round 0 | PENDING |
-| K02 | Bit-0 state, round 0 | PENDING |
-| K03 | Pattern state, round 0 | PENDING |
-| K04 | Zero state, 24 rounds | PENDING |
-| K05 | Bit-0 state, 24 rounds | PENDING |
-| K06 | Pattern state, 24 rounds | PENDING |
-| K07 | Busy / Done / 24 clocks | PENDING |
+## 5. Waveform
 
-## 5. Waveform Evidence
+Observed signals:
+- clk, rst_n, start
+- busy, done, round_idx
+- state_reg, next_state
+- state_in, state_out
 
-Required signals:
-- clk
-- rst_n
-- start
-- busy
-- done
-- round_idx
-- state_reg
-- state_out
+## 6. Conclusion
 
-Screenshot: NOT YET CAPTURED
+P3.2 functional simulation: PASS.
 
-## 6. Current Result
-
-RTL simulation: PENDING
+Git commit: 6c7305f
 
 ## 7. Limitations
 
-- SHAKE absorb/padding/squeeze not yet integrated.
-- No Quartus synthesis results yet.
-- No physical DE2-115 hardware verification.
-- Further boundary and randomized tests required.
+- Only three initial states were checked.
+- Only round 0 was individually compared.
+- Reset during processing was not yet tested.
+- No FPGA synthesis or timing results yet.
+- SHAKE absorb/squeeze not implemented yet.
 
 ## 8. References
-
-- NIST FIPS 202, Section 3.
+- Keccak Team / XKCP reference implementation.
+EOFIST FIPS 202, Section 3.
 - CROSS paper 2025-1161.pdf, Section 3.4.
-- Keccak Team Specifications Summary.
+- Keccak Team / XKCP reference implementation.

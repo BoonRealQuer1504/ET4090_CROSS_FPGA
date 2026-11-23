@@ -1,0 +1,17 @@
+# PASS: vector 0, 24 round states
+# PASS: vector 1, 24 round states
+# PASS: vector 2, 24 round states
+# PASS: vector 3, 24 round states
+# PASS: vector 4, 24 round states
+# PASS: vector 5, 24 round states
+# PASS: reset during processing
+# PASS: vector 0, 24 round states
+# PASS: 168 intermediate state checks
+# PASS: busy-start ignored, reset recovery, done pulse
+# PASS: Keccak regression completed
+# ** Note: $finish    : tb/keccak/tb_cross_keccak_regression.v(242)
+#    Time: 1916 ns  Iteration: 0  Instance: /tb_cross_keccak_regression
+# 1
+# Break in Module tb_cross_keccak_regression at tb/keccak/tb_cross_keccak_regression.v line 242
+# 0 ps
+# 2011800 ps
