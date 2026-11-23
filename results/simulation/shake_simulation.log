@@ -1,0 +1,20 @@
+# PASS: SHAKE case 0, mode=0, in=0, out=32
+# PASS: SHAKE case 1, mode=1, in=0, out=32
+# PASS: SHAKE case 2, mode=0, in=3, out=32
+# PASS: SHAKE case 3, mode=1, in=3, out=32
+# PASS: SHAKE case 4, mode=0, in=167, out=180
+# PASS: SHAKE case 5, mode=0, in=168, out=180
+# PASS: SHAKE case 6, mode=0, in=169, out=8
+# PASS: SHAKE case 7, mode=1, in=135, out=150
+# PASS: SHAKE case 8, mode=1, in=136, out=150
+# PASS: SHAKE case 9, mode=1, in=137, out=8
+# PASS: SHAKE case 10, mode=0, in=0, out=0
+# PASS: all 11 SHAKE test cases verified.
+# ** Note: $finish    : tb/keccak/tb_cross_shake.v(214)
+#    Time: 22720 ns  Iteration: 1  Instance: /tb_cross_shake
+# 1
+# Break in Module tb_cross_shake at tb/keccak/tb_cross_shake.v line 214
+# 0 ps
+# 23856 ns
+wave zoom full 
+# {0 ps} {23856 ns}

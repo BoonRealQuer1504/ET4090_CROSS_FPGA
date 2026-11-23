@@ -21,3 +21,10 @@ Thumbs.db
 
 # Local reference PDFs
 references/*.pdf
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Temporary debug backups
+*.before_fix
