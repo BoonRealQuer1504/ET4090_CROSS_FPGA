@@ -21,29 +21,29 @@
 
 | Test | Expected | Actual |
 |---|---|---|
-| SHAKE128 GF(7) | 32 samples | PENDING |
-| SHAKE128 GF(127) | 32 samples | PENDING |
-| SHAKE128 GF(509) | 32 samples | PENDING |
-| SHAKE256 GF(7) | 32 samples | PENDING |
-| SHAKE256 GF(127) | 32 samples | PENDING |
-| SHAKE256 GF(509) | 32 samples | PENDING |
-| Byte budget exhaustion | Error | PENDING |
-| Zero samples | Done | PENDING |
-| Invalid field | Error | PENDING |
-| Zero byte budget | Error | PENDING |
-| Restart after error | 32 samples | PENDING |
-| FIFO full | Exercised | PENDING |
-| SHAKE backpressure | Exercised | PENDING |
-| Sample stability | PASS | PENDING |
-| Total comparisons | 224/224 | PENDING |
+| SHAKE128 GF(7) | 32 samples | PASS |
+| SHAKE128 GF(127) | 32 samples | PASS |
+| SHAKE128 GF(509) | 32 samples | PASS |
+| SHAKE256 GF(7) | 32 samples | PASS |
+| SHAKE256 GF(127) | 32 samples | PASS |
+| SHAKE256 GF(509) | 32 samples | PASS |
+| Byte budget exhaustion | Error | PASS |
+| Zero samples | Done | PASS |
+| Invalid field | Error | PASS |
+| Zero byte budget | Error | PASS |
+| Restart after error | 32 samples | PASS |
+| FIFO full | Exercised | PASS |
+| SHAKE backpressure | Exercised | PASS |
+| Sample stability | PASS | PASS |
+| Total comparisons | 224/224 | PASS |
 
 ## 4. Performance Observations
 
-- Simulation time: PENDING
-- FIFO full cycles: PENDING
-- SHAKE stall cycles: PENDING
-- Quartus resource utilization: NOT MEASURED
-- FPGA maximum frequency: NOT MEASURED
+- Simulation time: 32310 ns
+- FIFO full cycles: 1352
+- SHAKE stall cycles: 1345
+- Quartus resource utilization: 10426 fitted LEs
+- Post-fit TimeQuest Fmax: 64.46 MHz
 
 ## 5. Evidence
 
@@ -59,7 +59,7 @@
 - No complete CROSS domain separation.
 - No official parameter-specific randomness budgets.
 - No complete CROSS reference compatibility test.
-- No Quartus synthesis or board validation yet.
+- Quartus evaluation completed; board validation pending.
 
 ## 7. Reference
 
@@ -71,4 +71,4 @@ Appendix A.1.
 
 ## 8. Conclusion
 
-P3.6 functional simulation status: PENDING.
+P3.6 functional simulation status: PASS.

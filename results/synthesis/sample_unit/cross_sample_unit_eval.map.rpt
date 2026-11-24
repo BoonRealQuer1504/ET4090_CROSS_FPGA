@@ -1,0 +1,856 @@
+Analysis & Synthesis report for cross_sample_unit_eval
+Tue Nov 24 15:28:56 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Analysis & Synthesis RAM Summary
+  9. State Machine - |cross_sample_unit|state
+ 10. State Machine - |cross_sample_unit|cross_rejection_sampler:u_sampler|state
+ 11. State Machine - |cross_sample_unit|cross_shake:u_shake|perm_purpose
+ 12. State Machine - |cross_sample_unit|cross_shake:u_shake|phase
+ 13. Registers Removed During Synthesis
+ 14. General Register Statistics
+ 15. Registers Added for RAM Pass-Through Logic
+ 16. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 17. Source assignments for cross_fifo:u_fifo|altsyncram:mem_rtl_0|altsyncram_u9c1:auto_generated
+ 18. Parameter Settings for Inferred Entity Instance: cross_fifo:u_fifo|altsyncram:mem_rtl_0
+ 19. altsyncram Parameter Settings by Entity Instance
+ 20. Port Connectivity Checks: "cross_rejection_sampler:u_sampler"
+ 21. Port Connectivity Checks: "cross_fifo:u_fifo"
+ 22. Port Connectivity Checks: "cross_shake:u_shake|cross_keccak_f1600:u_keccak"
+ 23. Port Connectivity Checks: "cross_shake:u_shake"
+ 24. Post-Synthesis Netlist Statistics for Top Partition
+ 25. Elapsed Time Per Partition
+ 26. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++------------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Tue Nov 24 15:28:56 2026       ;
+; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Revision Name                      ; cross_sample_unit_eval                      ;
+; Top-level Entity Name              ; cross_sample_unit                           ;
+; Family                             ; Cyclone IV E                                ;
+; Total logic elements               ; 10,394                                      ;
+;     Total combinational functions  ; 10,324                                      ;
+;     Dedicated logic registers      ; 5,034                                       ;
+; Total registers                    ; 5034                                        ;
+; Total pins                         ; 94                                          ;
+; Total virtual pins                 ; 0                                           ;
+; Total memory bits                  ; 128                                         ;
+; Embedded Multiplier 9-bit elements ; 0                                           ;
+; Total PLLs                         ; 0                                           ;
++------------------------------------+---------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                                  ;
++------------------------------------------------------------------+--------------------+------------------------+
+; Option                                                           ; Setting            ; Default Value          ;
++------------------------------------------------------------------+--------------------+------------------------+
+; Device                                                           ; EP4CE115F29C7      ;                        ;
+; Top-level entity name                                            ; cross_sample_unit  ; cross_sample_unit_eval ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V              ;
+; Maximum processors allowed for parallel compilation              ; 4                  ;                        ;
+; Use smart compilation                                            ; Off                ; Off                    ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                     ;
+; Enable compact report table                                      ; Off                ; Off                    ;
+; Restructure Multiplexers                                         ; Auto               ; Auto                   ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                    ;
+; Preserve fewer node names                                        ; On                 ; On                     ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable                 ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001           ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993              ;
+; State Machine Processing                                         ; Auto               ; Auto                   ;
+; Safe State Machine                                               ; Off                ; Off                    ;
+; Extract Verilog State Machines                                   ; On                 ; On                     ;
+; Extract VHDL State Machines                                      ; On                 ; On                     ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                    ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000                   ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                    ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                     ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                     ;
+; Parallel Synthesis                                               ; On                 ; On                     ;
+; DSP Block Balancing                                              ; Auto               ; Auto                   ;
+; NOT Gate Push-Back                                               ; On                 ; On                     ;
+; Power-Up Don't Care                                              ; On                 ; On                     ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                    ;
+; Remove Duplicate Registers                                       ; On                 ; On                     ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                    ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                    ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                    ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                    ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                    ;
+; Ignore SOFT Buffers                                              ; On                 ; On                     ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                    ;
+; Optimization Technique                                           ; Balanced           ; Balanced               ;
+; Carry Chain Length                                               ; 70                 ; 70                     ;
+; Auto Carry Chains                                                ; On                 ; On                     ;
+; Auto Open-Drain Pins                                             ; On                 ; On                     ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                    ;
+; Auto ROM Replacement                                             ; On                 ; On                     ;
+; Auto RAM Replacement                                             ; On                 ; On                     ;
+; Auto DSP Block Replacement                                       ; On                 ; On                     ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto                   ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto                   ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                     ;
+; Strict RAM Replacement                                           ; Off                ; Off                    ;
+; Allow Synchronous Control Signals                                ; On                 ; On                     ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                    ;
+; Auto RAM Block Balancing                                         ; On                 ; On                     ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                    ;
+; Auto Resource Sharing                                            ; Off                ; Off                    ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                    ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                    ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                    ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                     ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                    ;
+; Timing-Driven Synthesis                                          ; On                 ; On                     ;
+; Report Parameter Settings                                        ; On                 ; On                     ;
+; Report Source Assignments                                        ; On                 ; On                     ;
+; Report Connectivity Checks                                       ; On                 ; On                     ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                    ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                      ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation     ;
+; HDL message level                                                ; Level2             ; Level2                 ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                    ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000                   ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000                   ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                    ;
+; Clock MUX Protection                                             ; On                 ; On                     ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                    ;
+; Block Design Naming                                              ; Auto               ; Auto                   ;
+; SDC constraint protection                                        ; Off                ; Off                    ;
+; Synthesis Effort                                                 ; Auto               ; Auto                   ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                     ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                    ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium                 ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto                   ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                     ;
++------------------------------------------------------------------+--------------------+------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.01        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.6%      ;
+;     Processor 3            ;   0.3%      ;
+;     Processor 4            ;   0.2%      ;
++----------------------------+-------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                 ;
++-------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path                ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                                              ; Library ;
++-------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------+---------+
+; ../../../rtl/keccak/cross_keccak_round.v        ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_keccak_round.v                                ;         ;
+; ../../../rtl/keccak/cross_keccak_f1600.v        ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_keccak_f1600.v                                ;         ;
+; ../../../rtl/keccak/cross_shake.v               ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_shake.v                                       ;         ;
+; ../../../rtl/common/cross_fifo.v                ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/common/cross_fifo.v                                        ;         ;
+; ../../../rtl/sampling/cross_rejection_sampler.v ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_rejection_sampler.v                         ;         ;
+; ../../../rtl/sampling/cross_sample_unit.v       ; yes             ; User Verilog HDL File        ; C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v                               ;         ;
+; altsyncram.tdf                                  ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altsyncram.tdf                     ;         ;
+; stratix_ram_block.inc                           ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/stratix_ram_block.inc              ;         ;
+; lpm_mux.inc                                     ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/lpm_mux.inc                        ;         ;
+; lpm_decode.inc                                  ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/lpm_decode.inc                     ;         ;
+; aglobal181.inc                                  ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/aglobal181.inc                     ;         ;
+; a_rdenreg.inc                                   ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/a_rdenreg.inc                      ;         ;
+; altrom.inc                                      ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altrom.inc                         ;         ;
+; altram.inc                                      ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altram.inc                         ;         ;
+; altdpram.inc                                    ; yes             ; Megafunction                 ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altdpram.inc                       ;         ;
+; db/altsyncram_u9c1.tdf                          ; yes             ; Auto-Generated Megafunction  ; C:/FPGA/cross-fpga-de2-115/quartus/sampling/cross_sample_unit_eval/db/altsyncram_u9c1.tdf ;         ;
++-------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 10,394    ;
+;                                             ;           ;
+; Total combinational functions               ; 10324     ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 5514      ;
+;     -- 3 input functions                    ; 3229      ;
+;     -- <=2 input functions                  ; 1581      ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 10238     ;
+;     -- arithmetic mode                      ; 86        ;
+;                                             ;           ;
+; Total registers                             ; 5034      ;
+;     -- Dedicated logic registers            ; 5034      ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; I/O pins                                    ; 94        ;
+; Total memory bits                           ; 128       ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; clk~input ;
+; Maximum fan-out                             ; 5042      ;
+; Total fan-out                               ; 55110     ;
+; Average fan-out                             ; 3.54      ;
++---------------------------------------------+-----------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                           ;
++-------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-----------------------------------------------------------------------------------------------+-------------------------+--------------+
+; Compilation Hierarchy Node                ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                           ; Entity Name             ; Library Name ;
++-------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-----------------------------------------------------------------------------------------------+-------------------------+--------------+
+; |cross_sample_unit                        ; 10324 (38)          ; 5034 (60)                 ; 128         ; 0            ; 0       ; 0         ; 94   ; 0            ; |cross_sample_unit                                                                            ; cross_sample_unit       ; work         ;
+;    |cross_fifo:u_fifo|                    ; 44 (44)             ; 39 (39)                   ; 128         ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_fifo:u_fifo                                                          ; cross_fifo              ; work         ;
+;       |altsyncram:mem_rtl_0|              ; 0 (0)               ; 0 (0)                     ; 128         ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_fifo:u_fifo|altsyncram:mem_rtl_0                                     ; altsyncram              ; work         ;
+;          |altsyncram_u9c1:auto_generated| ; 0 (0)               ; 0 (0)                     ; 128         ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_fifo:u_fifo|altsyncram:mem_rtl_0|altsyncram_u9c1:auto_generated      ; altsyncram_u9c1         ; work         ;
+;    |cross_rejection_sampler:u_sampler|    ; 190 (190)           ; 70 (70)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_rejection_sampler:u_sampler                                          ; cross_rejection_sampler ; work         ;
+;    |cross_shake:u_shake|                  ; 10052 (4904)        ; 4865 (1658)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_shake:u_shake                                                        ; cross_shake             ; work         ;
+;       |cross_keccak_f1600:u_keccak|       ; 5148 (1609)         ; 3207 (3207)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_shake:u_shake|cross_keccak_f1600:u_keccak                            ; cross_keccak_f1600      ; work         ;
+;          |cross_keccak_round:u_round|     ; 3539 (3539)         ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cross_sample_unit|cross_shake:u_shake|cross_keccak_f1600:u_keccak|cross_keccak_round:u_round ; cross_keccak_round      ; work         ;
++-------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-----------------------------------------------------------------------------------------------+-------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis RAM Summary                                                                                                                                                     ;
++----------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+; Name                                                                             ; Type ; Mode             ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size ; MIF  ;
++----------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+; cross_fifo:u_fifo|altsyncram:mem_rtl_0|altsyncram_u9c1:auto_generated|ALTSYNCRAM ; AUTO ; Simple Dual Port ; 16           ; 8            ; 16           ; 8            ; 128  ; None ;
++----------------------------------------------------------------------------------+------+------------------+--------------+--------------+--------------+--------------+------+------+
+
+
+Encoding Type:  One-Hot
++----------------------------------------------------------------------------------+
+; State Machine - |cross_sample_unit|state                                         ;
++--------------+-------------+-----------+--------------+------------+-------------+
+; Name         ; state.DRAIN ; state.RUN ; state.LAUNCH ; state.IDLE ; state.ABORT ;
++--------------+-------------+-----------+--------------+------------+-------------+
+; state.IDLE   ; 0           ; 0         ; 0            ; 0          ; 0           ;
+; state.LAUNCH ; 0           ; 0         ; 1            ; 1          ; 0           ;
+; state.RUN    ; 0           ; 1         ; 0            ; 1          ; 0           ;
+; state.DRAIN  ; 1           ; 0         ; 0            ; 1          ; 0           ;
+; state.ABORT  ; 0           ; 0         ; 0            ; 1          ; 1           ;
++--------------+-------------+-----------+--------------+------------+-------------+
+
+
+Encoding Type:  One-Hot
++---------------------------------------------------------------------------------+
+; State Machine - |cross_sample_unit|cross_rejection_sampler:u_sampler|state      ;
++----------------+---------------+----------------+---------------+---------------+
+; Name           ; state.ST_SEND ; state.ST_CHECK ; state.ST_FILL ; state.ST_IDLE ;
++----------------+---------------+----------------+---------------+---------------+
+; state.ST_IDLE  ; 0             ; 0              ; 0             ; 0             ;
+; state.ST_FILL  ; 0             ; 0              ; 1             ; 1             ;
+; state.ST_CHECK ; 0             ; 1              ; 0             ; 1             ;
+; state.ST_SEND  ; 1             ; 0              ; 0             ; 1             ;
++----------------+---------------+----------------+---------------+---------------+
+
+
+Encoding Type:  One-Hot
++------------------------------------------------------------------------------------------------+
+; State Machine - |cross_sample_unit|cross_shake:u_shake|perm_purpose                            ;
++------------------------+-----------------------+------------------------+----------------------+
+; Name                   ; perm_purpose.P_ABSORB ; perm_purpose.P_SQUEEZE ; perm_purpose.P_FINAL ;
++------------------------+-----------------------+------------------------+----------------------+
+; perm_purpose.P_ABSORB  ; 0                     ; 0                      ; 0                    ;
+; perm_purpose.P_FINAL   ; 1                     ; 0                      ; 1                    ;
+; perm_purpose.P_SQUEEZE ; 1                     ; 1                      ; 0                    ;
++------------------------+-----------------------+------------------------+----------------------+
+
+
+Encoding Type:  One-Hot
++------------------------------------------------------------------------------------------------------------------+
+; State Machine - |cross_sample_unit|cross_shake:u_shake|phase                                                     ;
++-----------------+-----------------+---------------+----------------+-------------+----------------+--------------+
+; Name            ; phase.S_SQUEEZE ; phase.S_KWAIT ; phase.S_KSTART ; phase.S_PAD ; phase.S_ABSORB ; phase.S_IDLE ;
++-----------------+-----------------+---------------+----------------+-------------+----------------+--------------+
+; phase.S_IDLE    ; 0               ; 0             ; 0              ; 0           ; 0              ; 0            ;
+; phase.S_ABSORB  ; 0               ; 0             ; 0              ; 0           ; 1              ; 1            ;
+; phase.S_PAD     ; 0               ; 0             ; 0              ; 1           ; 0              ; 1            ;
+; phase.S_KSTART  ; 0               ; 0             ; 1              ; 0           ; 0              ; 1            ;
+; phase.S_KWAIT   ; 0               ; 1             ; 0              ; 0           ; 0              ; 1            ;
+; phase.S_SQUEEZE ; 1               ; 0             ; 0              ; 0           ; 0              ; 1            ;
++-----------------+-----------------+---------------+----------------+-------------+----------------+--------------+
+
+
++-----------------------------------------------------------------+
+; Registers Removed During Synthesis                              ;
++--------------------------------------------+--------------------+
+; Register name                              ; Reason for Removal ;
++--------------------------------------------+--------------------+
+; state~4                                    ; Lost fanout        ;
+; state~5                                    ; Lost fanout        ;
+; cross_rejection_sampler:u_sampler|state~5  ; Lost fanout        ;
+; cross_rejection_sampler:u_sampler|state~6  ; Lost fanout        ;
+; cross_shake:u_shake|phase~6                ; Lost fanout        ;
+; cross_shake:u_shake|phase~7                ; Lost fanout        ;
+; cross_shake:u_shake|phase~8                ; Lost fanout        ;
+; cross_shake:u_shake|perm_purpose.P_SQUEEZE ; Lost fanout        ;
+; Total Number of Removed Registers = 8      ;                    ;
++--------------------------------------------+--------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 5034  ;
+; Number of registers using Synchronous Clear  ; 44    ;
+; Number of registers using Synchronous Load   ; 48    ;
+; Number of registers using Asynchronous Clear ; 5013  ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 4781  ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++----------------------------------------------------------------------+
+; Registers Added for RAM Pass-Through Logic                           ;
++----------------------------------------+-----------------------------+
+; Register Name                          ; RAM Name                    ;
++----------------------------------------+-----------------------------+
+; cross_fifo:u_fifo|mem_rtl_0_bypass[0]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[1]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[2]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[3]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[4]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[5]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[6]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[7]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[8]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[9]  ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[10] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[11] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[12] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[13] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[14] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[15] ; cross_fifo:u_fifo|mem_rtl_0 ;
+; cross_fifo:u_fifo|mem_rtl_0_bypass[16] ; cross_fifo:u_fifo|mem_rtl_0 ;
++----------------------------------------+-----------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                  ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                        ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------+
+; 3:1                ; 1600 bits ; 3200 LEs      ; 1600 LEs             ; 1600 LEs               ; Yes        ; |cross_sample_unit|cross_shake:u_shake|cross_keccak_f1600:u_keccak|state_reg[115] ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |cross_sample_unit|cross_fifo:u_fifo|wr_ptr[3]                                    ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |cross_sample_unit|cross_fifo:u_fifo|count[0]                                     ;
+; 4:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |cross_sample_unit|cross_shake:u_shake|cross_keccak_f1600:u_keccak|round_idx[3]   ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|samples_remaining[4]         ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|msg_remaining[14]                          ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|out_remaining[8]                           ;
+; 5:1                ; 9 bits    ; 27 LEs        ; 9 LEs                ; 18 LEs                 ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|sample_data[0]               ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|rejected_count[15]           ;
+; 5:1                ; 3 bits    ; 9 LEs         ; 3 LEs                ; 6 LEs                  ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|buffered_bits[2]             ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 8 LEs                ; 24 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|absorb_pos[7]                              ;
+; 7:1                ; 7 bits    ; 28 LEs        ; 14 LEs               ; 14 LEs                 ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|bit_buffer[8]                ;
+; 7:1                ; 2 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|buffered_bits[3]             ;
+; 8:1                ; 3 bits    ; 15 LEs        ; 6 LEs                ; 9 LEs                  ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|bit_buffer[4]                ;
+; 8:1                ; 8 bits    ; 40 LEs        ; 8 LEs                ; 32 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|squeeze_pos[7]                             ;
+; 9:1                ; 4 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |cross_sample_unit|cross_rejection_sampler:u_sampler|bit_buffer[0]                ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[13]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[17]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[29]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[38]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[46]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[50]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[59]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[70]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[72]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[80]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[88]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[96]                           ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[104]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[112]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[120]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[128]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[136]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[144]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[152]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[160]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[168]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[176]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[189]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[195]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[200]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[208]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[216]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[224]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[232]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[240]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[248]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[256]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[264]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[272]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[280]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[288]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[296]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[304]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[318]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[324]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[328]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[339]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[348]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[352]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[364]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[368]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[381]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[385]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[393]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[406]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[411]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[419]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[427]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[435]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[443]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[451]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[459]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[470]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[477]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[485]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[491]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[499]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[507]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[515]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[523]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[532]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[542]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[548]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[558]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[564]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[572]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[580]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[590]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[592]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[602]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[613]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[619]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[628]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[636]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[640]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[652]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[657]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[665]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[673]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[682]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[692]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[700]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[709]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[717]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[725]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[733]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[741]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[744]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[752]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[760]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[768]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[776]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[784]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[794]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[806]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[809]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[820]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[825]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[834]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[844]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[850]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[858]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[865]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[878]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[883]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[892]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[898]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[910]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[916]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[926]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[929]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[939]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[947]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[955]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[963]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[968]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[981]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[988]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[995]                          ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1000]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1011]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1022]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1028]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1038]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1041]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1052]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1056]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1068]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1074]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1089]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1101]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1107]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1116]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1125]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1128]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1142]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1144]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1152]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1166]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1171]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1176]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1185]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1196]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1204]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1209]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1222]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1224]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1238]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1245]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1249]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1259]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1268]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1277]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1282]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1290]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1301]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1309]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1317]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1325]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1331]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1344]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1357]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1360]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1371]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1382]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1387]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1398]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1405]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1414]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1422]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1430]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1438]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1442]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1451]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1461]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1468]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1478]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1484]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1494]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1502]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1506]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1516]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1521]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1529]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1537]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1549]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1553]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1566]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1574]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1576]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1585]                         ;
+; 10:1               ; 7 bits    ; 42 LEs        ; 14 LEs               ; 28 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1596]                         ;
+; 10:1               ; 6 bits    ; 36 LEs        ; 12 LEs               ; 24 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1]                            ;
+; 11:1               ; 7 bits    ; 49 LEs        ; 14 LEs               ; 35 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1083]                         ;
+; 11:1               ; 7 bits    ; 49 LEs        ; 14 LEs               ; 35 LEs                 ; Yes        ; |cross_sample_unit|cross_shake:u_shake|sponge_state[1338]                         ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |cross_sample_unit|cross_fifo:u_fifo|rd_ptr                                       ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |cross_sample_unit|cross_rejection_sampler:u_sampler|ShiftLeft0                   ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |cross_sample_unit|cross_rejection_sampler:u_sampler|ShiftLeft0                   ;
+; 4:1                ; 3 bits    ; 6 LEs         ; 6 LEs                ; 0 LEs                  ; No         ; |cross_sample_unit|cross_rejection_sampler:u_sampler|ShiftLeft0                   ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |cross_sample_unit|cross_fifo:u_fifo|rd_data[7]                                   ;
+; 6:1                ; 3 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; No         ; |cross_sample_unit|cross_shake:u_shake|Selector8044                               ;
+; 8:1                ; 3 bits    ; 15 LEs        ; 12 LEs               ; 3 LEs                  ; No         ; |cross_sample_unit|Selector4                                                      ;
+; 256:1              ; 8 bits    ; 1360 LEs      ; 1072 LEs             ; 288 LEs                ; No         ; |cross_sample_unit|cross_shake:u_shake|Mux13                                      ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 8 LEs                ; 4 LEs                  ; No         ; |cross_sample_unit|Selector5                                                      ;
+; 257:1              ; 8 bits    ; 1368 LEs      ; 1072 LEs             ; 296 LEs                ; No         ; |cross_sample_unit|cross_shake:u_shake|out_data[7]                                ;
+; 14:1               ; 2 bits    ; 18 LEs        ; 10 LEs               ; 8 LEs                  ; No         ; |cross_sample_unit|cross_shake:u_shake|Selector8040                               ;
+; 14:1               ; 2 bits    ; 18 LEs        ; 8 LEs                ; 10 LEs                 ; No         ; |cross_sample_unit|cross_shake:u_shake|Selector8041                               ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Source assignments for cross_fifo:u_fifo|altsyncram:mem_rtl_0|altsyncram_u9c1:auto_generated ;
++---------------------------------+--------------------+------+--------------------------------+
+; Assignment                      ; Value              ; From ; To                             ;
++---------------------------------+--------------------+------+--------------------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                              ;
++---------------------------------+--------------------+------+--------------------------------+
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: cross_fifo:u_fifo|altsyncram:mem_rtl_0 ;
++------------------------------------+----------------------+-----------------------------+
+; Parameter Name                     ; Value                ; Type                        ;
++------------------------------------+----------------------+-----------------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped                     ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY                  ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY                ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE                ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE              ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped                     ;
+; OPERATION_MODE                     ; DUAL_PORT            ; Untyped                     ;
+; WIDTH_A                            ; 8                    ; Untyped                     ;
+; WIDTHAD_A                          ; 4                    ; Untyped                     ;
+; NUMWORDS_A                         ; 16                   ; Untyped                     ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped                     ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped                     ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped                     ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped                     ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped                     ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped                     ;
+; WIDTH_B                            ; 8                    ; Untyped                     ;
+; WIDTHAD_B                          ; 4                    ; Untyped                     ;
+; NUMWORDS_B                         ; 16                   ; Untyped                     ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped                     ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped                     ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped                     ;
+; ADDRESS_REG_B                      ; CLOCK0               ; Untyped                     ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped                     ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped                     ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped                     ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped                     ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped                     ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped                     ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped                     ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped                     ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Untyped                     ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped                     ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped                     ;
+; BYTE_SIZE                          ; 8                    ; Untyped                     ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped                     ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped                     ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped                     ;
+; INIT_FILE                          ; UNUSED               ; Untyped                     ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped                     ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped                     ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped                     ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped                     ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped                     ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped                     ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped                     ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped                     ;
+; ENABLE_ECC                         ; FALSE                ; Untyped                     ;
+; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped                     ;
+; WIDTH_ECCSTATUS                    ; 3                    ; Untyped                     ;
+; DEVICE_FAMILY                      ; Cyclone IV E         ; Untyped                     ;
+; CBXI_PARAMETER                     ; altsyncram_u9c1      ; Untyped                     ;
++------------------------------------+----------------------+-----------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------+
+; altsyncram Parameter Settings by Entity Instance                                   ;
++-------------------------------------------+----------------------------------------+
+; Name                                      ; Value                                  ;
++-------------------------------------------+----------------------------------------+
+; Number of entity instances                ; 1                                      ;
+; Entity Instance                           ; cross_fifo:u_fifo|altsyncram:mem_rtl_0 ;
+;     -- OPERATION_MODE                     ; DUAL_PORT                              ;
+;     -- WIDTH_A                            ; 8                                      ;
+;     -- NUMWORDS_A                         ; 16                                     ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                           ;
+;     -- WIDTH_B                            ; 8                                      ;
+;     -- NUMWORDS_B                         ; 16                                     ;
+;     -- ADDRESS_REG_B                      ; CLOCK0                                 ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                           ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                                   ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                              ;
++-------------------------------------------+----------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "cross_rejection_sampler:u_sampler"                                                  ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; busy ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "cross_fifo:u_fifo"                                                                   ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                             ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; count ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "cross_shake:u_shake|cross_keccak_f1600:u_keccak"                                         ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; Port      ; Type   ; Severity ; Details                                                                             ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; busy      ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; round_idx ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "cross_shake:u_shake"                                                                ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; busy ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 94                          ;
+; cycloneiii_ff         ; 5034                        ;
+;     CLR               ; 240                         ;
+;     ENA               ; 8                           ;
+;     ENA CLR           ; 4681                        ;
+;     ENA CLR SCLR      ; 44                          ;
+;     ENA CLR SLD       ; 48                          ;
+;     plain             ; 13                          ;
+; cycloneiii_lcell_comb ; 10324                       ;
+;     arith             ; 86                          ;
+;         2 data inputs ; 80                          ;
+;         3 data inputs ; 6                           ;
+;     normal            ; 10238                       ;
+;         1 data inputs ; 8                           ;
+;         2 data inputs ; 1493                        ;
+;         3 data inputs ; 3223                        ;
+;         4 data inputs ; 5514                        ;
+; cycloneiii_ram_block  ; 8                           ;
+;                       ;                             ;
+; Max LUT depth         ; 13.00                       ;
+; Average LUT depth     ; 5.98                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:32     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Processing started: Tue Nov 24 15:28:12 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off cross_sample_unit_eval -c cross_sample_unit_eval
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/keccak/cross_keccak_round.v
+    Info (12023): Found entity 1: cross_keccak_round File: C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_keccak_round.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/keccak/cross_keccak_f1600.v
+    Info (12023): Found entity 1: cross_keccak_f1600 File: C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_keccak_f1600.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/keccak/cross_shake.v
+    Info (12023): Found entity 1: cross_shake File: C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_shake.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/common/cross_fifo.v
+    Info (12023): Found entity 1: cross_fifo File: C:/FPGA/cross-fpga-de2-115/rtl/common/cross_fifo.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/sampling/cross_rejection_sampler.v
+    Info (12023): Found entity 1: cross_rejection_sampler File: C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_rejection_sampler.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /fpga/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v
+    Info (12023): Found entity 1: cross_sample_unit File: C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v Line: 1
+Info (12127): Elaborating entity "cross_sample_unit" for the top level hierarchy
+Info (12128): Elaborating entity "cross_shake" for hierarchy "cross_shake:u_shake" File: C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v Line: 92
+Info (12128): Elaborating entity "cross_keccak_f1600" for hierarchy "cross_shake:u_shake|cross_keccak_f1600:u_keccak" File: C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_shake.v Line: 68
+Info (12128): Elaborating entity "cross_keccak_round" for hierarchy "cross_shake:u_shake|cross_keccak_f1600:u_keccak|cross_keccak_round:u_round" File: C:/FPGA/cross-fpga-de2-115/rtl/keccak/cross_keccak_f1600.v Line: 20
+Info (12128): Elaborating entity "cross_fifo" for hierarchy "cross_fifo:u_fifo" File: C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v Line: 113
+Info (10264): Verilog HDL Case Statement information at cross_fifo.v(53): all case item expressions in this case statement are onehot File: C:/FPGA/cross-fpga-de2-115/rtl/common/cross_fifo.v Line: 53
+Info (12128): Elaborating entity "cross_rejection_sampler" for hierarchy "cross_rejection_sampler:u_sampler" File: C:/FPGA/cross-fpga-de2-115/rtl/sampling/cross_sample_unit.v Line: 137
+Warning (276020): Inferred RAM node "cross_fifo:u_fifo|mem_rtl_0" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.
+Info (19000): Inferred 1 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "cross_fifo:u_fifo|mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 4
+        Info (286033): Parameter NUMWORDS_A set to 16
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 4
+        Info (286033): Parameter NUMWORDS_B set to 16
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+Info (12130): Elaborated megafunction instantiation "cross_fifo:u_fifo|altsyncram:mem_rtl_0"
+Info (12133): Instantiated megafunction "cross_fifo:u_fifo|altsyncram:mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "4"
+    Info (12134): Parameter "NUMWORDS_A" = "16"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "4"
+    Info (12134): Parameter "NUMWORDS_B" = "16"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_u9c1.tdf
+    Info (12023): Found entity 1: altsyncram_u9c1 File: C:/FPGA/cross-fpga-de2-115/quartus/sampling/cross_sample_unit_eval/db/altsyncram_u9c1.tdf Line: 27
+Info (286030): Timing-Driven Synthesis is running
+Info (17049): 8 registers lost all their fanouts during netlist optimizations.
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 12110 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 64 input pins
+    Info (21059): Implemented 30 output pins
+    Info (21061): Implemented 12008 logic cells
+    Info (21064): Implemented 8 RAM segments
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4917 megabytes
+    Info: Processing ended: Tue Nov 24 15:28:56 2026
+    Info: Elapsed time: 00:00:44
+    Info: Total CPU time (on all processors): 00:00:50
+
+
