@@ -41,17 +41,17 @@ Rejected candidates are consumed, not reused.
 
 | Test | Expected | Actual |
 |---|---|---|
-| Forced rejection GF(7) | 12 samples, 5 rejects | PENDING |
-| Forced rejection GF(127) | 12 samples, 2 rejects | PENDING |
-| Forced rejection GF(509) | 12 samples, 1 reject | PENDING |
-| SHAKE stream GF(7) | 12 valid samples | PENDING |
-| SHAKE stream GF(127) | 12 valid samples | PENDING |
-| SHAKE stream GF(509) | 12 valid samples | PENDING |
-| Zero-sample request | PASS | PENDING |
-| Invalid field | PASS | PENDING |
-| Reset | PASS | PENDING |
-| Output backpressure | PASS | PENDING |
-| Sample comparisons | 72/72 | PENDING |
+| Forced rejection GF(7) | 12 samples, 5 rejects | PASS |
+| Forced rejection GF(127) | 12 samples, 2 rejects | PASS |
+| Forced rejection GF(509) | 12 samples, 1 reject | PASS |
+| SHAKE stream GF(7) | 12 valid samples | PASS |
+| SHAKE stream GF(127) | 12 valid samples | PASS |
+| SHAKE stream GF(509) | 12 valid samples | PASS |
+| Zero-sample request | PASS | PASS |
+| Invalid field | PASS | PASS |
+| Reset | PASS | PASS |
+| Output backpressure | PASS | PASS |
+| Sample comparisons | 72/72 | PASS |
 
 ## 5. Verification Evidence
 
@@ -61,11 +61,11 @@ results/simulation/rejection_sampling.log
 Waveform:
 results/evidence/sampling/rejection_sampling_wave.png
 
-Status: PENDING
+Status: PASS
 
 ## 6. Conclusion
 
-P3.5 functional simulation: PENDING
+P3.5 functional simulation: PASS
 
 ## 7. Limitations
 
@@ -87,3 +87,18 @@ P3.5 functional simulation: PENDING
 
 2. CROSS Specification v2.2, Sections 2.3 and 5.1.
    https://www.cross-crypto.com/CROSS_Specification_v2.2.pdf
+
+## 9. Actual Simulation Results
+
+- Simulation date: 2026-11-24
+- Compilation errors: 0
+- Compilation warnings: 0
+- Sampling comparisons: 72/72 PASS
+- Rejection counts: 5, 2, 1, 0, 0, 0
+- Zero-sample request: PASS
+- Invalid field: PASS
+- Reset: PASS
+- Output backpressure: PASS
+- Total simulation time: 3081 ns
+
+Final status: RTL SIMULATION PASS.
