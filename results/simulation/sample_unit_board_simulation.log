@@ -1,0 +1,108 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/common/cross_fifo.v 
+# -- Compiling module cross_fifo
+# 
+# Top level modules:
+# 	cross_fifo
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/sampling/cross_rejection_sampler.v 
+# -- Compiling module cross_rejection_sampler
+# 
+# Top level modules:
+# 	cross_rejection_sampler
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/sampling/cross_sample_unit.v 
+# -- Compiling module cross_sample_unit
+# 
+# Top level modules:
+# 	cross_sample_unit
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/board/cross_sample_test_rom.v 
+# -- Compiling module cross_sample_test_rom
+# 
+# Top level modules:
+# 	cross_sample_test_rom
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 rtl/board/cross_sample_unit_board_top.v 
+# -- Compiling module cross_sample_unit_board_top
+# 
+# Top level modules:
+# 	cross_sample_unit_board_top
+# End time: 16:03:29 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:03:29 on Nov 24,2026
+# vlog -reportprogress 300 tb/board/tb_cross_sample_unit_board_top.v 
+# -- Compiling module tb_cross_sample_unit_board_top
+# 
+# Top level modules:
+# 	tb_cross_sample_unit_board_top
+# End time: 16:03:30 on Nov 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs="+acc" work.tb_cross_sample_unit_board_top 
+# Start time: 16:03:30 on Nov 24,2026
+# Loading work.tb_cross_sample_unit_board_top
+# Loading work.cross_sample_unit_board_top
+# Loading work.cross_sample_test_rom
+# Loading work.cross_sample_unit
+# Loading work.cross_shake
+# Loading work.cross_keccak_f1600
+# Loading work.cross_keccak_round
+# Loading work.cross_fifo
+# Loading work.cross_rejection_sampler
+# .main_pane.wave.interior.cs.body.pw.wf
+# PASS: board reset
+# PASS: board self-test 8/8
+# PASS: bitmap = ff
+# PASS: board reset
+# PASS: board self-test 8/8
+# PASS: bitmap = ff
+# PASS: board reset
+# PASS: injected mismatch detected
+# PASS: board reset
+# PASS: board self-test regression
+# ** Note: $finish    : tb/board/tb_cross_sample_unit_board_top.v(125)
+#    Time: 139100 ns  Iteration: 1  Instance: /tb_cross_sample_unit_board_top
+# Break in Module tb_cross_sample_unit_board_top at tb/board/tb_cross_sample_unit_board_top.v line 125
+# 0 ps
+# 146055 ns
