@@ -1,0 +1,18 @@
+# PASS: case 0, 12 samples, 5 rejects
+# PASS: case 1, 12 samples, 2 rejects
+# PASS: case 2, 12 samples, 1 rejects
+# PASS: case 3, 12 samples, 0 rejects
+# PASS: case 4, 12 samples, 0 rejects
+# PASS: case 5, 12 samples, 0 rejects
+# PASS: zero-sample request
+# PASS: invalid field
+# PASS: sampler reset
+# PASS: 72/72 sampling comparisons
+# PASS: output backpressure exercised
+# PASS: rejection sampler regression
+# ** Note: $finish    : tb/sampling/tb_cross_rejection_sampler.v(305)
+#    Time: 3081 ns  Iteration: 0  Instance: /tb_cross_rejection_sampler
+# 1
+# Break in Module tb_cross_rejection_sampler at tb/sampling/tb_cross_rejection_sampler.v line 305
+# 0 ps
+# 3235050 ps
