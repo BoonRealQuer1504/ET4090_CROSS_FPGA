@@ -1,0 +1,98 @@
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:17 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 rtl/common/cross_fifo.v 
+# -- Compiling module cross_fifo
+# 
+# Top level modules:
+# 	cross_fifo
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 rtl/sampling/cross_rejection_sampler.v 
+# -- Compiling module cross_rejection_sampler
+# 
+# Top level modules:
+# 	cross_rejection_sampler
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 rtl/sampling/cross_sample_unit.v 
+# -- Compiling module cross_sample_unit
+# 
+# Top level modules:
+# 	cross_sample_unit
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:02:18 on Nov 24,2026
+# vlog -reportprogress 300 tb/sampling/tb_cross_sample_unit.v 
+# -- Compiling module tb_cross_sample_unit
+# 
+# Top level modules:
+# 	tb_cross_sample_unit
+# End time: 15:02:18 on Nov 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" work.tb_cross_sample_unit 
+# Start time: 15:02:18 on Nov 24,2026
+# Loading work.tb_cross_sample_unit
+# Loading work.cross_sample_unit
+# Loading work.cross_shake
+# Loading work.cross_keccak_f1600
+# Loading work.cross_keccak_round
+# Loading work.cross_fifo
+# Loading work.cross_rejection_sampler
+# PASS: vector=0 samples=32 error=0 cycles=439
+# PASS: vector=1 samples=32 error=0 cycles=455
+# PASS: vector=2 samples=32 error=0 cycles=461
+# PASS: vector=3 samples=32 error=0 cycles=447
+# PASS: vector=4 samples=32 error=0 cycles=455
+# PASS: vector=5 samples=32 error=0 cycles=462
+# PASS: vector=2 samples=0 error=1 cycles=37
+# PASS: immediate request field=0 samples=0 budget=200
+# PASS: immediate request field=3 samples=32 budget=200
+# PASS: immediate request field=0 samples=32 budget=0
+# PASS: vector=0 samples=32 error=0 cycles=439
+# FIFO full cycles: 1352
+# SHAKE stall cycles: 1345
+# PASS: 224/224 sample comparisons
+# PASS: FIFO full and SHAKE backpressure
+# PASS: Sample Unit end-to-end regression
+# ** Note: $finish    : tb/sampling/tb_cross_sample_unit.v(327)
+#    Time: 32310 ns  Iteration: 1  Instance: /tb_cross_sample_unit
+# Break in Module tb_cross_sample_unit at tb/sampling/tb_cross_sample_unit.v line 327
+# 0 ps
+# 33925500 ps
+# End time: 15:07:21 on Nov 24,2026, Elapsed time: 0:05:03
+# Errors: 0, Warnings: 0
