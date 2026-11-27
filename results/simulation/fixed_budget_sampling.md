@@ -31,22 +31,22 @@ The original Sample Unit hardware baseline is preserved.
 
 | Test | Expected | Result |
 |---|---:|---|
-| Fz/Fp sequential pairs | 36 | PENDING |
-| Nonzero challenge vectors | 36 | PENDING |
-| Directed cases | 3 | PENDING |
-| Transaction tests | 75 | PENDING |
-| Tail byte comparisons | 608 | PENDING |
-| Exact byte budgets | All | PENDING |
-| Output backpressure | Exercised | PENDING |
-| Invalid configuration | 2 | PENDING |
-| Reset recovery | Verified | PENDING |
+| Fz/Fp sequential pairs | 36 | PASS |
+| Nonzero challenge vectors | 36 | PASS |
+| Directed cases | 3 | PASS |
+| Transaction tests | 75 | PASS |
+| Tail byte comparisons | 608 | PASS |
+| Exact byte budgets | All | PASS |
+| Output backpressure | Exercised | PASS |
+| Invalid configuration | 2 | PASS |
+| Reset recovery | Verified | PASS |
 
 ## 5. Measured Results
 
-- Sample comparisons: PENDING
-- Sampler input bytes: PENDING
-- Sample stall cycles: PENDING
-- Total simulation time: PENDING
+- Sample comparisons: 22938
+- Sampler input bytes: 26308
+- Sample stall cycles: 12301
+- Total simulation time: 726196 ns
 
 ## 6. Evidence
 
@@ -79,4 +79,4 @@ established by this regression.
 
 ## 9. Conclusion
 
-Status: PENDING MODEL SIMULATION.
+Status: PASS - RTL functional simulation.

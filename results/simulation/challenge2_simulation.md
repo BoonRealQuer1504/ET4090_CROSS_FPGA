@@ -25,23 +25,23 @@ Reference revision:
 
 | Test | Expected | Result |
 |---|---:|---|
-| CROSS parameter sets | 18 | PENDING |
-| C-reference vectors | 36 | PENDING |
-| Directed cases | 8 | PENDING |
-| Transaction cases | 44 | PENDING |
-| Output bit comparisons | 14079 | PENDING |
-| Randomness bytes | 38579 | PENDING |
-| Rejected candidates | Exact match | PENDING |
-| Hamming weight | Exact match | PENDING |
-| Invalid configurations | 4 | PENDING |
-| Reset recovery | Verified | PENDING |
-| Output backpressure | Exercised | PENDING |
+| CROSS parameter sets | 18 | PASS |
+| C-reference vectors | 36 | PASS |
+| Directed cases | 8 | PASS |
+| Transaction cases | 44 | PASS |
+| Output bit comparisons | 14079 | PASS |
+| Randomness bytes | 38579 | PASS |
+| Rejected candidates | Exact match | PASS |
+| Hamming weight | Exact match | PASS |
+| Invalid configurations | 4 | PASS |
+| Reset recovery | Verified | PASS |
+| Output backpressure | Exercised | PASS |
 
 ## 4. Measured Results
 
-- Rejected candidates: PENDING
-- Output stall cycles: PENDING
-- Total simulation time: PENDING
+- Rejected candidates: 5994
+- Output stall cycles: 7056
+- Total simulation time: 1704956 ns
 
 ## 5. Evidence
 
@@ -70,4 +70,4 @@ physical timing, or resistance to side-channel attacks.
 
 ## 8. Conclusion
 
-Status: PENDING MODEL SIMULATION.
+Status: PASS - RTL functional simulation.
