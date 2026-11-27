@@ -1,0 +1,142 @@
+=== CROSS REFERENCE REVISION ===
+7e9a4d93ab072b7c59f89589d0eb2d90751330fb
+=== CSPRNG AND SAMPLING ===
+45:void csprng_initialize(CSPRNG_STATE_T * const csprng_state,
+52:   uint8_t dsc_ordered[2];
+53:   dsc_ordered[0] = dsc & 0xff;
+54:   dsc_ordered[1] = (dsc >> 8) & 0xff;
+55:   xof_shake_update(csprng_state,dsc_ordered,2);
+61:void csprng_randombytes(unsigned char * const x,
+84:   uint8_t dsc_ordered[2];
+85:   dsc_ordered[0] = dsc & 0xff;
+86:   dsc_ordered[1] = (dsc >> 8) & 0xff;
+87:   xof_shake_update(&csprng_state,dsc_ordered,2);
+102:void csprng_fp_vec(FP_ELEM res[N],
+105:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_N_FP_CT_RNG,8)/8];
+111:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+146:void csprng_fp_vec_chall_1(FP_ELEM res[T],
+149:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_CHALL_1_FPSTAR_CT_RNG,8)/8];
+155:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+192:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_V_CT_RNG,8)/8];
+198:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+232:void csprng_fz_vec(FZ_ELEM res[N],
+235:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_N_FZ_CT_RNG,8)/8];
+241:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+277:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_M_FZ_CT_RNG,8)/8];
+283:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+319:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_W_CT_RNG,8)/8];
+325:    csprng_randombytes(CSPRNG_buffer,sizeof(CSPRNG_buffer),csprng_state);    
+=== FISHER-YATES ===
+40:void expand_digest_to_fixed_weight(uint8_t fixed_weight_string[T],
+48:    uint8_t CSPRNG_buffer[ROUND_UP(BITS_CWSTR_RNG,8)/8];
+49:    csprng_randombytes(CSPRNG_buffer,ROUND_UP(BITS_CWSTR_RNG,8)/8,&csprng_state);
+79:        int bits_for_pos = BITS_TO_REPRESENT(T-1-curr);
+80:        uint64_t pos_mask = ( (uint64_t) 1 <<  bits_for_pos) - 1;
+81:        uint16_t candidate_pos = (sub_buffer & pos_mask);
+82:        if (candidate_pos < T-curr) {
+83:            int dest = curr+candidate_pos;
+90:        sub_buffer = sub_buffer >> bits_for_pos;
+91:        bits_in_sub_buf -= bits_for_pos;      
+93:} /* expand_digest_to_fixed_weight */
+=== PARAMETERS ===
+236:#define CSPRNG_DOMAIN_SEP_CONST ((uint16_t)0)
+237:#define HASH_DOMAIN_SEP_CONST ((uint16_t)32768)
+307:#define BITS_N_FP_CT_RNG 1127
+308:#define BITS_CHALL_1_FPSTAR_CT_RNG 1421
+309:#define BITS_V_CT_RNG 28028
+310:#define BITS_N_FZ_CT_RNG 717
+311:#define BITS_CWSTR_RNG 3656
+321:#define BITS_N_FP_CT_RNG 1127
+322:#define BITS_CHALL_1_FPSTAR_CT_RNG 2170
+323:#define BITS_V_CT_RNG 28028
+324:#define BITS_N_FZ_CT_RNG 717
+325:#define BITS_CWSTR_RNG 4776
+335:#define BITS_N_FP_CT_RNG 1127
+336:#define BITS_CHALL_1_FPSTAR_CT_RNG 4130
+337:#define BITS_V_CT_RNG 28028
+338:#define BITS_N_FZ_CT_RNG 717
+339:#define BITS_CWSTR_RNG 10390
+349:#define BITS_N_FP_CT_RNG 1673
+350:#define BITS_CHALL_1_FPSTAR_CT_RNG 2163
+351:#define BITS_V_CT_RNG 60711
+352:#define BITS_N_FZ_CT_RNG 1065
+353:#define BITS_CWSTR_RNG 5264
+363:#define BITS_N_FP_CT_RNG 1673
+364:#define BITS_CHALL_1_FPSTAR_CT_RNG 3255
+365:#define BITS_V_CT_RNG 60711
+366:#define BITS_N_FZ_CT_RNG 1065
+367:#define BITS_CWSTR_RNG 8586
+377:#define BITS_N_FP_CT_RNG 1673
+378:#define BITS_CHALL_1_FPSTAR_CT_RNG 4718
+379:#define BITS_V_CT_RNG 60711
+380:#define BITS_N_FZ_CT_RNG 1065
+381:#define BITS_CWSTR_RNG 12880
+391:#define BITS_N_FP_CT_RNG 2247
+392:#define BITS_CHALL_1_FPSTAR_CT_RNG 2905
+393:#define BITS_V_CT_RNG 108689
+394:#define BITS_N_FZ_CT_RNG 1431
+395:#define BITS_CWSTR_RNG 8343
+405:#define BITS_N_FP_CT_RNG 2247
+406:#define BITS_CHALL_1_FPSTAR_CT_RNG 4347
+407:#define BITS_V_CT_RNG 108689
+408:#define BITS_N_FZ_CT_RNG 1431
+409:#define BITS_CWSTR_RNG 10746
+419:#define BITS_N_FP_CT_RNG 2247
+420:#define BITS_CHALL_1_FPSTAR_CT_RNG 6734
+421:#define BITS_V_CT_RNG 108689
+422:#define BITS_N_FZ_CT_RNG 1431
+423:#define BITS_CWSTR_RNG 18150
+433:#define BITS_N_FP_CT_RNG 729
+434:#define BITS_CHALL_1_FPSTAR_CT_RNG 1647
+435:#define BITS_V_CT_RNG 6624
+436:#define BITS_W_CT_RNG 5677
+437:#define BITS_M_FZ_CT_RNG 343
+438:#define BITS_CWSTR_RNG 3472
+448:#define BITS_N_FP_CT_RNG 729
+449:#define BITS_CHALL_1_FPSTAR_CT_RNG 2682
+450:#define BITS_V_CT_RNG 6624
+451:#define BITS_W_CT_RNG 5677
+452:#define BITS_M_FZ_CT_RNG 343
+453:#define BITS_CWSTR_RNG 4776
+463:#define BITS_N_FP_CT_RNG 729
+464:#define BITS_CHALL_1_FPSTAR_CT_RNG 5085
+465:#define BITS_V_CT_RNG 6624
+466:#define BITS_W_CT_RNG 5677
+467:#define BITS_M_FZ_CT_RNG 343
+468:#define BITS_CWSTR_RNG 9153
+478:#define BITS_N_FP_CT_RNG 1071
+479:#define BITS_CHALL_1_FPSTAR_CT_RNG 2502
+480:#define BITS_V_CT_RNG 14211
+481:#define BITS_W_CT_RNG 11655
+482:#define BITS_M_FZ_CT_RNG 539
+483:#define BITS_CWSTR_RNG 5128
+493:#define BITS_N_FP_CT_RNG 1071
+494:#define BITS_CHALL_1_FPSTAR_CT_RNG 2925
+495:#define BITS_V_CT_RNG 14211
+496:#define BITS_W_CT_RNG 11655
+497:#define BITS_M_FZ_CT_RNG 539
+498:#define BITS_CWSTR_RNG 6444
+508:#define BITS_N_FP_CT_RNG 1071
+509:#define BITS_CHALL_1_FPSTAR_CT_RNG 5238
+510:#define BITS_V_CT_RNG 14211
+511:#define BITS_W_CT_RNG 11655
+512:#define BITS_M_FZ_CT_RNG 539
+513:#define BITS_CWSTR_RNG 9981
+523:#define BITS_N_FP_CT_RNG 1431
+524:#define BITS_CHALL_1_FPSTAR_CT_RNG 3357
+525:#define BITS_V_CT_RNG 24192
+526:#define BITS_W_CT_RNG 20594
+527:#define BITS_M_FZ_CT_RNG 679
+528:#define BITS_CWSTR_RNG 7929
+538:#define BITS_N_FP_CT_RNG 1431
+539:#define BITS_CHALL_1_FPSTAR_CT_RNG 3897
+540:#define BITS_V_CT_RNG 24192
+541:#define BITS_W_CT_RNG 20594
+542:#define BITS_M_FZ_CT_RNG 679
+543:#define BITS_CWSTR_RNG 8937
+553:#define BITS_N_FP_CT_RNG 1431
+554:#define BITS_CHALL_1_FPSTAR_CT_RNG 6597
+555:#define BITS_V_CT_RNG 24192
+556:#define BITS_W_CT_RNG 20594
+557:#define BITS_M_FZ_CT_RNG 679
+558:#define BITS_CWSTR_RNG 15140
