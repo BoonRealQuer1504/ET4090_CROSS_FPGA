@@ -1,0 +1,23 @@
+PASS domain separation SHAKE128
+PASS SHAKE128 F7: 32 samples, rejects=2
+PASS SHAKE128 F127: 32 samples, rejects=0
+PASS SHAKE128 F509: 32 samples, rejects=0
+PASS SHAKE128 F127*: 32 samples, rejects=0
+PASS SHAKE128 F509*: 32 samples, rejects=0
+PASS SHAKE128 fixed byte boundary
+PASS SHAKE128 Fisher-Yates: t=16 w=7
+PASS domain separation SHAKE256
+PASS SHAKE256 F7: 32 samples, rejects=4
+PASS SHAKE256 F127: 32 samples, rejects=0
+PASS SHAKE256 F509: 32 samples, rejects=0
+PASS SHAKE256 F127*: 32 samples, rejects=1
+PASS SHAKE256 F509*: 32 samples, rejects=0
+PASS SHAKE256 fixed byte boundary
+PASS SHAKE256 Fisher-Yates: t=16 w=7
+PASS budget exhaustion
+DEMO budget q=7: 101 candidates, 38 bytes
+DEMO budget q=127: 57 candidates, 50 bytes
+DEMO budget q=509: 56 candidates, 63 bytes
+DEMO budget q=126: 63 candidates, 56 bytes
+DEMO budget q=508: 57 candidates, 65 bytes
+PASS audit model: 14 vector records
