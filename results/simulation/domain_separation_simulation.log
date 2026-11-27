@@ -1,0 +1,153 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:34:28 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 04:34:28 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:34:28 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 04:34:29 on Nov 28,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:34:29 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 04:34:29 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:34:29 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 04:34:29 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:34:29 on Nov 28,2026
+# vlog -reportprogress 300 tb/keccak/tb_cross_shake_dsc.v 
+# -- Compiling module tb_cross_shake_dsc
+# 
+# Top level modules:
+# 	tb_cross_shake_dsc
+# End time: 04:34:29 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" work.tb_cross_shake_dsc 
+# Start time: 04:34:30 on Nov 28,2026
+# Loading work.tb_cross_shake_dsc
+# Loading work.cross_shake_dsc
+# Loading work.cross_shake
+# Loading work.cross_keccak_f1600
+# Loading work.cross_keccak_round
+# .main_pane.wave.interior.cs.body.pw.wf
+# PASS: length overflow 65534
+# PASS: length overflow 65535
+# PASS: reset during processing
+# PASS: case=0 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=1 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=2 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=3 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=4 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=5 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=6 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=7 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=8 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=9 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=10 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=11 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=12 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=13 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=14 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=15 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=16 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=17 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=18 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=19 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=20 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=21 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=22 mode=0 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=23 mode=0 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=24 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=25 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=26 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=27 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=28 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=29 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=30 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=31 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=32 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=33 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=34 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=35 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=36 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=37 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=38 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=39 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=40 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=41 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=42 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=43 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=44 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=45 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=46 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=47 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=48 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=49 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=50 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=51 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=52 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=53 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=54 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=55 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=56 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=57 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=58 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=59 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=60 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=61 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=62 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=63 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=64 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=65 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=66 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=67 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=68 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=69 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=70 mode=1 DSC=1234 in=32 out=32 cycles=127
+# PASS: case=71 mode=1 DSC=1235 in=32 out=32 cycles=127
+# PASS: case=72 mode=0 DSC=0000 in=0 out=32 cycles=83
+# PASS: case=73 mode=0 DSC=8000 in=0 out=32 cycles=83
+# PASS: case=74 mode=0 DSC=8123 in=165 out=180 cycles=574
+# PASS: case=75 mode=0 DSC=8123 in=166 out=180 cycles=604
+# PASS: case=76 mode=0 DSC=8123 in=167 out=180 cycles=604
+# PASS: case=77 mode=0 DSC=ffff in=2 out=0 cycles=33
+# PASS: case=78 mode=1 DSC=0000 in=0 out=32 cycles=83
+# PASS: case=79 mode=1 DSC=8000 in=0 out=32 cycles=83
+# PASS: case=80 mode=1 DSC=8123 in=133 out=150 cycles=483
+# PASS: case=81 mode=1 DSC=8123 in=134 out=150 cycles=512
+# PASS: case=82 mode=1 DSC=8123 in=135 out=150 cycles=512
+# PASS: case=83 mode=1 DSC=ffff in=2 out=0 cycles=33
+# PASS: 84/84 DSC test cases
+# PASS: 3422/3422 output byte comparisons
+# PASS: 3376/3376 absorbed byte comparisons
+# PASS: output stall cycles = 2325
+# PASS: busy-start ignored, reset recovery, overflow
+# PASS: CROSS domain separation regression
+# ** Note: $finish    : tb/keccak/tb_cross_shake_dsc.v(346)
+#    Time: 131 us  Iteration: 1  Instance: /tb_cross_shake_dsc
+# Break in Module tb_cross_shake_dsc at tb/keccak/tb_cross_shake_dsc.v line 346
+# 0 ps
+# 137550 ns
+# End time: 04:37:42 on Nov 28,2026, Elapsed time: 0:03:12
+# Errors: 0, Warnings: 0
