@@ -1,0 +1,181 @@
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 rtl/sampling/cross_challenge2_unit.v 
+# -- Compiling module cross_challenge2_unit
+# 
+# Top level modules:
+# 	cross_challenge2_unit
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 05:02:19 on Nov 28,2026
+# vlog -reportprogress 300 tb/sampling/tb_cross_challenge2_unit.v 
+# -- Compiling module tb_cross_challenge2_unit
+# 
+# Top level modules:
+# 	tb_cross_challenge2_unit
+# End time: 05:02:19 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" work.tb_cross_challenge2_unit 
+# Start time: 05:02:19 on Nov 28,2026
+# Loading work.tb_cross_challenge2_unit
+# Loading work.cross_challenge2_unit
+# Loading work.cross_shake_dsc
+# Loading work.cross_shake
+# Loading work.cross_keccak_f1600
+# Loading work.cross_keccak_round
+# Loading work.cross_fixed_weight_sampler
+# sim:/tb_cross_challenge2_unit
+# PASS: invalid configuration
+# PASS: invalid configuration
+# PASS: invalid configuration
+# PASS: invalid configuration
+# PASS: reset during transaction
+# PASS: case=0 t=256 w=215 bits=256
+#       bytes=597 rejects=103 error=0 cycles=2946
+# PASS: case=1 t=256 w=215 bits=256
+#       bytes=597 rejects=103 error=0 cycles=2951
+# PASS: case=2 t=520 w=488 bits=520
+#       bytes=1299 rejects=200 error=0 cycles=6081
+# PASS: case=3 t=520 w=488 bits=520
+#       bytes=1299 rejects=182 error=0 cycles=6064
+# PASS: case=4 t=157 w=82 bits=157
+#       bytes=457 rejects=61 error=0 cycles=1891
+# PASS: case=5 t=157 w=82 bits=157
+#       bytes=457 rejects=78 error=0 cycles=1914
+# PASS: case=6 t=256 w=220 bits=256
+#       bytes=597 rejects=103 error=0 cycles=2946
+# PASS: case=7 t=256 w=220 bits=256
+#       bytes=597 rejects=103 error=0 cycles=2951
+# PASS: case=8 t=512 w=484 bits=512
+#       bytes=1145 rejects=190 error=0 cycles=5819
+# PASS: case=9 t=512 w=484 bits=512
+#       bytes=1145 rejects=186 error=0 cycles=5829
+# PASS: case=10 t=147 w=76 bits=147
+#       bytes=434 rejects=51 error=0 cycles=1784
+# PASS: case=11 t=147 w=76 bits=147
+#       bytes=434 rejects=49 error=0 cycles=1781
+# PASS: case=12 t=384 w=321 bits=384
+#       bytes=1074 rejects=181 error=0 cycles=4686
+# PASS: case=13 t=384 w=321 bits=384
+#       bytes=1074 rejects=170 error=0 cycles=4676
+# PASS: case=14 t=580 w=527 bits=580
+#       bytes=1610 rejects=226 error=0 cycles=7024
+# PASS: case=15 t=580 w=527 bits=580
+#       bytes=1610 rejects=232 error=0 cycles=7039
+# PASS: case=16 t=239 w=125 bits=239
+#       bytes=658 rejects=114 error=0 cycles=2894
+# PASS: case=17 t=239 w=125 bits=239
+#       bytes=658 rejects=113 error=0 cycles=2899
+# PASS: case=18 t=268 w=196 bits=268
+#       bytes=806 rejects=100 error=0 cycles=3306
+# PASS: case=19 t=268 w=196 bits=268
+#       bytes=806 rejects=96 error=0 cycles=3306
+# PASS: case=20 t=512 w=463 bits=512
+#       bytes=1248 rejects=182 error=0 cycles=5991
+# PASS: case=21 t=512 w=463 bits=512
+#       bytes=1248 rejects=198 error=0 cycles=6009
+# PASS: case=22 t=224 w=119 bits=224
+#       bytes=641 rejects=94 error=0 cycles=2726
+# PASS: case=23 t=224 w=119 bits=224
+#       bytes=641 rejects=89 error=0 cycles=2716
+# PASS: case=24 t=512 w=427 bits=512
+#       bytes=1344 rejects=205 error=0 cycles=6116
+# PASS: case=25 t=512 w=427 bits=512
+#       bytes=1344 rejects=197 error=0 cycles=6109
+# PASS: case=26 t=832 w=762 bits=832
+#       bytes=2269 rejects=391 error=0 cycles=10114
+# PASS: case=27 t=832 w=762 bits=832
+#       bytes=2269 rejects=400 error=0 cycles=10116
+# PASS: case=28 t=321 w=167 bits=321
+#       bytes=1043 rejects=145 error=0 cycles=4081
+# PASS: case=29 t=321 w=167 bits=321
+#       bytes=1043 rejects=157 error=0 cycles=4096
+# PASS: case=30 t=356 w=258 bits=356
+#       bytes=1118 rejects=170 error=0 cycles=4509
+# PASS: case=31 t=356 w=258 bits=356
+#       bytes=1118 rejects=173 error=0 cycles=4516
+# PASS: case=32 t=642 w=575 bits=642
+#       bytes=1893 rejects=323 error=0 cycles=7979
+# PASS: case=33 t=642 w=575 bits=642
+#       bytes=1893 rejects=323 error=0 cycles=7991
+# PASS: case=34 t=300 w=153 bits=300
+#       bytes=992 rejects=118 error=0 cycles=3829
+# PASS: case=35 t=300 w=153 bits=300
+#       bytes=992 rejects=170 error=0 cycles=3884
+# PASS: case=36 t=1 w=0 bits=1
+#       bytes=0 rejects=0 error=0 cycles=39
+# PASS: case=37 t=1 w=1 bits=1
+#       bytes=0 rejects=0 error=0 cycles=39
+# PASS: case=38 t=8 w=0 bits=8
+#       bytes=32 rejects=2 error=0 cycles=129
+# PASS: case=39 t=8 w=8 bits=8
+#       bytes=32 rejects=2 error=0 cycles=129
+# PASS: case=40 t=9 w=4 bits=9
+#       bytes=32 rejects=4 error=0 cycles=139
+# PASS: case=41 t=16 w=7 bits=16
+#       bytes=32 rejects=9 error=0 cycles=196
+# PASS: case=42 t=16 w=7 bits=0
+#       bytes=0 rejects=0 error=1 cycles=39
+# PASS: case=43 t=17 w=8 bits=0
+#       bytes=1 rejects=1 error=1 cycles=41
+# PASS: 44/44 Challenge 2 cases
+# PASS: 14079 bit comparisons
+# PASS: 38579 exact-budget bytes
+# PASS: 5994 rejected candidates
+# PASS: 7056 output stall cycles
+# PASS: Hamming weight and bit order
+# PASS: Fisher-Yates regression
+# ** Note: $finish    : tb/sampling/tb_cross_challenge2_unit.v(401)
+#    Time: 1704956 ns  Iteration: 0  Instance: /tb_cross_challenge2_unit
+# Break in Module tb_cross_challenge2_unit at tb/sampling/tb_cross_challenge2_unit.v line 401
+# 0 ps
+# 1790203800 ps
