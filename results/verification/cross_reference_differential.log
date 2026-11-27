@@ -1,0 +1,158 @@
+PASS: 18 parameter configurations detected
+
+[1/18] CROSS_benchmark_cat_1_RSDPG_BALANCED
+Parameters: -DCATEGORY_1=1 -DBALANCED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_1_RSDPG_BALANCED.exe
+
+[2/18] CROSS_benchmark_cat_1_RSDPG_SIG_SIZE
+Parameters: -DCATEGORY_1=1 -DSIG_SIZE=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_1_RSDPG_SIG_SIZE.exe
+
+[3/18] CROSS_benchmark_cat_1_RSDPG_SPEED
+Parameters: -DCATEGORY_1=1 -DSPEED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_1_RSDPG_SPEED.exe
+
+[4/18] CROSS_benchmark_cat_1_RSDP_BALANCED
+Parameters: -DCATEGORY_1=1 -DBALANCED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_1_RSDP_BALANCED.exe
+
+[5/18] CROSS_benchmark_cat_1_RSDP_SIG_SIZE
+Parameters: -DCATEGORY_1=1 -DSIG_SIZE=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_1_RSDP_SIG_SIZE.exe
+
+[6/18] CROSS_benchmark_cat_1_RSDP_SPEED
+Parameters: -DCATEGORY_1=1 -DSPEED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_1_RSDP_SPEED.exe
+
+[7/18] CROSS_benchmark_cat_3_RSDPG_BALANCED
+Parameters: -DCATEGORY_3=1 -DBALANCED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_3_RSDPG_BALANCED.exe
+
+[8/18] CROSS_benchmark_cat_3_RSDPG_SIG_SIZE
+Parameters: -DCATEGORY_3=1 -DSIG_SIZE=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_3_RSDPG_SIG_SIZE.exe
+
+[9/18] CROSS_benchmark_cat_3_RSDPG_SPEED
+Parameters: -DCATEGORY_3=1 -DSPEED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_3_RSDPG_SPEED.exe
+
+[10/18] CROSS_benchmark_cat_3_RSDP_BALANCED
+Parameters: -DCATEGORY_3=1 -DBALANCED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_3_RSDP_BALANCED.exe
+
+[11/18] CROSS_benchmark_cat_3_RSDP_SIG_SIZE
+Parameters: -DCATEGORY_3=1 -DSIG_SIZE=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_3_RSDP_SIG_SIZE.exe
+
+[12/18] CROSS_benchmark_cat_3_RSDP_SPEED
+Parameters: -DCATEGORY_3=1 -DSPEED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_3_RSDP_SPEED.exe
+
+[13/18] CROSS_benchmark_cat_5_RSDPG_BALANCED
+Parameters: -DCATEGORY_5=1 -DBALANCED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_5_RSDPG_BALANCED.exe
+
+[14/18] CROSS_benchmark_cat_5_RSDPG_SIG_SIZE
+Parameters: -DCATEGORY_5=1 -DSIG_SIZE=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_5_RSDPG_SIG_SIZE.exe
+
+[15/18] CROSS_benchmark_cat_5_RSDPG_SPEED
+Parameters: -DCATEGORY_5=1 -DSPEED=1 -DRSDPG=1
+PASS: built CROSS_benchmark_cat_5_RSDPG_SPEED.exe
+
+[16/18] CROSS_benchmark_cat_5_RSDP_BALANCED
+Parameters: -DCATEGORY_5=1 -DBALANCED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_5_RSDP_BALANCED.exe
+
+[17/18] CROSS_benchmark_cat_5_RSDP_SIG_SIZE
+Parameters: -DCATEGORY_5=1 -DSIG_SIZE=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_5_RSDP_SIG_SIZE.exe
+
+[18/18] CROSS_benchmark_cat_5_RSDP_SPEED
+Parameters: -DCATEGORY_5=1 -DSPEED=1 -DRSDP=1
+PASS: built CROSS_benchmark_cat_5_RSDP_SPEED.exe
+
+PASS: 18/18 direct reference builds
+Reference build directory: C:\FPGA\cross-ref-probe.I1lkBc\sampling_direct_vr9hg6f3
+PASS p=127 z=  7 hash=32 t= 256 case=0 Fz=90B Fp=141B weight=215 (7 checks)
+PASS p=127 z=  7 hash=32 t= 256 case=1 Fz=90B Fp=141B weight=215 (7 checks)
+PASS p=127 z=  7 hash=32 t= 520 case=0 Fz=90B Fp=141B weight=488 (7 checks)
+PASS p=127 z=  7 hash=32 t= 520 case=1 Fz=90B Fp=141B weight=488 (7 checks)
+PASS p=127 z=  7 hash=32 t= 157 case=0 Fz=90B Fp=141B weight=82 (7 checks)
+PASS p=127 z=  7 hash=32 t= 157 case=1 Fz=90B Fp=141B weight=82 (7 checks)
+PASS p=509 z=127 hash=32 t= 256 case=0 Fz=43B Fp=92B weight=220 (7 checks)
+PASS p=509 z=127 hash=32 t= 256 case=1 Fz=43B Fp=92B weight=220 (7 checks)
+PASS p=509 z=127 hash=32 t= 512 case=0 Fz=43B Fp=92B weight=484 (7 checks)
+PASS p=509 z=127 hash=32 t= 512 case=1 Fz=43B Fp=92B weight=484 (7 checks)
+PASS p=509 z=127 hash=32 t= 147 case=0 Fz=43B Fp=92B weight=76 (7 checks)
+PASS p=509 z=127 hash=32 t= 147 case=1 Fz=43B Fp=92B weight=76 (7 checks)
+PASS p=127 z=  7 hash=48 t= 384 case=0 Fz=134B Fp=210B weight=321 (7 checks)
+PASS p=127 z=  7 hash=48 t= 384 case=1 Fz=134B Fp=210B weight=321 (7 checks)
+PASS p=127 z=  7 hash=48 t= 580 case=0 Fz=134B Fp=210B weight=527 (7 checks)
+PASS p=127 z=  7 hash=48 t= 580 case=1 Fz=134B Fp=210B weight=527 (7 checks)
+PASS p=127 z=  7 hash=48 t= 239 case=0 Fz=134B Fp=210B weight=125 (7 checks)
+PASS p=127 z=  7 hash=48 t= 239 case=1 Fz=134B Fp=210B weight=125 (7 checks)
+PASS p=509 z=127 hash=48 t= 268 case=0 Fz=68B Fp=134B weight=196 (7 checks)
+PASS p=509 z=127 hash=48 t= 268 case=1 Fz=68B Fp=134B weight=196 (7 checks)
+PASS p=509 z=127 hash=48 t= 512 case=0 Fz=68B Fp=134B weight=463 (7 checks)
+PASS p=509 z=127 hash=48 t= 512 case=1 Fz=68B Fp=134B weight=463 (7 checks)
+PASS p=509 z=127 hash=48 t= 224 case=0 Fz=68B Fp=134B weight=119 (7 checks)
+PASS p=509 z=127 hash=48 t= 224 case=1 Fz=68B Fp=134B weight=119 (7 checks)
+PASS p=127 z=  7 hash=64 t= 512 case=0 Fz=179B Fp=281B weight=427 (7 checks)
+PASS p=127 z=  7 hash=64 t= 512 case=1 Fz=179B Fp=281B weight=427 (7 checks)
+PASS p=127 z=  7 hash=64 t= 832 case=0 Fz=179B Fp=281B weight=762 (7 checks)
+PASS p=127 z=  7 hash=64 t= 832 case=1 Fz=179B Fp=281B weight=762 (7 checks)
+PASS p=127 z=  7 hash=64 t= 321 case=0 Fz=179B Fp=281B weight=167 (7 checks)
+PASS p=127 z=  7 hash=64 t= 321 case=1 Fz=179B Fp=281B weight=167 (7 checks)
+PASS p=509 z=127 hash=64 t= 356 case=0 Fz=85B Fp=179B weight=258 (7 checks)
+PASS p=509 z=127 hash=64 t= 356 case=1 Fz=85B Fp=179B weight=258 (7 checks)
+PASS p=509 z=127 hash=64 t= 642 case=0 Fz=85B Fp=179B weight=575 (7 checks)
+PASS p=509 z=127 hash=64 t= 642 case=1 Fz=85B Fp=179B weight=575 (7 checks)
+PASS p=509 z=127 hash=64 t= 300 case=0 Fz=85B Fp=179B weight=153 (7 checks)
+PASS p=509 z=127 hash=64 t= 300 case=1 Fz=85B Fp=179B weight=153 (7 checks)
+PASS: 18/18 parameter sets
+PASS: 36/36 vector records
+PASS: 252/252 object comparisons
+PASS: fixed-byte boundaries
+Created: C:\FPGA\cross-fpga-de2-115\tb\sampling\vectors\cross_reference_vectors.json
+PASS p=127 z=  7 hash=32 t= 256 case=0 Fz=90B Fp=141B weight=215 (7 checks)
+PASS p=127 z=  7 hash=32 t= 256 case=1 Fz=90B Fp=141B weight=215 (7 checks)
+PASS p=127 z=  7 hash=32 t= 520 case=0 Fz=90B Fp=141B weight=488 (7 checks)
+PASS p=127 z=  7 hash=32 t= 520 case=1 Fz=90B Fp=141B weight=488 (7 checks)
+PASS p=127 z=  7 hash=32 t= 157 case=0 Fz=90B Fp=141B weight=82 (7 checks)
+PASS p=127 z=  7 hash=32 t= 157 case=1 Fz=90B Fp=141B weight=82 (7 checks)
+PASS p=509 z=127 hash=32 t= 256 case=0 Fz=43B Fp=92B weight=220 (7 checks)
+PASS p=509 z=127 hash=32 t= 256 case=1 Fz=43B Fp=92B weight=220 (7 checks)
+PASS p=509 z=127 hash=32 t= 512 case=0 Fz=43B Fp=92B weight=484 (7 checks)
+PASS p=509 z=127 hash=32 t= 512 case=1 Fz=43B Fp=92B weight=484 (7 checks)
+PASS p=509 z=127 hash=32 t= 147 case=0 Fz=43B Fp=92B weight=76 (7 checks)
+PASS p=509 z=127 hash=32 t= 147 case=1 Fz=43B Fp=92B weight=76 (7 checks)
+PASS p=127 z=  7 hash=48 t= 384 case=0 Fz=134B Fp=210B weight=321 (7 checks)
+PASS p=127 z=  7 hash=48 t= 384 case=1 Fz=134B Fp=210B weight=321 (7 checks)
+PASS p=127 z=  7 hash=48 t= 580 case=0 Fz=134B Fp=210B weight=527 (7 checks)
+PASS p=127 z=  7 hash=48 t= 580 case=1 Fz=134B Fp=210B weight=527 (7 checks)
+PASS p=127 z=  7 hash=48 t= 239 case=0 Fz=134B Fp=210B weight=125 (7 checks)
+PASS p=127 z=  7 hash=48 t= 239 case=1 Fz=134B Fp=210B weight=125 (7 checks)
+PASS p=509 z=127 hash=48 t= 268 case=0 Fz=68B Fp=134B weight=196 (7 checks)
+PASS p=509 z=127 hash=48 t= 268 case=1 Fz=68B Fp=134B weight=196 (7 checks)
+PASS p=509 z=127 hash=48 t= 512 case=0 Fz=68B Fp=134B weight=463 (7 checks)
+PASS p=509 z=127 hash=48 t= 512 case=1 Fz=68B Fp=134B weight=463 (7 checks)
+PASS p=509 z=127 hash=48 t= 224 case=0 Fz=68B Fp=134B weight=119 (7 checks)
+PASS p=509 z=127 hash=48 t= 224 case=1 Fz=68B Fp=134B weight=119 (7 checks)
+PASS p=127 z=  7 hash=64 t= 512 case=0 Fz=179B Fp=281B weight=427 (7 checks)
+PASS p=127 z=  7 hash=64 t= 512 case=1 Fz=179B Fp=281B weight=427 (7 checks)
+PASS p=127 z=  7 hash=64 t= 832 case=0 Fz=179B Fp=281B weight=762 (7 checks)
+PASS p=127 z=  7 hash=64 t= 832 case=1 Fz=179B Fp=281B weight=762 (7 checks)
+PASS p=127 z=  7 hash=64 t= 321 case=0 Fz=179B Fp=281B weight=167 (7 checks)
+PASS p=127 z=  7 hash=64 t= 321 case=1 Fz=179B Fp=281B weight=167 (7 checks)
+PASS p=509 z=127 hash=64 t= 356 case=0 Fz=85B Fp=179B weight=258 (7 checks)
+PASS p=509 z=127 hash=64 t= 356 case=1 Fz=85B Fp=179B weight=258 (7 checks)
+PASS p=509 z=127 hash=64 t= 642 case=0 Fz=85B Fp=179B weight=575 (7 checks)
+PASS p=509 z=127 hash=64 t= 642 case=1 Fz=85B Fp=179B weight=575 (7 checks)
+PASS p=509 z=127 hash=64 t= 300 case=0 Fz=85B Fp=179B weight=153 (7 checks)
+PASS p=509 z=127 hash=64 t= 300 case=1 Fz=85B Fp=179B weight=153 (7 checks)
+PASS: 18/18 parameter sets
+PASS: 36/36 vector records
+PASS: 252/252 object comparisons
+PASS: fixed-byte boundaries
+Created: C:\FPGA\cross-fpga-de2-115\tb\sampling\vectors\cross_reference_vectors.json
