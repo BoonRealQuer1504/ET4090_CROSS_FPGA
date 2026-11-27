@@ -1,0 +1,240 @@
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 rtl/sampling/cross_sample_unit_v22.v 
+# -- Compiling module cross_sample_unit_v22
+# 
+# Top level modules:
+# 	cross_sample_unit_v22
+# End time: 04:49:23 on Nov 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:49:23 on Nov 28,2026
+# vlog -reportprogress 300 tb/sampling/tb_cross_sample_unit_v22.v 
+# -- Compiling module tb_cross_sample_unit_v22
+# 
+# Top level modules:
+# 	tb_cross_sample_unit_v22
+# End time: 04:49:24 on Nov 28,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" work.tb_cross_sample_unit_v22 
+# Start time: 04:49:24 on Nov 28,2026
+# Loading work.tb_cross_sample_unit_v22
+# Loading work.cross_sample_unit_v22
+# Loading work.cross_shake_dsc
+# Loading work.cross_shake
+# Loading work.cross_keccak_f1600
+# Loading work.cross_keccak_round
+# Loading work.cross_fixed_sampler
+# sim:/tb_cross_sample_unit_v22
+# PASS: invalid configuration
+# PASS: invalid configuration
+# PASS: reset during transaction
+# PASS: case=0 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=775
+# PASS: case=1 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=772
+# PASS: case=2 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=775
+# PASS: case=3 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=772
+# PASS: case=4 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=775
+# PASS: case=5 samples=254 bytes=90/141
+#       tail=16 error=0 cycles=772
+# PASS: case=6 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=7 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=8 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=9 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=10 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=11 samples=80 bytes=43/92
+#       tail=16 error=0 cycles=346
+# PASS: case=12 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1106
+# PASS: case=13 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1112
+# PASS: case=14 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1106
+# PASS: case=15 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1112
+# PASS: case=16 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1106
+# PASS: case=17 samples=374 bytes=134/210
+#       tail=16 error=0 cycles=1112
+# PASS: case=18 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=19 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=20 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=21 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=22 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=23 samples=119 bytes=68/134
+#       tail=16 error=0 cycles=491
+# PASS: case=24 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1472
+# PASS: case=25 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1468
+# PASS: case=26 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1472
+# PASS: case=27 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1468
+# PASS: case=28 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1472
+# PASS: case=29 samples=502 bytes=179/281
+#       tail=16 error=0 cycles=1468
+# PASS: case=30 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=628
+# PASS: case=31 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=629
+# PASS: case=32 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=628
+# PASS: case=33 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=629
+# PASS: case=34 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=628
+# PASS: case=35 samples=154 bytes=85/179
+#       tail=16 error=0 cycles=629
+# PASS: case=36 samples=256 bytes=272/0
+#       tail=0 error=0 cycles=783
+# PASS: case=37 samples=256 bytes=272/0
+#       tail=0 error=0 cycles=775
+# PASS: case=38 samples=520 bytes=517/0
+#       tail=0 error=0 cycles=1505
+# PASS: case=39 samples=520 bytes=517/0
+#       tail=0 error=0 cycles=1512
+# PASS: case=40 samples=157 bytes=178/0
+#       tail=0 error=0 cycles=531
+# PASS: case=41 samples=157 bytes=178/0
+#       tail=0 error=0 cycles=528
+# PASS: case=42 samples=256 bytes=336/0
+#       tail=0 error=0 cycles=789
+# PASS: case=43 samples=256 bytes=336/0
+#       tail=0 error=0 cycles=785
+# PASS: case=44 samples=512 bytes=636/0
+#       tail=0 error=0 cycles=1491
+# PASS: case=45 samples=512 bytes=636/0
+#       tail=0 error=0 cycles=1491
+# PASS: case=46 samples=147 bytes=206/0
+#       tail=0 error=0 cycles=506
+# PASS: case=47 samples=147 bytes=206/0
+#       tail=0 error=0 cycles=505
+# PASS: case=48 samples=384 bytes=407/0
+#       tail=0 error=0 cycles=1171
+# PASS: case=49 samples=384 bytes=407/0
+#       tail=0 error=0 cycles=1167
+# PASS: case=50 samples=580 bytes=590/0
+#       tail=0 error=0 cycles=1729
+# PASS: case=51 samples=580 bytes=590/0
+#       tail=0 error=0 cycles=1720
+# PASS: case=52 samples=239 bytes=271/0
+#       tail=0 error=0 cycles=771
+# PASS: case=53 samples=239 bytes=271/0
+#       tail=0 error=0 cycles=771
+# PASS: case=54 samples=268 bytes=366/0
+#       tail=0 error=0 cycles=878
+# PASS: case=55 samples=268 bytes=366/0
+#       tail=0 error=0 cycles=875
+# PASS: case=56 samples=512 bytes=655/0
+#       tail=0 error=0 cycles=1552
+# PASS: case=57 samples=512 bytes=655/0
+#       tail=0 error=0 cycles=1552
+# PASS: case=58 samples=224 bytes=313/0
+#       tail=0 error=0 cycles=764
+# PASS: case=59 samples=224 bytes=313/0
+#       tail=0 error=0 cycles=764
+# PASS: case=60 samples=512 bytes=544/0
+#       tail=0 error=0 cycles=1573
+# PASS: case=61 samples=512 bytes=544/0
+#       tail=0 error=0 cycles=1558
+# PASS: case=62 samples=832 bytes=842/0
+#       tail=0 error=0 cycles=2454
+# PASS: case=63 samples=832 bytes=842/0
+#       tail=0 error=0 cycles=2455
+# PASS: case=64 samples=321 bytes=364/0
+#       tail=0 error=0 cycles=1037
+# PASS: case=65 samples=321 bytes=364/0
+#       tail=0 error=0 cycles=1035
+# PASS: case=66 samples=356 bytes=488/0
+#       tail=0 error=0 cycles=1159
+# PASS: case=67 samples=356 bytes=488/0
+#       tail=0 error=0 cycles=1165
+# PASS: case=68 samples=642 bytes=825/0
+#       tail=0 error=0 cycles=1973
+# PASS: case=69 samples=642 bytes=825/0
+#       tail=0 error=0 cycles=1972
+# PASS: case=70 samples=300 bytes=420/0
+#       tail=0 error=0 cycles=1017
+# PASS: case=71 samples=300 bytes=420/0
+#       tail=0 error=0 cycles=1020
+# PASS: case=72 samples=2 bytes=5/10
+#       tail=16 error=0 cycles=83
+# PASS: case=73 samples=2 bytes=1/16
+#       tail=16 error=1 cycles=91
+# PASS: case=74 samples=0 bytes=0/0
+#       tail=0 error=0 cycles=31
+# PASS: 75/75 transaction cases
+# PASS: 22938 sample comparisons
+# PASS: 26308 exact-budget input bytes
+# PASS: 608 tail byte comparisons
+# PASS: 12301 sample stall cycles
+# PASS: fixed-budget sampling regression
+# ** Note: $finish    : tb/sampling/tb_cross_sample_unit_v22.v(492)
+#    Time: 726196 ns  Iteration: 0  Instance: /tb_cross_sample_unit_v22
+# Break in Module tb_cross_sample_unit_v22 at tb/sampling/tb_cross_sample_unit_v22.v line 492
+# 0 ps
+# 762505800 ps
