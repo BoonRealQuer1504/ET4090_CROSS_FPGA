@@ -1,0 +1,49 @@
+Reference revision: 7e9a4d93ab072b7c59f89589d0eb2d90751330fb
+PASS profile=00 RSDP CAT1 SPEED case=0 t=157 nodes=162 SHAKE=5
+PASS profile=00 RSDP CAT1 SPEED case=1 t=157 nodes=162 SHAKE=5
+PASS profile=01 RSDP CAT1 BALANCED case=0 t=256 nodes=511 SHAKE=255
+PASS profile=01 RSDP CAT1 BALANCED case=1 t=256 nodes=511 SHAKE=255
+PASS profile=02 RSDP CAT1 SIG_SIZE case=0 t=520 nodes=1039 SHAKE=519
+PASS profile=02 RSDP CAT1 SIG_SIZE case=1 t=520 nodes=1039 SHAKE=519
+PASS profile=03 RSDP CAT3 SPEED case=0 t=239 nodes=244 SHAKE=5
+PASS profile=03 RSDP CAT3 SPEED case=1 t=239 nodes=244 SHAKE=5
+PASS profile=04 RSDP CAT3 BALANCED case=0 t=384 nodes=767 SHAKE=383
+PASS profile=04 RSDP CAT3 BALANCED case=1 t=384 nodes=767 SHAKE=383
+PASS profile=05 RSDP CAT3 SIG_SIZE case=0 t=580 nodes=1159 SHAKE=579
+PASS profile=05 RSDP CAT3 SIG_SIZE case=1 t=580 nodes=1159 SHAKE=579
+PASS profile=06 RSDP CAT5 SPEED case=0 t=321 nodes=326 SHAKE=5
+PASS profile=06 RSDP CAT5 SPEED case=1 t=321 nodes=326 SHAKE=5
+PASS profile=07 RSDP CAT5 BALANCED case=0 t=512 nodes=1023 SHAKE=511
+PASS profile=07 RSDP CAT5 BALANCED case=1 t=512 nodes=1023 SHAKE=511
+PASS profile=08 RSDP CAT5 SIG_SIZE case=0 t=832 nodes=1663 SHAKE=831
+PASS profile=08 RSDP CAT5 SIG_SIZE case=1 t=832 nodes=1663 SHAKE=831
+PASS profile=09 RSDPG CAT1 SPEED case=0 t=147 nodes=152 SHAKE=5
+PASS profile=09 RSDPG CAT1 SPEED case=1 t=147 nodes=152 SHAKE=5
+PASS profile=10 RSDPG CAT1 BALANCED case=0 t=256 nodes=511 SHAKE=255
+PASS profile=10 RSDPG CAT1 BALANCED case=1 t=256 nodes=511 SHAKE=255
+PASS profile=11 RSDPG CAT1 SIG_SIZE case=0 t=512 nodes=1023 SHAKE=511
+PASS profile=11 RSDPG CAT1 SIG_SIZE case=1 t=512 nodes=1023 SHAKE=511
+PASS profile=12 RSDPG CAT3 SPEED case=0 t=224 nodes=229 SHAKE=5
+PASS profile=12 RSDPG CAT3 SPEED case=1 t=224 nodes=229 SHAKE=5
+PASS profile=13 RSDPG CAT3 BALANCED case=0 t=268 nodes=535 SHAKE=267
+PASS profile=13 RSDPG CAT3 BALANCED case=1 t=268 nodes=535 SHAKE=267
+PASS profile=14 RSDPG CAT3 SIG_SIZE case=0 t=512 nodes=1023 SHAKE=511
+PASS profile=14 RSDPG CAT3 SIG_SIZE case=1 t=512 nodes=1023 SHAKE=511
+PASS profile=15 RSDPG CAT5 SPEED case=0 t=300 nodes=305 SHAKE=5
+PASS profile=15 RSDPG CAT5 SPEED case=1 t=300 nodes=305 SHAKE=5
+PASS profile=16 RSDPG CAT5 BALANCED case=0 t=356 nodes=711 SHAKE=355
+PASS profile=16 RSDPG CAT5 BALANCED case=1 t=356 nodes=711 SHAKE=355
+PASS profile=17 RSDPG CAT5 SIG_SIZE case=0 t=642 nodes=1283 SHAKE=641
+PASS profile=17 RSDPG CAT5 SIG_SIZE case=1 t=642 nodes=1283 SHAKE=641
+Created: C:\FPGA\cross-fpga-de2-115\rtl\tree\cross_merkle_layout.v
+PASS: 18/18 parameter sets
+PASS: 36/36 Python/C-reference roots
+PASS: 24/24 complete C-reference binary trees
+Expected RAM word comparisons: 319288
+Expected commitment input words: 177352
+Expected root word comparisons: 432
+Expected SHAKE invocations: 11296
+Expected SHAKE message bytes: 1275424
+Expected SHAKE digest bytes: 567744
+Created: C:\FPGA\cross-fpga-de2-115\tb\tree\vectors\merkle_tree_reference.json
+Created: C:\FPGA\cross-fpga-de2-115\tb\tree\vectors\merkle_tree_rtl_vectors.txt
