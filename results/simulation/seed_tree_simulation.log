@@ -1,0 +1,291 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:38:10 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/tree/cross_seed_layout.v 
+# ** Error: (vlog-7) Failed to open design unit file "rtl/tree/cross_seed_layout.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 09:38:10 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/vlog failed.
+# Executing ONERROR command at macro ./sim/scripts/run_seed_tree.do line 21
+cd C:/FPGA/cross-fpga-de2-115
+# reading modelsim.ini
+clear
+# invalid command name "clear"
+clear
+# invalid command name "clear"
+clrscr
+# invalid command name "clrscr"
+cd C:/FPGA/cross-fpga-de2-115
+# reading modelsim.ini
+
+do sim/scripts/run_seed_tree.do
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap seed_tree_work seed_tree_work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 09:44:44 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:44 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 09:44:45 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:45 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 09:44:45 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 09:44:45 on Nov 30,2026
+# vlog -reportprogress 300 -work seed_tree_work tb/tree/tb_cross_seed_tree_ctrl.v 
+# -- Compiling module tb_cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	tb_cross_seed_tree_ctrl
+# End time: 09:44:45 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" seed_tree_work.tb_cross_seed_tree_ctrl 
+# Start time: 09:44:45 on Nov 30,2026
+# Loading seed_tree_work.tb_cross_seed_tree_ctrl
+# Loading seed_tree_work.cross_seed_tree_ctrl
+# Loading seed_tree_work.cross_seed_layout
+# Loading seed_tree_work.cross_tree_memory
+# Loading seed_tree_work.cross_sdp_ram
+# Loading seed_tree_work.cross_shake_dsc
+# Loading seed_tree_work.cross_shake
+# Loading seed_tree_work.cross_keccak_f1600
+# Loading seed_tree_work.cross_keccak_round
+# PASS: invalid profile
+# PASS: reset during SHAKE transaction
+# PASS: profile=0 case=0 t=157 nodes=162
+#       RAM=648 leaf=628 SHAKE=5 cycles=6225
+#       output stall cycles=314
+# PASS: busy-start ignored
+# PASS: profile=0 case=1 t=157 nodes=162
+#       RAM=648 leaf=628 SHAKE=5 cycles=6221
+#       output stall cycles=312
+# PASS: profile=1 case=0 t=256 nodes=511
+#       RAM=2044 leaf=1024 SHAKE=255 cycles=36041
+#       output stall cycles=511
+# PASS: profile=1 case=1 t=256 nodes=511
+#       RAM=2044 leaf=1024 SHAKE=255 cycles=36041
+#       output stall cycles=511
+# PASS: profile=2 case=0 t=520 nodes=1039
+#       RAM=4156 leaf=2080 SHAKE=519 cycles=73267
+#       output stall cycles=1038
+# PASS: profile=2 case=1 t=520 nodes=1039
+#       RAM=4156 leaf=2080 SHAKE=519 cycles=73267
+#       output stall cycles=1038
+# PASS: profile=3 case=0 t=239 nodes=244
+#       RAM=1464 leaf=1434 SHAKE=5 cycles=13984
+#       output stall cycles=717
+# PASS: profile=3 case=1 t=239 nodes=244
+#       RAM=1464 leaf=1434 SHAKE=5 cycles=13984
+#       output stall cycles=717
+# PASS: profile=4 case=0 t=384 nodes=767
+#       RAM=4602 leaf=2304 SHAKE=383 cycles=75192
+#       output stall cycles=1150
+# PASS: profile=4 case=1 t=384 nodes=767
+#       RAM=4602 leaf=2304 SHAKE=383 cycles=75192
+#       output stall cycles=1150
+# PASS: profile=5 case=0 t=580 nodes=1159
+#       RAM=6954 leaf=3480 SHAKE=579 cycles=113608
+#       output stall cycles=1736
+# PASS: profile=5 case=1 t=580 nodes=1159
+#       RAM=6954 leaf=3480 SHAKE=579 cycles=113608
+#       output stall cycles=1736
+# PASS: profile=6 case=0 t=321 nodes=326
+#       RAM=2608 leaf=2568 SHAKE=5 cycles=24656
+#       output stall cycles=1283
+# PASS: profile=6 case=1 t=321 nodes=326
+#       RAM=2608 leaf=2568 SHAKE=5 cycles=24655
+#       output stall cycles=1282
+# PASS: profile=7 case=0 t=512 nodes=1023
+#       RAM=8184 leaf=4096 SHAKE=511 cycles=128420
+#       output stall cycles=2046
+# PASS: profile=7 case=1 t=512 nodes=1023
+#       RAM=8184 leaf=4096 SHAKE=511 cycles=128420
+#       output stall cycles=2046
+# PASS: profile=8 case=0 t=832 nodes=1663
+#       RAM=13304 leaf=6656 SHAKE=831 cycles=208742
+#       output stall cycles=3326
+# PASS: profile=8 case=1 t=832 nodes=1663
+#       RAM=13304 leaf=6656 SHAKE=831 cycles=208741
+#       output stall cycles=3325
+# PASS: profile=9 case=0 t=147 nodes=152
+#       RAM=608 leaf=588 SHAKE=5 cycles=5882
+#       output stall cycles=293
+# PASS: profile=9 case=1 t=147 nodes=152
+#       RAM=608 leaf=588 SHAKE=5 cycles=5881
+#       output stall cycles=292
+# PASS: profile=10 case=0 t=256 nodes=511
+#       RAM=2044 leaf=1024 SHAKE=255 cycles=36041
+#       output stall cycles=511
+# PASS: profile=10 case=1 t=256 nodes=511
+#       RAM=2044 leaf=1024 SHAKE=255 cycles=36041
+#       output stall cycles=511
+# PASS: profile=11 case=0 t=512 nodes=1023
+#       RAM=4092 leaf=2048 SHAKE=511 cycles=72140
+#       output stall cycles=1025
+# PASS: profile=11 case=1 t=512 nodes=1023
+#       RAM=4092 leaf=2048 SHAKE=511 cycles=72140
+#       output stall cycles=1025
+# PASS: profile=12 case=0 t=224 nodes=229
+#       RAM=1374 leaf=1344 SHAKE=5 cycles=13120
+#       output stall cycles=673
+# PASS: profile=12 case=1 t=224 nodes=229
+#       RAM=1374 leaf=1344 SHAKE=5 cycles=13119
+#       output stall cycles=672
+# PASS: profile=13 case=0 t=268 nodes=535
+#       RAM=3210 leaf=1608 SHAKE=267 cycles=52456
+#       output stall cycles=801
+# PASS: profile=13 case=1 t=268 nodes=535
+#       RAM=3210 leaf=1608 SHAKE=267 cycles=52456
+#       output stall cycles=801
+# PASS: profile=14 case=0 t=512 nodes=1023
+#       RAM=6138 leaf=3072 SHAKE=511 cycles=100280
+#       output stall cycles=1535
+# PASS: profile=14 case=1 t=512 nodes=1023
+#       RAM=6138 leaf=3072 SHAKE=511 cycles=100280
+#       output stall cycles=1535
+# PASS: profile=15 case=0 t=300 nodes=305
+#       RAM=2440 leaf=2400 SHAKE=5 cycles=23105
+#       output stall cycles=1201
+# PASS: profile=15 case=1 t=300 nodes=305
+#       RAM=2440 leaf=2400 SHAKE=5 cycles=23105
+#       output stall cycles=1201
+# PASS: profile=16 case=0 t=356 nodes=711
+#       RAM=5688 leaf=2848 SHAKE=355 cycles=89266
+#       output stall cycles=1422
+# PASS: profile=16 case=1 t=356 nodes=711
+#       RAM=5688 leaf=2848 SHAKE=355 cycles=89265
+#       output stall cycles=1421
+# PASS: profile=17 case=0 t=642 nodes=1283
+#       RAM=10264 leaf=5136 SHAKE=641 cycles=161054
+#       output stall cycles=2567
+# PASS: profile=17 case=1 t=642 nodes=1283
+#       RAM=10264 leaf=5136 SHAKE=641 cycles=161054
+#       output stall cycles=2567
+# PASS: 18/18 CROSS parameter sets
+# PASS: 36/36 Seed Tree transactions
+# PASS: 159644 RAM word comparisons
+# PASS: 88676 leaf word comparisons
+# PASS: 11296 SHAKE invocations
+# PASS: output stall cycles=44291
+# PASS: Seed Tree Unit regression
+# ** Note: $finish    : tb/tree/tb_cross_seed_tree_ctrl.v(631)
+#    Time: 49342080 ns  Iteration: 1  Instance: /tb_cross_seed_tree_ctrl
+# Break in Module tb_cross_seed_tree_ctrl at tb/tree/tb_cross_seed_tree_ctrl.v line 631
