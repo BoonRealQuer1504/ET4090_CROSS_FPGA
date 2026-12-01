@@ -1,0 +1,455 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:01 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -work disclosure_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:26:02 on Dec 01,2026
+# vlog -reportprogress 300 -sv -work disclosure_work tb/tree/tb_cross_tree_disclosure_ctrl.sv 
+# -- Compiling module tb_cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	tb_cross_tree_disclosure_ctrl
+# End time: 23:26:02 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=""+acc"" disclosure_work.tb_cross_tree_disclosure_ctrl 
+# Start time: 23:26:04 on Dec 01,2026
+# Loading sv_std.std
+# Loading disclosure_work.tb_cross_tree_disclosure_ctrl
+# Loading disclosure_work.cross_tree_disclosure_ctrl
+# Loading disclosure_work.cross_disclosure_layout
+# Loading disclosure_work.cross_tree_memory
+# Loading disclosure_work.cross_sdp_ram
+# Loading disclosure_work.cross_shake_dsc
+# Loading disclosure_work.cross_shake
+# Loading disclosure_work.cross_keccak_f1600
+# Loading disclosure_work.cross_keccak_round
+# .main_pane.wave.interior.cs.body.pw.wf
+# /tb_cross_tree_disclosure_ctrl
+# PASS: invalid profile
+# PASS: invalid payload length
+# PASS: reset during challenge
+# PASS: invalid challenge weight
+# PASS: profile=0 case=0 op=0 nodes=82
+#       in=0 out=328 RAM=0 SHAKE=0 cycles=2080
+# PASS: busy-start ignored
+# PASS: profile=0 case=0 op=2 nodes=82
+#       in=0 out=656 RAM=0 SHAKE=0 cycles=3720
+# PASS: profile=0 case=0 op=1 nodes=82
+#       in=328 out=328 RAM=328 SHAKE=0 cycles=3044
+# PASS: profile=0 case=0 op=3 nodes=82
+#       in=656 out=8 RAM=696 SHAKE=5 cycles=10479
+# PASS: profile=0 case=1 op=0 nodes=82
+#       in=0 out=328 RAM=0 SHAKE=0 cycles=2159
+# PASS: profile=0 case=1 op=2 nodes=82
+#       in=0 out=656 RAM=0 SHAKE=0 cycles=3799
+# PASS: profile=0 case=1 op=1 nodes=82
+#       in=328 out=328 RAM=328 SHAKE=0 cycles=3123
+# PASS: profile=0 case=1 op=3 nodes=82
+#       in=656 out=8 RAM=696 SHAKE=5 cycles=10479
+# PASS: profile=1 case=0 op=0 nodes=6
+#       in=0 out=432 RAM=0 SHAKE=0 cycles=3433
+# PASS: profile=1 case=0 op=2 nodes=6
+#       in=0 out=864 RAM=0 SHAKE=0 cycles=2700
+# WAVE 1: WaveRestoreZoom {1290650 ns} {1293470 ns}
+# PASS: profile=1 case=0 op=1 nodes=6
+#       in=432 out=860 RAM=1696 SHAKE=209 cycles=35787
+# PASS: profile=1 case=0 op=3 nodes=6
+#       in=864 out=8 RAM=416 SHAKE=46 cycles=10129
+# PASS: nonzero padding rejected profile=1 case=0 op=1
+# PASS: nonzero padding rejected profile=1 case=0 op=3
+# PASS: profile=1 case=1 op=0 nodes=87
+#       in=0 out=432 RAM=0 SHAKE=0 cycles=4440
+# PASS: profile=1 case=1 op=2 nodes=87
+#       in=0 out=864 RAM=0 SHAKE=0 cycles=4730
+# PASS: profile=1 case=1 op=1 nodes=87
+#       in=432 out=860 RAM=1372 SHAKE=128 cycles=25579
+# PASS: profile=1 case=1 op=3 nodes=87
+#       in=864 out=8 RAM=1712 SHAKE=127 cycles=23719
+# PASS: nonzero padding rejected profile=1 case=1 op=1
+# PASS: nonzero padding rejected profile=1 case=1 op=3
+# PASS: profile=2 case=0 op=0 nodes=5
+#       in=0 out=516 RAM=0 SHAKE=0 cycles=6283
+# PASS: profile=2 case=0 op=2 nodes=5
+#       in=0 out=1032 RAM=0 SHAKE=0 cycles=4100
+# PASS: profile=2 case=0 op=1 nodes=5
+#       in=516 out=1952 RAM=3884 SHAKE=483 cycles=80455
+# PASS: profile=2 case=0 op=3 nodes=5
+#       in=1032 out=8 RAM=328 SHAKE=36 cycles=9859
+# PASS: nonzero padding rejected profile=2 case=0 op=1
+# PASS: nonzero padding rejected profile=2 case=0 op=3
+# PASS: profile=2 case=1 op=0 nodes=106
+#       in=0 out=516 RAM=0 SHAKE=0 cycles=7534
+# PASS: profile=2 case=1 op=2 nodes=106
+#       in=0 out=1032 RAM=0 SHAKE=0 cycles=6663
+# PASS: profile=2 case=1 op=1 nodes=106
+#       in=516 out=1952 RAM=3480 SHAKE=382 cycles=67689
+# PASS: profile=2 case=1 op=3 nodes=106
+#       in=1032 out=8 RAM=1944 SHAKE=137 cycles=26809
+# PASS: nonzero padding rejected profile=2 case=1 op=1
+# PASS: nonzero padding rejected profile=2 case=1 op=3
+# PASS: profile=3 case=0 op=0 nodes=125
+#       in=0 out=750 RAM=0 SHAKE=0 cycles=4417
+# PASS: profile=3 case=0 op=2 nodes=125
+#       in=0 out=1500 RAM=0 SHAKE=0 cycles=8167
+# PASS: profile=3 case=0 op=1 nodes=125
+#       in=750 out=750 RAM=750 SHAKE=0 cycles=6256
+# PASS: profile=3 case=0 op=3 nodes=125
+#       in=1500 out=12 RAM=1560 SHAKE=5 cycles=23334
+# PASS: profile=3 case=1 op=0 nodes=125
+#       in=0 out=750 RAM=0 SHAKE=0 cycles=4567
+# PASS: profile=3 case=1 op=2 nodes=125
+#       in=0 out=1500 RAM=0 SHAKE=0 cycles=8317
+# PASS: profile=3 case=1 op=1 nodes=125
+#       in=750 out=750 RAM=750 SHAKE=0 cycles=6406
+# PASS: profile=3 case=1 op=3 nodes=125
+#       in=1500 out=12 RAM=1560 SHAKE=5 cycles=23334
+# PASS: profile=4 case=0 op=0 nodes=3
+#       in=0 out=990 RAM=0 SHAKE=0 cycles=5665
+# PASS: profile=4 case=0 op=2 nodes=3
+#       in=0 out=1980 RAM=0 SHAKE=0 cycles=5080
+# PASS: profile=4 case=0 op=1 nodes=3
+#       in=990 out=1926 RAM=3834 SHAKE=318 cycles=73218
+# PASS: profile=4 case=0 op=3 nodes=3
+#       in=1980 out=12 RAM=816 SHAKE=65 cycles=19974
+# PASS: nonzero padding rejected profile=4 case=0 op=1
+# PASS: nonzero padding rejected profile=4 case=0 op=3
+# PASS: profile=4 case=1 op=0 nodes=132
+#       in=0 out=990 RAM=0 SHAKE=0 cycles=8108
+# PASS: profile=4 case=1 op=2 nodes=132
+#       in=0 out=1980 RAM=0 SHAKE=0 cycles=10040
+# PASS: profile=4 case=1 op=1 nodes=132
+#       in=990 out=1926 RAM=3060 SHAKE=189 cycles=50759
+# PASS: profile=4 case=1 op=3 nodes=132
+#       in=1980 out=12 RAM=3912 SHAKE=194 cycles=50349
+# PASS: nonzero padding rejected profile=4 case=1 op=1
+# PASS: nonzero padding rejected profile=4 case=1 op=3
+# PASS: profile=5 case=0 op=0 nodes=5
+#       in=0 out=1104 RAM=0 SHAKE=0 cycles=7920
+# PASS: profile=5 case=0 op=2 nodes=5
+#       in=0 out=2208 RAM=0 SHAKE=0 cycles=6385
+# PASS: profile=5 case=0 op=1 nodes=5
+#       in=1104 out=3162 RAM=6294 SHAKE=522 cycles=118438
+# PASS: profile=5 case=0 op=3 nodes=5
+#       in=2208 out=12 RAM=744 SHAKE=57 cycles=19284
+# PASS: nonzero padding rejected profile=5 case=0 op=1
+# PASS: nonzero padding rejected profile=5 case=0 op=3
+# PASS: profile=5 case=1 op=0 nodes=148
+#       in=0 out=1104 RAM=0 SHAKE=0 cycles=10608
+# PASS: profile=5 case=1 op=2 nodes=148
+#       in=0 out=2208 RAM=0 SHAKE=0 cycles=11920
+# PASS: profile=5 case=1 op=1 nodes=148
+#       in=1104 out=3162 RAM=5436 SHAKE=379 cycles=93519
+# PASS: profile=5 case=1 op=3 nodes=148
+#       in=2208 out=12 RAM=4176 SHAKE=200 cycles=52954
+# PASS: nonzero padding rejected profile=5 case=1 op=1
+# PASS: nonzero padding rejected profile=5 case=1 op=3
+# PASS: profile=6 case=0 op=0 nodes=167
+#       in=0 out=1336 RAM=0 SHAKE=0 cycles=7577
+# PASS: profile=6 case=0 op=2 nodes=167
+#       in=0 out=2672 RAM=0 SHAKE=0 cycles=14257
+# PASS: profile=6 case=0 op=1 nodes=167
+#       in=1336 out=1336 RAM=1336 SHAKE=0 cycles=10541
+# PASS: profile=6 case=0 op=3 nodes=167
+#       in=2672 out=16 RAM=2752 SHAKE=5 cycles=40854
+# PASS: profile=6 case=1 op=0 nodes=167
+#       in=0 out=1336 RAM=0 SHAKE=0 cycles=7780
+# PASS: profile=6 case=1 op=2 nodes=167
+#       in=0 out=2672 RAM=0 SHAKE=0 cycles=14460
+# PASS: profile=6 case=1 op=1 nodes=167
+#       in=1336 out=1336 RAM=1336 SHAKE=0 cycles=10749
+# PASS: profile=6 case=1 op=3 nodes=167
+#       in=2672 out=16 RAM=2752 SHAKE=5 cycles=40854
+# PASS: profile=7 case=0 op=0 nodes=6
+#       in=0 out=1760 RAM=0 SHAKE=0 cycles=8374
+# PASS: profile=7 case=0 op=2 nodes=6
+#       in=0 out=3520 RAM=0 SHAKE=0 cycles=8398
+# PASS: profile=7 case=0 op=1 nodes=6
+#       in=1760 out=3416 RAM=6784 SHAKE=421 cycles=122209
+# PASS: profile=7 case=0 op=3 nodes=6
+#       in=3520 out=16 RAM=1536 SHAKE=90 cycles=34849
+# PASS: nonzero padding rejected profile=7 case=0 op=1
+# PASS: nonzero padding rejected profile=7 case=0 op=3
+# PASS: profile=7 case=1 op=0 nodes=164
+#       in=0 out=1760 RAM=0 SHAKE=0 cycles=12440
+# PASS: profile=7 case=1 op=2 nodes=164
+#       in=0 out=3520 RAM=0 SHAKE=0 cycles=16578
+# PASS: profile=7 case=1 op=1 nodes=164
+#       in=1760 out=3416 RAM=5520 SHAKE=263 cycles=87144
+# PASS: profile=7 case=1 op=3 nodes=164
+#       in=3520 out=16 RAM=6592 SHAKE=248 cycles=82724
+# PASS: nonzero padding rejected profile=7 case=1 op=1
+# PASS: nonzero padding rejected profile=7 case=1 op=3
+# PASS: profile=8 case=0 op=0 nodes=7
+#       in=0 out=2008 RAM=0 SHAKE=0 cycles=12115
+# PASS: profile=8 case=0 op=2 nodes=7
+#       in=0 out=4016 RAM=0 SHAKE=0 cycles=10668
+# PASS: profile=8 case=0 op=1 nodes=7
+#       in=2008 out=6096 RAM=12136 SHAKE=755 cycles=215644
+# PASS: profile=8 case=0 op=3 nodes=7
+#       in=4016 out=16 RAM=1328 SHAKE=76 cycles=32739
+# PASS: nonzero padding rejected profile=8 case=0 op=1
+# PASS: nonzero padding rejected profile=8 case=0 op=3
+# PASS: profile=8 case=1 op=0 nodes=195
+#       in=0 out=2008 RAM=0 SHAKE=0 cycles=16923
+# PASS: profile=8 case=1 op=2 nodes=195
+#       in=0 out=4016 RAM=0 SHAKE=0 cycles=20429
+# PASS: profile=8 case=1 op=1 nodes=195
+#       in=2008 out=6096 RAM=10632 SHAKE=567 cycles=173854
+# PASS: profile=8 case=1 op=3 nodes=195
+#       in=4016 out=16 RAM=7344 SHAKE=264 cycles=89704
+# PASS: nonzero padding rejected profile=8 case=1 op=1
+# PASS: nonzero padding rejected profile=8 case=1 op=3
+# PASS: profile=9 case=0 op=0 nodes=76
+#       in=0 out=304 RAM=0 SHAKE=0 cycles=1933
+# PASS: profile=9 case=0 op=2 nodes=76
+#       in=0 out=608 RAM=0 SHAKE=0 cycles=3453
+# PASS: profile=9 case=0 op=1 nodes=76
+#       in=304 out=304 RAM=304 SHAKE=0 cycles=2832
+# PASS: profile=9 case=0 op=3 nodes=76
+#       in=608 out=8 RAM=648 SHAKE=5 cycles=9859
+# PASS: profile=9 case=1 op=0 nodes=76
+#       in=0 out=304 RAM=0 SHAKE=0 cycles=2015
+# PASS: profile=9 case=1 op=2 nodes=76
+#       in=0 out=608 RAM=0 SHAKE=0 cycles=3535
+# PASS: profile=9 case=1 op=1 nodes=76
+#       in=304 out=304 RAM=304 SHAKE=0 cycles=2914
+# PASS: profile=9 case=1 op=3 nodes=76
+#       in=608 out=8 RAM=648 SHAKE=5 cycles=9859
+# PASS: profile=10 case=0 op=0 nodes=5
+#       in=0 out=404 RAM=0 SHAKE=0 cycles=3374
+# PASS: profile=10 case=0 op=2 nodes=5
+#       in=0 out=808 RAM=0 SHAKE=0 cycles=2585
+# PASS: profile=10 case=0 op=1 nodes=5
+#       in=404 out=880 RAM=1740 SHAKE=215 cycles=36592
+# PASS: profile=10 case=0 op=3 nodes=5
+#       in=808 out=8 RAM=360 SHAKE=40 cycles=9044
+# PASS: nonzero padding rejected profile=10 case=0 op=1
+# PASS: nonzero padding rejected profile=10 case=0 op=3
+# PASS: profile=10 case=1 op=0 nodes=80
+#       in=0 out=404 RAM=0 SHAKE=0 cycles=4310
+# PASS: profile=10 case=1 op=2 nodes=80
+#       in=0 out=808 RAM=0 SHAKE=0 cycles=4454
+# PASS: profile=10 case=1 op=1 nodes=80
+#       in=404 out=880 RAM=1440 SHAKE=140 cycles=27139
+# PASS: profile=10 case=1 op=3 nodes=80
+#       in=808 out=8 RAM=1560 SHAKE=115 cycles=21629
+# PASS: nonzero padding rejected profile=10 case=1 op=1
+# PASS: nonzero padding rejected profile=10 case=1 op=3
+# PASS: profile=11 case=0 op=0 nodes=5
+#       in=0 out=468 RAM=0 SHAKE=0 cycles=6128
+# PASS: profile=11 case=0 op=2 nodes=5
+#       in=0 out=936 RAM=0 SHAKE=0 cycles=3909
+# PASS: profile=11 case=0 op=1 nodes=5
+#       in=468 out=1936 RAM=3852 SHAKE=479 cycles=79648
+# PASS: profile=11 case=0 op=3 nodes=5
+#       in=936 out=8 RAM=296 SHAKE=32 cycles=9009
+# PASS: nonzero padding rejected profile=11 case=0 op=1
+# PASS: nonzero padding rejected profile=11 case=0 op=3
+# PASS: profile=11 case=1 op=0 nodes=97
+#       in=0 out=468 RAM=0 SHAKE=0 cycles=7239
+# PASS: profile=11 case=1 op=2 nodes=97
+#       in=0 out=936 RAM=0 SHAKE=0 cycles=6220
+# PASS: profile=11 case=1 op=1 nodes=97
+#       in=468 out=1936 RAM=3484 SHAKE=387 cycles=68024
+# PASS: profile=11 case=1 op=3 nodes=97
+#       in=936 out=8 RAM=1768 SHAKE=124 cycles=24454
+# PASS: nonzero padding rejected profile=11 case=1 op=1
+# PASS: nonzero padding rejected profile=11 case=1 op=3
+# PASS: profile=12 case=0 op=0 nodes=119
+#       in=0 out=714 RAM=0 SHAKE=0 cycles=4190
+# PASS: profile=12 case=0 op=2 nodes=119
+#       in=0 out=1428 RAM=0 SHAKE=0 cycles=7760
+# PASS: profile=12 case=0 op=1 nodes=119
+#       in=714 out=714 RAM=714 SHAKE=0 cycles=5929
+# PASS: profile=12 case=0 op=3 nodes=119
+#       in=1428 out=12 RAM=1488 SHAKE=5 cycles=21909
+# PASS: profile=12 case=1 op=0 nodes=119
+#       in=0 out=714 RAM=0 SHAKE=0 cycles=4315
+# PASS: profile=12 case=1 op=2 nodes=119
+#       in=0 out=1428 RAM=0 SHAKE=0 cycles=7885
+# PASS: profile=12 case=1 op=1 nodes=119
+#       in=714 out=714 RAM=714 SHAKE=0 cycles=6054
+# PASS: profile=12 case=1 op=3 nodes=119
+#       in=1428 out=12 RAM=1488 SHAKE=5 cycles=21909
+# PASS: profile=13 case=0 op=0 nodes=3
+#       in=0 out=828 RAM=0 SHAKE=0 cycles=4195
+# PASS: profile=13 case=0 op=2 nodes=3
+#       in=0 out=1656 RAM=0 SHAKE=0 cycles=4043
+# PASS: profile=13 case=0 op=1 nodes=3
+#       in=828 out=1176 RAM=2334 SHAKE=193 cycles=45480
+# PASS: profile=13 case=0 op=3 nodes=3
+#       in=1656 out=12 RAM=924 SHAKE=74 cycles=21099
+# PASS: nonzero padding rejected profile=13 case=0 op=1
+# PASS: nonzero padding rejected profile=13 case=0 op=3
+# PASS: profile=13 case=1 op=0 nodes=114
+#       in=0 out=828 RAM=0 SHAKE=0 cycles=6310
+# PASS: profile=13 case=1 op=2 nodes=114
+#       in=0 out=1656 RAM=0 SHAKE=0 cycles=8288
+# PASS: profile=13 case=1 op=1 nodes=114
+#       in=828 out=1176 RAM=1668 SHAKE=82 cycles=26189
+# PASS: profile=13 case=1 op=3 nodes=114
+#       in=1656 out=12 RAM=3588 SHAKE=185 cycles=47234
+# PASS: nonzero padding rejected profile=13 case=1 op=1
+# PASS: nonzero padding rejected profile=13 case=1 op=3
+# PASS: profile=14 case=0 op=0 nodes=7
+#       in=0 out=990 RAM=0 SHAKE=0 cycles=7065
+# PASS: profile=14 case=0 op=2 nodes=7
+#       in=0 out=1980 RAM=0 SHAKE=0 cycles=5790
+# PASS: profile=14 case=0 op=1 nodes=7
+#       in=990 out=2778 RAM=5514 SHAKE=456 cycles=103671
+# PASS: profile=14 case=0 op=3 nodes=7
+#       in=1980 out=12 RAM=744 SHAKE=55 cycles=18179
+# PASS: nonzero padding rejected profile=14 case=0 op=1
+# PASS: nonzero padding rejected profile=14 case=0 op=3
+# PASS: profile=14 case=1 op=0 nodes=127
+#       in=0 out=990 RAM=0 SHAKE=0 cycles=9358
+# PASS: profile=14 case=1 op=2 nodes=127
+#       in=0 out=1980 RAM=0 SHAKE=0 cycles=10403
+# PASS: profile=14 case=1 op=1 nodes=127
+#       in=990 out=2778 RAM=4794 SHAKE=336 cycles=82764
+# PASS: profile=14 case=1 op=3 nodes=127
+#       in=1980 out=12 RAM=3624 SHAKE=175 cycles=46434
+# PASS: nonzero padding rejected profile=14 case=1 op=1
+# PASS: nonzero padding rejected profile=14 case=1 op=3
+# PASS: profile=15 case=0 op=0 nodes=153
+#       in=0 out=1224 RAM=0 SHAKE=0 cycles=6966
+# PASS: profile=15 case=0 op=2 nodes=153
+#       in=0 out=2448 RAM=0 SHAKE=0 cycles=13086
+# PASS: profile=15 case=0 op=1 nodes=153
+#       in=1224 out=1224 RAM=1224 SHAKE=0 cycles=9700
+# PASS: profile=15 case=0 op=3 nodes=153
+#       in=2448 out=16 RAM=2528 SHAKE=5 cycles=38194
+# PASS: profile=15 case=1 op=0 nodes=153
+#       in=0 out=1224 RAM=0 SHAKE=0 cycles=7170
+# PASS: profile=15 case=1 op=2 nodes=153
+#       in=0 out=2448 RAM=0 SHAKE=0 cycles=13290
+# PASS: profile=15 case=1 op=1 nodes=153
+#       in=1224 out=1224 RAM=1224 SHAKE=0 cycles=9904
+# PASS: profile=15 case=1 op=3 nodes=153
+#       in=2448 out=16 RAM=2528 SHAKE=5 cycles=38194
+# PASS: profile=16 case=0 op=0 nodes=2
+#       in=0 out=1480 RAM=0 SHAKE=0 cycles=6190
+# PASS: profile=16 case=0 op=2 nodes=2
+#       in=0 out=2960 RAM=0 SHAKE=0 cycles=6580
+# PASS: profile=16 case=0 op=1 nodes=2
+#       in=1480 out=2064 RAM=4112 SHAKE=256 cycles=75728
+# PASS: profile=16 case=0 op=3 nodes=2
+#       in=2960 out=16 RAM=1616 SHAKE=99 cycles=36059
+# PASS: nonzero padding rejected profile=16 case=0 op=1
+# PASS: nonzero padding rejected profile=16 case=0 op=3
+# PASS: profile=16 case=1 op=0 nodes=134
+#       in=0 out=1480 RAM=0 SHAKE=0 cycles=9600
+# PASS: profile=16 case=1 op=2 nodes=134
+#       in=0 out=2960 RAM=0 SHAKE=0 cycles=13395
+# PASS: profile=16 case=1 op=1 nodes=134
+#       in=1480 out=2064 RAM=3056 SHAKE=124 cycles=46459
+# PASS: profile=16 case=1 op=3 nodes=134
+#       in=2960 out=16 RAM=5840 SHAKE=231 cycles=76059
+# PASS: nonzero padding rejected profile=16 case=1 op=1
+# PASS: nonzero padding rejected profile=16 case=1 op=3
+# PASS: profile=17 case=0 op=0 nodes=7
+#       in=0 out=1760 RAM=0 SHAKE=0 cycles=9740
+# PASS: profile=17 case=0 op=2 nodes=7
+#       in=0 out=3520 RAM=0 SHAKE=0 cycles=9010
+# PASS: profile=17 case=0 op=1 nodes=7
+#       in=1760 out=4600 RAM=9144 SHAKE=568 cycles=162980
+# PASS: profile=17 case=0 op=3 nodes=7
+#       in=3520 out=16 RAM=1280 SHAKE=73 cycles=30264
+# PASS: nonzero padding rejected profile=17 case=0 op=1
+# PASS: nonzero padding rejected profile=17 case=0 op=3
+# PASS: profile=17 case=1 op=0 nodes=165
+#       in=0 out=1760 RAM=0 SHAKE=0 cycles=13765
+# PASS: profile=17 case=1 op=2 nodes=165
+#       in=0 out=3520 RAM=0 SHAKE=0 cycles=17229
+# PASS: profile=17 case=1 op=1 nodes=165
+#       in=1760 out=4600 RAM=7880 SHAKE=410 cycles=127874
+# PASS: profile=17 case=1 op=3 nodes=165
+#       in=3520 out=16 RAM=6336 SHAKE=231 cycles=78134
+# WAVE 2: WaveRestoreZoom {122004070 ns} {122005880 ns}
+# PASS: nonzero padding rejected profile=17 case=1 op=1
+# PASS: nonzero padding rejected profile=17 case=1 op=3
+# PASS: 18/18 CROSS parameter sets
+# PASS: 36/36 challenge vectors
+# PASS: 144 successful disclosure transactions
+# PASS: 48 nonzero padding rejections
+# PASS: 104376 input payload words
+# PASS: 175812 output word comparisons
+# PASS: 200586 RAM word comparisons
+# PASS: 11296 SHAKE invocations
+# PASS: 230496 output stall cycles
+# PASS: poisoned RAM reconstruction
+# PASS: Tree Disclosure Unit regression
+# ** Note: $finish    : tb/tree/tb_cross_tree_disclosure_ctrl.sv(804)
+#    Time: 124368420 ns  Iteration: 1  Instance: /tb_cross_tree_disclosure_ctrl
+# Break in Module tb_cross_tree_disclosure_ctrl at tb/tree/tb_cross_tree_disclosure_ctrl.sv line 804
+WaveRestoreZoom {1290650 ns} {1293470 ns}
+WaveRestoreZoom {122004070 ns} {122005880 ns}
+

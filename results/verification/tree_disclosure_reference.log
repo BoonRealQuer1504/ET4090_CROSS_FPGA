@@ -1,0 +1,46 @@
+Reference revision: 7e9a4d93ab072b7c59f89589d0eb2d90751330fb
+PASS profile=00 case=0 t=157 w=82 capacity=82 path=82 proof=82 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=00 case=1 t=157 w=82 capacity=82 path=82 proof=82 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=01 case=0 t=256 w=215 capacity=108 path=6 proof=6 rebuildSHAKE=209 rootSHAKE=46
+PASS profile=01 case=1 t=256 w=215 capacity=108 path=87 proof=87 rebuildSHAKE=128 rootSHAKE=127
+PASS profile=02 case=0 t=520 w=488 capacity=129 path=5 proof=5 rebuildSHAKE=483 rootSHAKE=36
+PASS profile=02 case=1 t=520 w=488 capacity=129 path=106 proof=106 rebuildSHAKE=382 rootSHAKE=137
+PASS profile=03 case=0 t=239 w=125 capacity=125 path=125 proof=125 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=03 case=1 t=239 w=125 capacity=125 path=125 proof=125 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=04 case=0 t=384 w=321 capacity=165 path=3 proof=3 rebuildSHAKE=318 rootSHAKE=65
+PASS profile=04 case=1 t=384 w=321 capacity=165 path=132 proof=132 rebuildSHAKE=189 rootSHAKE=194
+PASS profile=05 case=0 t=580 w=527 capacity=184 path=5 proof=5 rebuildSHAKE=522 rootSHAKE=57
+PASS profile=05 case=1 t=580 w=527 capacity=184 path=148 proof=148 rebuildSHAKE=379 rootSHAKE=200
+PASS profile=06 case=0 t=321 w=167 capacity=167 path=167 proof=167 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=06 case=1 t=321 w=167 capacity=167 path=167 proof=167 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=07 case=0 t=512 w=427 capacity=220 path=6 proof=6 rebuildSHAKE=421 rootSHAKE=90
+PASS profile=07 case=1 t=512 w=427 capacity=220 path=164 proof=164 rebuildSHAKE=263 rootSHAKE=248
+PASS profile=08 case=0 t=832 w=762 capacity=251 path=7 proof=7 rebuildSHAKE=755 rootSHAKE=76
+PASS profile=08 case=1 t=832 w=762 capacity=251 path=195 proof=195 rebuildSHAKE=567 rootSHAKE=264
+PASS profile=09 case=0 t=147 w=76 capacity=76 path=76 proof=76 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=09 case=1 t=147 w=76 capacity=76 path=76 proof=76 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=10 case=0 t=256 w=220 capacity=101 path=5 proof=5 rebuildSHAKE=215 rootSHAKE=40
+PASS profile=10 case=1 t=256 w=220 capacity=101 path=80 proof=80 rebuildSHAKE=140 rootSHAKE=115
+PASS profile=11 case=0 t=512 w=484 capacity=117 path=5 proof=5 rebuildSHAKE=479 rootSHAKE=32
+PASS profile=11 case=1 t=512 w=484 capacity=117 path=97 proof=97 rebuildSHAKE=387 rootSHAKE=124
+PASS profile=12 case=0 t=224 w=119 capacity=119 path=119 proof=119 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=12 case=1 t=224 w=119 capacity=119 path=119 proof=119 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=13 case=0 t=268 w=196 capacity=138 path=3 proof=3 rebuildSHAKE=193 rootSHAKE=74
+PASS profile=13 case=1 t=268 w=196 capacity=138 path=114 proof=114 rebuildSHAKE=82 rootSHAKE=185
+PASS profile=14 case=0 t=512 w=463 capacity=165 path=7 proof=7 rebuildSHAKE=456 rootSHAKE=55
+PASS profile=14 case=1 t=512 w=463 capacity=165 path=127 proof=127 rebuildSHAKE=336 rootSHAKE=175
+PASS profile=15 case=0 t=300 w=153 capacity=153 path=153 proof=153 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=15 case=1 t=300 w=153 capacity=153 path=153 proof=153 rebuildSHAKE=0 rootSHAKE=5
+PASS profile=16 case=0 t=356 w=258 capacity=185 path=2 proof=2 rebuildSHAKE=256 rootSHAKE=99
+PASS profile=16 case=1 t=356 w=258 capacity=185 path=134 proof=134 rebuildSHAKE=124 rootSHAKE=231
+PASS profile=17 case=0 t=642 w=575 capacity=220 path=7 proof=7 rebuildSHAKE=568 rootSHAKE=73
+PASS profile=17 case=1 t=642 w=575 capacity=220 path=165 proof=165 rebuildSHAKE=410 rootSHAKE=231
+Created: C:\FPGA\cross-fpga-de2-115\rtl\tree\cross_disclosure_layout.v
+PASS: 18/18 CROSS parameter sets
+PASS: 36/36 C-reference SeedPath
+PASS: 36/36 C-reference RebuildLeaves
+PASS: 36/36 C-reference TreeProof
+PASS: 36/36 C-reference RecomputeRoot
+Expected successful RTL transactions: 144
+Expected padding rejection tests: 48
+Created: C:\FPGA\cross-fpga-de2-115\tb\tree\vectors\tree_disclosure_rtl_vectors.txt
