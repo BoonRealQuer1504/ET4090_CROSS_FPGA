@@ -1,0 +1,174 @@
+transcript on
+
+vlog -work tree_integration_work rtl/tree/cross_tree_unit.v
+# End time: 23:54:57 on Dec 01,2026, Elapsed time: 0:04:20
+# Errors: 0, Warnings: 42
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:54:57 on Dec 01,2026
+# vlog -reportprogress 300 -work tree_integration_work rtl/tree/cross_tree_unit.v 
+# -- Compiling module cross_tree_unit
+# 
+# Top level modules:
+# 	cross_tree_unit
+# End time: 23:54:57 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+
+vlog -work tree_integration_work tb/tree/tb_cross_tree_owner.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:54:57 on Dec 01,2026
+# vlog -reportprogress 300 -work tree_integration_work tb/tree/tb_cross_tree_owner.v 
+# -- Compiling module tb_cross_tree_owner
+# 
+# Top level modules:
+# 	tb_cross_tree_owner
+# End time: 23:54:57 on Dec 01,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+
+vsim -onfinish stop -voptargs=+acc tree_integration_work.tb_cross_tree_owner
+# vsim -onfinish stop -voptargs="+acc" tree_integration_work.tb_cross_tree_owner 
+# Start time: 23:54:57 on Dec 01,2026
+# Loading tree_integration_work.tb_cross_tree_owner
+# Loading tree_integration_work.cross_tree_unit
+# Loading tree_integration_work.cross_tree_fabric
+# Loading tree_integration_work.cross_seed_tree_ctrl
+# Loading tree_integration_work.cross_seed_layout
+# Loading tree_integration_work.cross_merkle_tree_ctrl
+# Loading tree_integration_work.cross_merkle_layout
+# Loading tree_integration_work.cross_tree_disclosure_ctrl
+# Loading tree_integration_work.cross_disclosure_layout
+# Loading tree_integration_work.cross_tree_memory
+# Loading tree_integration_work.cross_sdp_ram
+# Loading tree_integration_work.cross_shake_dsc
+# Loading tree_integration_work.cross_shake
+# Loading tree_integration_work.cross_keccak_f1600
+# Loading tree_integration_work.cross_keccak_round
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (8) does not match connection size (32) for port 'seed_in_data'. The port definition is at: rtl/tree/cross_tree_unit.v(9).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'seed_in_valid'. The port definition is at: rtl/tree/cross_tree_unit.v(10).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'seed_out_ready'. The port definition is at: rtl/tree/cross_tree_unit.v(16).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'merkle_in_valid'. The port definition is at: rtl/tree/cross_tree_unit.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'merkle_out_ready'. The port definition is at: rtl/tree/cross_tree_unit.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (2) does not match connection size (32) for port 'disclosure_op'. The port definition is at: rtl/tree/cross_tree_unit.v(33).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (512) does not match connection size (32) for port 'disclosure_salt'. The port definition is at: rtl/tree/cross_tree_unit.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (16) does not match connection size (32) for port 'disclosure_payload_words'. The port definition is at: rtl/tree/cross_tree_unit.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'disclosure_challenge_bit'. The port definition is at: rtl/tree/cross_tree_unit.v(37).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'disclosure_challenge_valid'. The port definition is at: rtl/tree/cross_tree_unit.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'disclosure_in_valid'. The port definition is at: rtl/tree/cross_tree_unit.v(41).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) tb/tree/tb_cross_tree_owner.v(46): [PCDPC] - Port size (1) does not match connection size (32) for port 'disclosure_out_ready'. The port definition is at: rtl/tree/cross_tree_unit.v(45).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut File: rtl/tree/cross_tree_unit.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_tree_owner/dut/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+
+add wave -divider CONTROL
+add wave sim:/tb_cross_tree_owner/clk
+add wave sim:/tb_cross_tree_owner/rst_n
+
+add wave -divider OWNERSHIP
+add wave -radix unsigned sim:/tb_cross_tree_owner/request_owner
+add wave -radix unsigned sim:/tb_cross_tree_owner/resource_owner
+add wave sim:/tb_cross_tree_owner/locked
+
+add wave -divider SEED_TREE
+add wave sim:/tb_cross_tree_owner/seed_start
+add wave sim:/tb_cross_tree_owner/seed_done
+add wave sim:/tb_cross_tree_owner/seed_error
+
+add wave -divider MERKLE_TREE
+add wave sim:/tb_cross_tree_owner/merkle_start
+add wave sim:/tb_cross_tree_owner/merkle_done
+add wave sim:/tb_cross_tree_owner/merkle_error
+
+add wave -divider DISCLOSURE
+add wave sim:/tb_cross_tree_owner/disclosure_start
+add wave sim:/tb_cross_tree_owner/disclosure_done
+add wave sim:/tb_cross_tree_owner/disclosure_error
+
+run -all
+# PASS: owner=0, lock and invalid-profile handling
+# PASS: owner=1, lock and invalid-profile handling
+# PASS: owner=2, lock and invalid-profile handling
+# PASS: invalid owner rejected
+# PASS: owner=2, lock and invalid-profile handling
+# PASS: reset releases resource ownership
+# PASS: Tree Unit ownership regression
+# ** Note: $finish    : tb/tree/tb_cross_tree_owner.v(225)
+#    Time: 520 ns  Iteration: 1  Instance: /tb_cross_tree_owner
+# Break in Module tb_cross_tree_owner at tb/tree/tb_cross_tree_owner.v line 225
+wave zoom full
+# {0 ps} {546 ns}
+# End time: 00:06:03 on Dec 02,2026, Elapsed time: 0:11:06
+# Errors: 0, Warnings: 45

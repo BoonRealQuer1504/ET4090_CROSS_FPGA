@@ -1,0 +1,1569 @@
+{
+  "controllers": [
+    {
+      "prefix": "seed",
+      "module": "cross_seed_tree_ctrl",
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_leaf",
+          "dir": "output",
+          "width": "[9:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      ],
+      "host": [
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_leaf",
+          "dir": "output",
+          "width": "[9:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        }
+      ],
+      "resources": {
+        "mem_wr_valid": {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_ready": {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_wr_bank": {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_node": {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_wr_word": {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_wr_data": {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        "mem_wr_error": {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_valid": {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_ready": {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_bank": {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_node": {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_rd_word": {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_rsp_valid": {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rsp_ready": {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rsp_data": {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        "mem_rsp_error": {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_start": {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_mode": {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_msg_len": {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_out_len": {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_dsc": {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_in_data": {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        "shake_in_valid": {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_in_ready": {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_data": {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        "shake_out_valid": {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_ready": {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_busy": {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_done": {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_error": {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      },
+      "testbench": "tb/tree/integration/tb_cross_seed_tree_ctrl_shared.v"
+    },
+    {
+      "prefix": "merkle",
+      "module": "cross_merkle_tree_ctrl",
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      ],
+      "host": [
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        }
+      ],
+      "resources": {
+        "mem_wr_valid": {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_ready": {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_wr_bank": {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_node": {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_wr_word": {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_wr_data": {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        "mem_wr_error": {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_valid": {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_ready": {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_bank": {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_node": {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_rd_word": {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_rsp_valid": {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rsp_ready": {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rsp_data": {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        "mem_rsp_error": {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_start": {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_mode": {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_msg_len": {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_out_len": {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_dsc": {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_in_data": {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        "shake_in_valid": {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_in_ready": {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_data": {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        "shake_out_valid": {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_ready": {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_busy": {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_done": {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_error": {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      },
+      "testbench": "tb/tree/integration/tb_cross_merkle_tree_ctrl_shared.v"
+    },
+    {
+      "prefix": "disclosure",
+      "module": "cross_tree_disclosure_ctrl",
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "op",
+          "dir": "input",
+          "width": "[1:0]"
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "salt",
+          "dir": "input",
+          "width": "[511:0]"
+        },
+        {
+          "name": "payload_words",
+          "dir": "input",
+          "width": "[15:0]"
+        },
+        {
+          "name": "challenge_bit",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "challenge_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "challenge_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "out_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "published_count",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      ],
+      "host": [
+        {
+          "name": "start",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "op",
+          "dir": "input",
+          "width": "[1:0]"
+        },
+        {
+          "name": "profile",
+          "dir": "input",
+          "width": "[4:0]"
+        },
+        {
+          "name": "salt",
+          "dir": "input",
+          "width": "[511:0]"
+        },
+        {
+          "name": "payload_words",
+          "dir": "input",
+          "width": "[15:0]"
+        },
+        {
+          "name": "challenge_bit",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "challenge_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "challenge_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "in_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        {
+          "name": "in_valid",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "in_ready",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        {
+          "name": "out_valid",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "out_ready",
+          "dir": "input",
+          "width": ""
+        },
+        {
+          "name": "out_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        {
+          "name": "out_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        {
+          "name": "busy",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "done",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "error",
+          "dir": "output",
+          "width": ""
+        },
+        {
+          "name": "published_count",
+          "dir": "output",
+          "width": "[10:0]"
+        }
+      ],
+      "resources": {
+        "mem_wr_valid": {
+          "name": "mem_wr_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_ready": {
+          "name": "mem_wr_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_wr_bank": {
+          "name": "mem_wr_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_wr_node": {
+          "name": "mem_wr_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_wr_word": {
+          "name": "mem_wr_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_wr_data": {
+          "name": "mem_wr_data",
+          "dir": "output",
+          "width": "[31:0]"
+        },
+        "mem_wr_error": {
+          "name": "mem_wr_error",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_valid": {
+          "name": "mem_rd_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_ready": {
+          "name": "mem_rd_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rd_bank": {
+          "name": "mem_rd_bank",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rd_node": {
+          "name": "mem_rd_node",
+          "dir": "output",
+          "width": "[10:0]"
+        },
+        "mem_rd_word": {
+          "name": "mem_rd_word",
+          "dir": "output",
+          "width": "[3:0]"
+        },
+        "mem_rsp_valid": {
+          "name": "mem_rsp_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "mem_rsp_ready": {
+          "name": "mem_rsp_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "mem_rsp_data": {
+          "name": "mem_rsp_data",
+          "dir": "input",
+          "width": "[31:0]"
+        },
+        "mem_rsp_error": {
+          "name": "mem_rsp_error",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_start": {
+          "name": "shake_start",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_mode": {
+          "name": "shake_mode",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_msg_len": {
+          "name": "shake_msg_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_out_len": {
+          "name": "shake_out_len",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_dsc": {
+          "name": "shake_dsc",
+          "dir": "output",
+          "width": "[15:0]"
+        },
+        "shake_in_data": {
+          "name": "shake_in_data",
+          "dir": "output",
+          "width": "[7:0]"
+        },
+        "shake_in_valid": {
+          "name": "shake_in_valid",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_in_ready": {
+          "name": "shake_in_ready",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_data": {
+          "name": "shake_out_data",
+          "dir": "input",
+          "width": "[7:0]"
+        },
+        "shake_out_valid": {
+          "name": "shake_out_valid",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_out_ready": {
+          "name": "shake_out_ready",
+          "dir": "output",
+          "width": ""
+        },
+        "shake_busy": {
+          "name": "shake_busy",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_done": {
+          "name": "shake_done",
+          "dir": "input",
+          "width": ""
+        },
+        "shake_error": {
+          "name": "shake_error",
+          "dir": "input",
+          "width": ""
+        }
+      },
+      "testbench": "tb/tree/integration/tb_cross_tree_disclosure_ctrl_shared.sv"
+    }
+  ],
+  "shared": [
+    {
+      "name": "mem_wr_valid",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "mem_wr_ready",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "mem_wr_bank",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "mem_wr_node",
+      "dir": "output",
+      "width": "[10:0]"
+    },
+    {
+      "name": "mem_wr_word",
+      "dir": "output",
+      "width": "[3:0]"
+    },
+    {
+      "name": "mem_wr_data",
+      "dir": "output",
+      "width": "[31:0]"
+    },
+    {
+      "name": "mem_wr_error",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "mem_rd_valid",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "mem_rd_ready",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "mem_rd_bank",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "mem_rd_node",
+      "dir": "output",
+      "width": "[10:0]"
+    },
+    {
+      "name": "mem_rd_word",
+      "dir": "output",
+      "width": "[3:0]"
+    },
+    {
+      "name": "mem_rsp_valid",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "mem_rsp_ready",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "mem_rsp_data",
+      "dir": "input",
+      "width": "[31:0]"
+    },
+    {
+      "name": "mem_rsp_error",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "shake_start",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "shake_mode",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "shake_msg_len",
+      "dir": "output",
+      "width": "[15:0]"
+    },
+    {
+      "name": "shake_out_len",
+      "dir": "output",
+      "width": "[15:0]"
+    },
+    {
+      "name": "shake_dsc",
+      "dir": "output",
+      "width": "[15:0]"
+    },
+    {
+      "name": "shake_in_data",
+      "dir": "output",
+      "width": "[7:0]"
+    },
+    {
+      "name": "shake_in_valid",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "shake_in_ready",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "shake_out_data",
+      "dir": "input",
+      "width": "[7:0]"
+    },
+    {
+      "name": "shake_out_valid",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "shake_out_ready",
+      "dir": "output",
+      "width": ""
+    },
+    {
+      "name": "shake_busy",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "shake_done",
+      "dir": "input",
+      "width": ""
+    },
+    {
+      "name": "shake_error",
+      "dir": "input",
+      "width": ""
+    }
+  ]
+}
