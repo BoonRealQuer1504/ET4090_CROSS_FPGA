@@ -99,7 +99,7 @@ for pin, width in pins:
 )
 
 (project / (name + ".sdc")).write_text(
-    "create_clock -name clk -period 20.000 [get_ports clk]\n",
+    "create_clock -name clk -period 20.000 [get_ports clk]\nderive_clock_uncertainty\n",
     encoding="utf-8",
 )
 

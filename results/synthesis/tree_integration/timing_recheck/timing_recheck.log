@@ -1,0 +1,376 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Wed Dec 02 00:17:12 2026
+Info: Command: quartus_sta --do_report_timing cross_tree_unit_eval
+Info: qsta_default_script.tcl version: #1
+Info (293032): Detected changes in source files.
+    Info (293027): Source file: C:/FPGA/cross-fpga-de2-115/quartus/tree/cross_tree_unit_eval/cross_tree_unit_eval.sdc has changed.
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: 'cross_tree_unit_eval.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Info (332146): Worst-case setup slack is 4.351
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     4.351               0.000 clk 
+Info (332146): Worst-case hold slack is 0.383
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.383               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.547
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.547               0.000 clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 4.351
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 4.351 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): To Node      : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.509      3.509  R        clock network delay
+    Info (332115):      3.741      0.232     uTco  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115):      3.741      0.000 FF  CELL  u_fabric|u_disclosure|scan_node[0]|q
+    Info (332115):      4.879      1.138 FF    IC  u_fabric|u_disclosure|u_layout|LessThan103~0|datac
+    Info (332115):      5.140      0.261 FR  CELL  u_fabric|u_disclosure|u_layout|LessThan103~0|combout
+    Info (332115):      5.566      0.426 RR    IC  u_fabric|u_disclosure|u_layout|LessThan103~3|datac
+    Info (332115):      5.851      0.285 RR  CELL  u_fabric|u_disclosure|u_layout|LessThan103~3|combout
+    Info (332115):      6.832      0.981 RR    IC  u_fabric|u_disclosure|u_layout|always0~39|datac
+    Info (332115):      7.117      0.285 RR  CELL  u_fabric|u_disclosure|u_layout|always0~39|combout
+    Info (332115):      7.393      0.276 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~170|datac
+    Info (332115):      7.680      0.287 RR  CELL  u_fabric|u_disclosure|u_layout|Mux13~170|combout
+    Info (332115):      8.048      0.368 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~48|datac
+    Info (332115):      8.315      0.267 RF  CELL  u_fabric|u_disclosure|u_layout|Mux13~48|combout
+    Info (332115):      8.592      0.277 FF    IC  u_fabric|u_disclosure|u_layout|Mux13~132|datad
+    Info (332115):      8.742      0.150 FR  CELL  u_fabric|u_disclosure|u_layout|Mux13~132|combout
+    Info (332115):      8.976      0.234 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~133|datab
+    Info (332115):      9.364      0.388 RR  CELL  u_fabric|u_disclosure|u_layout|Mux13~133|combout
+    Info (332115):     10.176      0.812 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~19|datab
+    Info (332115):     10.578      0.402 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~19|combout
+    Info (332115):     11.724      1.146 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~23|datac
+    Info (332115):     12.011      0.287 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~23|combout
+    Info (332115):     12.212      0.201 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~24|datac
+    Info (332115):     12.497      0.285 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~24|combout
+    Info (332115):     13.453      0.956 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~30|datad
+    Info (332115):     13.608      0.155 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~30|combout
+    Info (332115):     13.811      0.203 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~31|datad
+    Info (332115):     13.966      0.155 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~31|combout
+    Info (332115):     15.162      1.196 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~32|datad
+    Info (332115):     15.317      0.155 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~32|combout
+    Info (332115):     15.520      0.203 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~33|datad
+    Info (332115):     15.675      0.155 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~33|combout
+    Info (332115):     16.661      0.986 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~34|datad
+    Info (332115):     16.816      0.155 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~34|combout
+    Info (332115):     17.026      0.210 RR    IC  u_fabric|u_disclosure|flag_wr_addr[0]~1|datad
+    Info (332115):     17.181      0.155 RR  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~1|combout
+    Info (332115):     17.799      0.618 RR    IC  u_fabric|u_disclosure|flag_wr_addr[0]~2|datad
+    Info (332115):     17.954      0.155 RR  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~2|combout
+    Info (332115):     18.954      1.000 RR    IC  u_fabric|u_disclosure|flags_rtl_0|auto_generated|ram_block1a0|portaaddr[0]
+    Info (332115):     19.024      0.070 RR  CELL  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     23.305      3.305  R        clock network delay
+    Info (332115):     23.337      0.032           clock pessimism removed
+    Info (332115):     23.317     -0.020           clock uncertainty
+    Info (332115):     23.375      0.058     uTsu  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Arrival Time  :    19.024
+    Info (332115): Data Required Time :    23.375
+    Info (332115): Slack              :     4.351 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.383
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.383 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): To Node      : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.377      3.377  R        clock network delay
+    Info (332115):      3.609      0.232     uTco  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115):      3.609      0.000 FF  CELL  u_fabric|u_disclosure|scan_node[0]|q
+    Info (332115):      3.609      0.000 FF    IC  u_fabric|u_disclosure|scan_node[0]~19|datac
+    Info (332115):      3.970      0.361 FF  CELL  u_fabric|u_disclosure|scan_node[0]~19|combout
+    Info (332115):      3.970      0.000 FF    IC  u_fabric|u_disclosure|scan_node[0]|d
+    Info (332115):      4.046      0.076 FF  CELL  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.509      3.509  R        clock network delay
+    Info (332115):      3.477     -0.032           clock pessimism removed
+    Info (332115):      3.477      0.000           clock uncertainty
+    Info (332115):      3.663      0.186      uTh  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): Data Arrival Time  :     4.046
+    Info (332115): Data Required Time :     3.663
+    Info (332115): Slack              :     0.383 
+    Info (332115): ===================================================================
+Info: Analyzing Slow 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 5.409
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     5.409               0.000 clk 
+Info (332146): Worst-case hold slack is 0.337
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.337               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.555
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.555               0.000 clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 5.409
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 5.409 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): To Node      : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.185      3.185  R        clock network delay
+    Info (332115):      3.398      0.213     uTco  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115):      3.398      0.000 FF  CELL  u_fabric|u_disclosure|scan_node[0]|q
+    Info (332115):      4.418      1.020 FF    IC  u_fabric|u_disclosure|u_layout|LessThan103~0|datac
+    Info (332115):      4.656      0.238 FR  CELL  u_fabric|u_disclosure|u_layout|LessThan103~0|combout
+    Info (332115):      5.055      0.399 RR    IC  u_fabric|u_disclosure|u_layout|LessThan103~3|datac
+    Info (332115):      5.318      0.263 RR  CELL  u_fabric|u_disclosure|u_layout|LessThan103~3|combout
+    Info (332115):      6.250      0.932 RR    IC  u_fabric|u_disclosure|u_layout|always0~39|datac
+    Info (332115):      6.513      0.263 RR  CELL  u_fabric|u_disclosure|u_layout|always0~39|combout
+    Info (332115):      6.764      0.251 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~170|datac
+    Info (332115):      7.029      0.265 RR  CELL  u_fabric|u_disclosure|u_layout|Mux13~170|combout
+    Info (332115):      7.378      0.349 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~48|datac
+    Info (332115):      7.621      0.243 RF  CELL  u_fabric|u_disclosure|u_layout|Mux13~48|combout
+    Info (332115):      7.875      0.254 FF    IC  u_fabric|u_disclosure|u_layout|Mux13~132|datad
+    Info (332115):      8.009      0.134 FR  CELL  u_fabric|u_disclosure|u_layout|Mux13~132|combout
+    Info (332115):      8.226      0.217 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~133|datab
+    Info (332115):      8.577      0.351 RR  CELL  u_fabric|u_disclosure|u_layout|Mux13~133|combout
+    Info (332115):      9.337      0.760 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~19|datab
+    Info (332115):      9.706      0.369 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~19|combout
+    Info (332115):     10.782      1.076 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~23|datac
+    Info (332115):     11.047      0.265 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~23|combout
+    Info (332115):     11.232      0.185 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~24|datac
+    Info (332115):     11.495      0.263 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~24|combout
+    Info (332115):     12.403      0.908 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~30|datad
+    Info (332115):     12.547      0.144 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~30|combout
+    Info (332115):     12.734      0.187 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~31|datad
+    Info (332115):     12.878      0.144 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~31|combout
+    Info (332115):     14.012      1.134 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~32|datad
+    Info (332115):     14.156      0.144 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~32|combout
+    Info (332115):     14.343      0.187 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~33|datad
+    Info (332115):     14.487      0.144 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~33|combout
+    Info (332115):     15.412      0.925 RR    IC  u_fabric|u_disclosure|u_layout|Mux21~34|datad
+    Info (332115):     15.556      0.144 RR  CELL  u_fabric|u_disclosure|u_layout|Mux21~34|combout
+    Info (332115):     15.749      0.193 RR    IC  u_fabric|u_disclosure|flag_wr_addr[0]~1|datad
+    Info (332115):     15.893      0.144 RR  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~1|combout
+    Info (332115):     16.484      0.591 RR    IC  u_fabric|u_disclosure|flag_wr_addr[0]~2|datad
+    Info (332115):     16.628      0.144 RR  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~2|combout
+    Info (332115):     17.566      0.938 RR    IC  u_fabric|u_disclosure|flags_rtl_0|auto_generated|ram_block1a0|portaaddr[0]
+    Info (332115):     17.636      0.070 RR  CELL  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     22.987      2.987  R        clock network delay
+    Info (332115):     23.015      0.028           clock pessimism removed
+    Info (332115):     22.995     -0.020           clock uncertainty
+    Info (332115):     23.045      0.050     uTsu  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Arrival Time  :    17.636
+    Info (332115): Data Required Time :    23.045
+    Info (332115): Slack              :     5.409 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.337
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.337 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|salt_reg[7]
+    Info (332115): To Node      : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|salt_reg[7]
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.052      3.052  R        clock network delay
+    Info (332115):      3.265      0.213     uTco  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|salt_reg[7]
+    Info (332115):      3.265      0.000 FF  CELL  u_fabric|u_disclosure|salt_reg[7]|q
+    Info (332115):      3.265      0.000 FF    IC  u_fabric|u_disclosure|salt_reg[7]~7|datac
+    Info (332115):      3.584      0.319 FF  CELL  u_fabric|u_disclosure|salt_reg[7]~7|combout
+    Info (332115):      3.584      0.000 FF    IC  u_fabric|u_disclosure|salt_reg[7]|d
+    Info (332115):      3.649      0.065 FF  CELL  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|salt_reg[7]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.169      3.169  R        clock network delay
+    Info (332115):      3.141     -0.028           clock pessimism removed
+    Info (332115):      3.141      0.000           clock uncertainty
+    Info (332115):      3.312      0.171      uTh  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|salt_reg[7]
+    Info (332115): Data Arrival Time  :     3.649
+    Info (332115): Data Required Time :     3.312
+    Info (332115): Slack              :     0.337 
+    Info (332115): ===================================================================
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 12.167
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    12.167               0.000 clk 
+Info (332146): Worst-case hold slack is 0.172
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.172               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.199
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.199               0.000 clk 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 12.167
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 12.167 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115): To Node      : cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.764      1.764  R        clock network delay
+    Info (332115):      1.869      0.105     uTco  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|scan_node[0]
+    Info (332115):      1.869      0.000 RR  CELL  u_fabric|u_disclosure|scan_node[0]|q
+    Info (332115):      2.381      0.512 RR    IC  u_fabric|u_disclosure|u_layout|LessThan103~0|datac
+    Info (332115):      2.505      0.124 RF  CELL  u_fabric|u_disclosure|u_layout|LessThan103~0|combout
+    Info (332115):      2.720      0.215 FF    IC  u_fabric|u_disclosure|u_layout|LessThan103~3|datac
+    Info (332115):      2.853      0.133 FF  CELL  u_fabric|u_disclosure|u_layout|LessThan103~3|combout
+    Info (332115):      3.379      0.526 FF    IC  u_fabric|u_disclosure|u_layout|always0~39|datac
+    Info (332115):      3.512      0.133 FF  CELL  u_fabric|u_disclosure|u_layout|always0~39|combout
+    Info (332115):      3.673      0.161 FF    IC  u_fabric|u_disclosure|u_layout|Mux13~170|datac
+    Info (332115):      3.806      0.133 FF  CELL  u_fabric|u_disclosure|u_layout|Mux13~170|combout
+    Info (332115):      3.990      0.184 FF    IC  u_fabric|u_disclosure|u_layout|Mux13~48|datac
+    Info (332115):      4.110      0.120 FR  CELL  u_fabric|u_disclosure|u_layout|Mux13~48|combout
+    Info (332115):      4.223      0.113 RR    IC  u_fabric|u_disclosure|u_layout|Mux13~132|datad
+    Info (332115):      4.289      0.066 RF  CELL  u_fabric|u_disclosure|u_layout|Mux13~132|combout
+    Info (332115):      4.419      0.130 FF    IC  u_fabric|u_disclosure|u_layout|Mux13~133|datab
+    Info (332115):      4.612      0.193 FF  CELL  u_fabric|u_disclosure|u_layout|Mux13~133|combout
+    Info (332115):      5.053      0.441 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~19|datab
+    Info (332115):      5.230      0.177 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~19|combout
+    Info (332115):      5.826      0.596 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~23|datac
+    Info (332115):      5.959      0.133 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~23|combout
+    Info (332115):      6.070      0.111 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~24|datac
+    Info (332115):      6.203      0.133 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~24|combout
+    Info (332115):      6.715      0.512 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~30|datad
+    Info (332115):      6.778      0.063 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~30|combout
+    Info (332115):      6.885      0.107 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~31|datad
+    Info (332115):      6.948      0.063 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~31|combout
+    Info (332115):      7.571      0.623 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~32|datad
+    Info (332115):      7.634      0.063 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~32|combout
+    Info (332115):      7.741      0.107 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~33|datad
+    Info (332115):      7.804      0.063 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~33|combout
+    Info (332115):      8.331      0.527 FF    IC  u_fabric|u_disclosure|u_layout|Mux21~34|datad
+    Info (332115):      8.394      0.063 FF  CELL  u_fabric|u_disclosure|u_layout|Mux21~34|combout
+    Info (332115):      8.506      0.112 FF    IC  u_fabric|u_disclosure|flag_wr_addr[0]~1|datad
+    Info (332115):      8.569      0.063 FF  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~1|combout
+    Info (332115):      8.883      0.314 FF    IC  u_fabric|u_disclosure|flag_wr_addr[0]~2|datad
+    Info (332115):      8.946      0.063 FF  CELL  u_fabric|u_disclosure|flag_wr_addr[0]~2|combout
+    Info (332115):      9.479      0.533 FF    IC  u_fabric|u_disclosure|flags_rtl_0|auto_generated|ram_block1a0|portaaddr[0]
+    Info (332115):      9.533      0.054 FF  CELL  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     21.671      1.671  R        clock network delay
+    Info (332115):     21.691      0.020           clock pessimism removed
+    Info (332115):     21.671     -0.020           clock uncertainty
+    Info (332115):     21.700      0.029     uTsu  cross_tree_fabric:u_fabric|cross_tree_disclosure_ctrl:u_disclosure|altsyncram:flags_rtl_0|altsyncram_cvd1:auto_generated|ram_block1a0~porta_address_reg0
+    Info (332115): Data Arrival Time  :     9.533
+    Info (332115): Data Required Time :    21.700
+    Info (332115): Slack              :    12.167 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.172
+    Info (332115): -to_clock [get_clocks {clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.172 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cross_tree_memory:u_memory|rsp_error
+    Info (332115): To Node      : cross_tree_memory:u_memory|rsp_error
+    Info (332115): Launch Clock : clk
+    Info (332115): Latch Clock  : clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.704      1.704  R        clock network delay
+    Info (332115):      1.809      0.105     uTco  cross_tree_memory:u_memory|rsp_error
+    Info (332115):      1.809      0.000 RR  CELL  u_memory|rsp_error|q
+    Info (332115):      1.809      0.000 RR    IC  u_memory|rsp_error~0|datac
+    Info (332115):      1.980      0.171 RR  CELL  u_memory|rsp_error~0|combout
+    Info (332115):      1.980      0.000 RR    IC  u_memory|rsp_error|d
+    Info (332115):      2.011      0.031 RR  CELL  cross_tree_memory:u_memory|rsp_error
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      1.775      1.775  R        clock network delay
+    Info (332115):      1.755     -0.020           clock pessimism removed
+    Info (332115):      1.755      0.000           clock uncertainty
+    Info (332115):      1.839      0.084      uTh  cross_tree_memory:u_memory|rsp_error
+    Info (332115): Data Arrival Time  :     2.011
+    Info (332115): Data Required Time :     1.839
+    Info (332115): Slack              :     0.172 
+    Info (332115): ===================================================================
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 5022 megabytes
+    Info: Processing ended: Wed Dec 02 00:17:17 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:07
