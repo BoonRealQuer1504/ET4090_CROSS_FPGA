@@ -1,0 +1,21 @@
+PASS profile=00 n=127 k=76 m=0 two arithmetic chains
+PASS profile=01 n=127 k=76 m=0 two arithmetic chains
+PASS profile=02 n=127 k=76 m=0 two arithmetic chains
+PASS profile=03 n=187 k=111 m=0 two arithmetic chains
+PASS profile=04 n=187 k=111 m=0 two arithmetic chains
+PASS profile=05 n=187 k=111 m=0 two arithmetic chains
+PASS profile=06 n=251 k=150 m=0 two arithmetic chains
+PASS profile=07 n=251 k=150 m=0 two arithmetic chains
+PASS profile=08 n=251 k=150 m=0 two arithmetic chains
+PASS profile=09 n=55 k=36 m=25 two arithmetic chains
+PASS profile=10 n=55 k=36 m=25 two arithmetic chains
+PASS profile=11 n=55 k=36 m=25 two arithmetic chains
+PASS profile=12 n=79 k=48 m=40 two arithmetic chains
+PASS profile=13 n=79 k=48 m=40 two arithmetic chains
+PASS profile=14 n=79 k=48 m=40 two arithmetic chains
+PASS profile=15 n=106 k=69 m=48 two arithmetic chains
+PASS profile=16 n=106 k=69 m=48 two arithmetic chains
+PASS profile=17 n=106 k=69 m=48 two arithmetic chains
+PASS: 18/18 profile dimensions and Python arithmetic vectors
+{'jobs': 126, 'inputs': 124440, 'outputs': 10419, 'chains': 54}
+PASS: generated system wrapper, one existing arithmetic pipeline, Quartus project
