@@ -1,0 +1,433 @@
+# puts "=== P5.1 SYSTEM REGRESSION START ==="
+# === P5.1 SYSTEM REGRESSION START ===
+# 
+# if {![file exists work_system_core]} {
+#     vlib work_system_core
+# }
+# 
+# vmap system_core_work work_system_core
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap system_core_work work_system_core 
+# Modifying modelsim.ini
+# 
+# foreach source {
+#     rtl/keccak/cross_keccak_round.v
+#     rtl/keccak/cross_keccak_f1600.v
+#     rtl/keccak/cross_shake.v
+#     rtl/keccak/cross_shake_dsc.v
+#     rtl/memory/cross_sdp_ram.v
+#     rtl/memory/cross_tree_memory.v
+#     rtl/tree/cross_seed_layout.v
+#     rtl/tree/cross_merkle_layout.v
+#     rtl/tree/cross_disclosure_layout.v
+#     rtl/tree/cross_seed_tree_ctrl.v
+#     rtl/tree/cross_merkle_tree_ctrl.v
+#     rtl/tree/cross_tree_disclosure_ctrl.v
+#     rtl/tree/cross_tree_fabric.v
+#     rtl/sampling/cross_fixed_sampler.v
+#     rtl/sampling/cross_fixed_weight_sampler.v
+#     rtl/arithmetic/cross_mod7.v
+#     rtl/arithmetic/cross_mod127.v
+#     rtl/arithmetic/cross_mod509.v
+#     rtl/arithmetic/cross_arithmetic_unit.v
+#     rtl/arithmetic/cross_arithmetic_unit_timing.v
+#     rtl/system/cross_sample_unit_v22_client.v
+#     rtl/system/cross_challenge2_unit_client.v
+#     rtl/system/cross_tree_unit_client.v
+#     rtl/system/cross_system_core.v
+# } {
+#     vlog -work system_core_work $source
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:12 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 10:30:12 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:12 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 10:30:12 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:12 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 10:30:12 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:12 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 10:30:12 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_merkle_layout.v 
+# -- Compiling module cross_merkle_layout
+# 
+# Top level modules:
+# 	cross_merkle_layout
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_merkle_tree_ctrl.v 
+# -- Compiling module cross_merkle_tree_ctrl
+# 
+# Top level modules:
+# 	cross_merkle_tree_ctrl
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:13 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/tree/cross_tree_fabric.v 
+# -- Compiling module cross_tree_fabric
+# 
+# Top level modules:
+# 	cross_tree_fabric
+# End time: 10:30:13 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:14 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 10:30:14 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:15 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/system/cross_tree_unit_client.v 
+# -- Compiling module cross_tree_unit_client
+# 
+# Top level modules:
+# 	cross_tree_unit_client
+# End time: 10:30:15 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:15 on Dec 06,2026
+# vlog -reportprogress 300 -work system_core_work rtl/system/cross_system_core.v 
+# -- Compiling module cross_system_core
+# 
+# Top level modules:
+# 	cross_system_core
+# End time: 10:30:15 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work system_core_work tb/system/tb_cross_system_core.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 10:30:15 on Dec 06,2026
+# vlog -reportprogress 300 -sv -work system_core_work tb/system/tb_cross_system_core.sv 
+# -- Compiling module tb_cross_system_core
+# 
+# Top level modules:
+# 	tb_cross_system_core
+# End time: 10:30:15 on Dec 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -onfinish stop -voptargs=+acc system_core_work.tb_cross_system_core
+# vsim -onfinish stop -voptargs="+acc" system_core_work.tb_cross_system_core 
+# Start time: 10:30:16 on Dec 06,2026
+# Loading sv_std.std
+# Loading system_core_work.tb_cross_system_core
+# Loading system_core_work.cross_system_core
+# Loading system_core_work.cross_sample_unit_v22_client
+# Loading system_core_work.cross_fixed_sampler
+# Loading system_core_work.cross_challenge2_unit_client
+# Loading system_core_work.cross_fixed_weight_sampler
+# Loading system_core_work.cross_tree_unit_client
+# Loading system_core_work.cross_tree_fabric
+# Loading system_core_work.cross_seed_tree_ctrl
+# Loading system_core_work.cross_seed_layout
+# Loading system_core_work.cross_merkle_tree_ctrl
+# Loading system_core_work.cross_merkle_layout
+# Loading system_core_work.cross_tree_disclosure_ctrl
+# Loading system_core_work.cross_disclosure_layout
+# Loading system_core_work.cross_tree_memory
+# Loading system_core_work.cross_sdp_ram
+# Loading system_core_work.cross_arithmetic_unit_timing
+# Loading system_core_work.cross_arithmetic_unit
+# Loading system_core_work.cross_mod7
+# Loading system_core_work.cross_mod127
+# Loading system_core_work.cross_mod509
+# Loading system_core_work.cross_shake_dsc
+# Loading system_core_work.cross_shake
+# Loading system_core_work.cross_keccak_f1600
+# Loading system_core_work.cross_keccak_round
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_system_core/dut/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# 
+# view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# 
+# add wave -divider CONTROL
+# 
+# add wave -radix unsigned sim:/tb_cross_system_core/clk sim:/tb_cross_system_core/rst_n sim:/tb_cross_system_core/job sim:/tb_cross_system_core/request_owner sim:/tb_cross_system_core/resource_owner sim:/tb_cross_system_core/locked
+# 
+# add wave -radix binary sim:/tb_cross_system_core/accepted_start sim:/tb_cross_system_core/rejected_start
+# 
+# add wave -divider CLIENTS
+# 
+# foreach sig {sample_start sample_busy sample_done challenge_start challenge_busy challenge_done seed_start seed_busy seed_done merkle_start merkle_busy merkle_done disclosure_start disclosure_op disclosure_busy disclosure_done raw_start raw_busy raw_done} {
+#     add wave -radix unsigned sim:/tb_cross_system_core/$sig
+# }
+# 
+# add wave -divider SHARED_SHAKE
+# 
+# foreach sig {xof_start xof_busy xof_done xof_mode_shake256 xof_msg_len xof_out_len xof_dsc xof_in_valid xof_in_ready xof_out_valid xof_out_ready} {
+#     add wave -radix unsigned sim:/tb_cross_system_core/dut/$sig
+# }
+# 
+# add wave -divider ROOT_OUTPUT
+# 
+# foreach sig {disclosure_out_valid disclosure_out_ready disclosure_out_node disclosure_out_word} {
+#     add wave -radix unsigned sim:/tb_cross_system_core/$sig
+# }
+# 
+# add wave -radix hex sim:/tb_cross_system_core/disclosure_out_data
+# 
+# add wave -divider TREE_MEMORY
+# 
+# foreach sig {mem_wr_valid mem_wr_ready mem_wr_bank mem_wr_node mem_wr_word} {
+#     add wave -radix unsigned sim:/tb_cross_system_core/dut/u_tree/$sig
+# }
+# 
+# add wave -radix hex sim:/tb_cross_system_core/dut/u_tree/mem_wr_data
+# 
+# run -all
+# PASS: job=0 owner=0 in=32 out=254 SHAKE=1 RAM=0 cycles=774
+# PASS: job=1 owner=1 in=32 out=157 SHAKE=1 RAM=0 cycles=1893
+# PASS: job=2 owner=2 in=48 out=628 SHAKE=5 RAM=648 cycles=7153
+# PASS: job=3 owner=2 in=1256 out=8 SHAKE=5 RAM=1296 cycles=10057
+# PASS: job=4 owner=2 in=0 out=328 SHAKE=0 RAM=0 cycles=2025
+# PASS: shared-memory disclosure op=0 words=328
+# PASS: job=5 owner=2 in=0 out=656 SHAKE=0 RAM=0 cycles=3665
+# PASS: shared-memory disclosure op=2 words=656
+# PASS: job=6 owner=2 in=328 out=328 SHAKE=0 RAM=328 cycles=2909
+# PASS: shared-memory disclosure op=1 words=328
+# PASS: job=7 owner=2 in=656 out=8 SHAKE=5 RAM=696 cycles=10179
+# PASS: shared-memory disclosure op=3 words=8
+# WAVE 3: WaveRestoreZoom {386375 ns} {387040 ns}
+# PASS: job=8 owner=3 in=28 out=32 SHAKE=1 RAM=0 cycles=110
+# PASS: independent raw SHAKE128 + DSC, 32 bytes
+# PASS: job=9 owner=0 in=32 out=374 SHAKE=1 RAM=0 cycles=1105
+# WAVE 1: WaveRestoreZoom {40 ns} {399280 ns}
+# WAVE 2: WaveRestoreZoom {100 ns} {280 ns}
+# PASS: 5 rejected competing starts under active lock
+# PASS: 39880 concurrent arithmetic equivalence checks
+# PASS: 3407 output stall cycles
+# PASS: 10 valid cross-subsystem transactions without reset
+# PASS: P5.1 integrated computation subsystem
+# ** Note: $finish    : tb/system/tb_cross_system_core.sv(1143)
+#    Time: 399180 ns  Iteration: 1  Instance: /tb_cross_system_core
+# Break in Module tb_cross_system_core at tb/system/tb_cross_system_core.sv line 1143
+WaveRestoreZoom {40 ns} {399280 ns}
+WaveRestoreZoom {100 ns} {280 ns}
+WaveRestoreZoom {386375 ns} {387040 ns}
+# End time: 10:42:07 on Dec 06,2026, Elapsed time: 0:11:51
+# Errors: 0, Warnings: 33
