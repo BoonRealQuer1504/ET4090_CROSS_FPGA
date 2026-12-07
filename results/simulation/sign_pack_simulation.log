@@ -1,0 +1,274 @@
+# 
+# puts "=== P5.4.7 SIGN PACK REGRESSION START ==="
+# === P5.4.7 SIGN PACK REGRESSION START ===
+# 
+# if {![file exists work_sign_pack]} {
+#     vlib work_sign_pack
+# }
+# 
+# vmap pack_work work_sign_pack
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap pack_work work_sign_pack 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/sign_pack_sources.txt r]
+# file17763b40
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work pack_work $src
+#     } else {
+#         vlog -work pack_work $src
+#     }
+# 
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work pack_work tb/system/tb_cross_sign_pack.sv 
+# -- Compiling module tb_cross_sign_pack
+# 
+# Top level modules:
+# 	tb_cross_sign_pack
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop pack_work.tb_cross_sign_pack
+# vsim -onfinish stop pack_work.tb_cross_sign_pack 
+# Start time: 00:05:57 on Dec 08,2026
+# Loading sv_std.std
+# Loading pack_work.tb_cross_sign_pack
+# Loading pack_work.cross_sign_pack
+# Loading pack_work.cross_sign_pack_profile
+# Loading pack_work.cross_sdp_ram
+# 
+# run -all
+# PASS invalid profile, challenge bit and weight rejected
+# PASS reset during mask load
+# PASS invalid exponent rejected
+# PASS case=0 profile=0 rounds=157 responses=75 in=46736 out=18432 cycles=62663 stalls=7529
+# PASS case=1 profile=0 rounds=157 responses=75 in=46736 out=18432 cycles=62666 stalls=7540
+# PASS case=2 profile=1 rounds=256 responses=41 in=74912 out=13152 cycles=89911 stalls=5338
+# PASS case=3 profile=1 rounds=256 responses=41 in=74912 out=13152 cycles=89955 stalls=5390
+# PASS case=4 profile=2 rounds=520 responses=32 in=147728 out=12432 cycles=169660 stalls=5105
+# PASS case=5 profile=2 rounds=520 responses=32 in=147728 out=12432 cycles=169653 stalls=5076
+# PASS case=6 profile=3 rounds=239 responses=114 in=104744 out=41406 cycles=139803 stalls=16928
+# PASS case=7 profile=3 rounds=239 responses=114 in=104744 out=41406 cycles=139885 stalls=17001
+# PASS case=8 profile=4 rounds=384 responses=63 in=165624 out=29853 cycles=198363 stalls=12247
+# PASS case=9 profile=4 rounds=384 responses=63 in=165624 out=29853 cycles=198316 stalls=12223
+# PASS case=10 profile=5 rounds=580 responses=53 in=245392 out=28391 cycles=284703 stalls=11645
+# PASS case=11 profile=5 rounds=580 responses=53 in=245392 out=28391 cycles=284674 stalls=11633
+# PASS case=12 profile=6 rounds=321 responses=154 in=188280 out=74590 cycles=251194 stalls=30692
+# PASS case=13 profile=6 rounds=321 responses=154 in=188280 out=74590 cycles=251250 stalls=30707
+# PASS case=14 profile=7 rounds=512 responses=85 in=295744 out=53527 cycles=353360 stalls=21948
+# PASS case=15 profile=7 rounds=512 responses=85 in=295744 out=53527 cycles=353399 stalls=21960
+# PASS case=16 profile=8 rounds=832 responses=70 in=470240 out=50818 cycles=541796 stalls=20826
+# PASS case=17 profile=8 rounds=832 responses=70 in=470240 out=50818 cycles=541861 stalls=20853
+# PASS case=18 profile=9 rounds=147 responses=71 in=21384 out=11980 cycles=30293 stalls=4827
+# PASS case=19 profile=9 rounds=147 responses=71 in=21384 out=11980 cycles=30291 stalls=4835
+# PASS case=20 profile=10 rounds=256 responses=36 in=35664 out=9120 cycles=44615 stalls=3714
+# PASS case=21 profile=10 rounds=256 responses=36 in=35664 out=9120 cycles=44586 stalls=3687
+# PASS case=22 profile=11 rounds=512 responses=28 in=67152 out=8960 cycles=80113 stalls=3646
+# PASS case=23 profile=11 rounds=512 responses=28 in=67152 out=8960 cycles=80100 stalls=3641
+# PASS case=24 profile=12 rounds=224 responses=105 in=48584 out=26772 cycles=68061 stalls=10773
+# PASS case=25 profile=12 rounds=224 responses=105 in=48584 out=26772 cycles=68049 stalls=10776
+# PASS case=26 profile=13 rounds=268 responses=72 in=57784 out=22464 cycles=75517 stalls=9077
+# PASS case=27 profile=13 rounds=268 responses=72 in=57784 out=22464 cycles=75544 stalls=9091
+# PASS case=28 profile=14 rounds=512 responses=49 in=103160 out=20452 cycles=124670 stalls=8295
+# PASS case=29 profile=14 rounds=512 responses=49 in=103160 out=20452 cycles=124665 stalls=8300
+# PASS case=30 profile=15 rounds=300 responses=147 in=84780 out=48102 cycles=118593 stalls=19444
+# PASS case=31 profile=15 rounds=300 responses=147 in=84780 out=48102 cycles=118673 stalls=19477
+# PASS case=32 profile=16 rounds=356 responses=98 in=100900 out=40100 cycles=131297 stalls=16243
+# PASS case=33 profile=16 rounds=356 responses=98 in=100900 out=40100 cycles=131328 stalls=16260
+# PASS case=34 profile=17 rounds=642 responses=67 in=170898 out=36454 cycles=206170 stalls=14834
+# PASS case=35 profile=17 rounds=642 responses=67 in=170898 out=36454 cycles=206193 stalls=14839
+# PASS busy start ignored
+# PASS 18/18 profiles, 36/36 full signature transactions
+# PASS rounds=14036 inputs=4859412 signature_bytes=1094010 stalls=446400
+# PASS P5.4.7 CROSS signature packing regression
+# ** Note: $finish    : tb/system/tb_cross_sign_pack.sv(367)
+#    Time: 59519180 ns  Iteration: 1  Instance: /tb_cross_sign_pack
+# Break in Module tb_cross_sign_pack at tb/system/tb_cross_sign_pack.sv line 367
+# 
+# quit -sim
+# End time: 00:06:59 on Dec 08,2026, Elapsed time: 0:01:02
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/sign_pack_simulation.log r]
+# file1b1abae0
+# set result [read $f]
+# 
+# puts "=== P5.4.7 SIGN PACK REGRESSION START ==="
+# === P5.4.7 SIGN PACK REGRESSION START ===
+# 
+# if {![file exists work_sign_pack]} {
+#     vlib work_sign_pack
+# }
+# 
+# vmap pack_work work_sign_pack
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap pack_work work_sign_pack 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/sign_pack_sources.txt r]
+# file17763b40
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work pack_work $src
+#     } else {
+#         vlog -work pack_work $src
+#     }
+# 
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -work pack_work rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:05:56 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work pack_work tb/system/tb_cross_sign_pack.sv 
+# -- Compiling module tb_cross_sign_pack
+# 
+# Top level modules:
+# 	tb_cross_sign_pack
+# End time: 00:05:56 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop pack_work.tb_cross_sign_pack
+# vsim -onfinish stop pack_work.tb_cross_sign_pack 
+# Start time: 00:05:57 on Dec 08,2026
+# Loading sv_std.std
+# Loading pack_work.tb_cross_sign_pack
+# Loading pack_work.cross_sign_pack
+# Loading pack_work.cross_sign_pack_profile
+# Loading pack_work.cross_sdp_ram
+# 
+# run -all
+# PASS invalid profile, challenge bit and weight rejected
+# PASS reset during mask load
+# PASS invalid exponent rejected
+# PASS case=0 profile=0 rounds=157 responses=75 in=46736 out=18432 cycles=62663 stalls=7529
+# PASS case=1 profile=0 rounds=157 responses=75 in=46736 out=18432 cycles=62666 stalls=7540
+# PASS case=2 profile=1 rounds=256 responses=41 in=74912 out=13152 cycles=89911 stalls=5338
+# PASS case=3 profile=1 rounds=256 responses=41 in=74912 out=13152 cycles=89955 stalls=5390
+# PASS case=4 profile=2 rounds=520 responses=32 in=147728 out=12432 cycles=169660 stalls=5105
+# PASS case=5 profile=2 rounds=520 responses=32 in=147728 out=12432 cycles=169653 stalls=5076
+# PASS case=6 profile=3 rounds=239 responses=114 in=104744 out=41406 cycles=139803 stalls=16928
+# PASS case=7 profile=3 rounds=239 responses=114 in=104744 out=41406 cycles=139885 stalls=17001
+# PASS case=8 profile=4 rounds=384 responses=63 in=165624 out=29853 cycles=198363 stalls=12247
+# PASS case=9 profile=4 rounds=384 responses=63 in=165624 out=29853 cycles=198316 stalls=12223
+# PASS case=10 profile=5 rounds=580 responses=53 in=245392 out=28391 cycles=284703 stalls=11645
+# PASS case=11 profile=5 rounds=580 responses=53 in=245392 out=28391 cycles=284674 stalls=11633
+# PASS case=12 profile=6 rounds=321 responses=154 in=188280 out=74590 cycles=251194 stalls=30692
+# PASS case=13 profile=6 rounds=321 responses=154 in=188280 out=74590 cycles=251250 stalls=30707
+# PASS case=14 profile=7 rounds=512 responses=85 in=295744 out=53527 cycles=353360 stalls=21948
+# PASS case=15 profile=7 rounds=512 responses=85 in=295744 out=53527 cycles=353399 stalls=21960
+# PASS case=16 profile=8 rounds=832 responses=70 in=470240 out=50818 cycles=541796 stalls=20826
+# PASS case=17 profile=8 rounds=832 responses=70 in=470240 out=50818 cycles=541861 stalls=20853
+# PASS case=18 profile=9 rounds=147 responses=71 in=21384 out=11980 cycles=30293 stalls=4827
+# PASS case=19 profile=9 rounds=147 responses=71 in=21384 out=11980 cycles=30291 stalls=4835
+# PASS case=20 profile=10 rounds=256 responses=36 in=35664 out=9120 cycles=44615 stalls=3714
+# PASS case=21 profile=10 rounds=256 responses=36 in=35664 out=9120 cycles=44586 stalls=3687
+# PASS case=22 profile=11 rounds=512 responses=28 in=67152 out=8960 cycles=80113 stalls=3646
+# PASS case=23 profile=11 rounds=512 responses=28 in=67152 out=8960 cycles=80100 stalls=3641
+# PASS case=24 profile=12 rounds=224 responses=105 in=48584 out=26772 cycles=68061 stalls=10773
+# PASS case=25 profile=12 rounds=224 responses=105 in=48584 out=26772 cycles=68049 stalls=10776
+# PASS case=26 profile=13 rounds=268 responses=72 in=57784 out=22464 cycles=75517 stalls=9077
+# PASS case=27 profile=13 rounds=268 responses=72 in=57784 out=22464 cycles=75544 stalls=9091
+# PASS case=28 profile=14 rounds=512 responses=49 in=103160 out=20452 cycles=124670 stalls=8295
+# PASS case=29 profile=14 rounds=512 responses=49 in=103160 out=20452 cycles=124665 stalls=8300
+# PASS case=30 profile=15 rounds=300 responses=147 in=84780 out=48102 cycles=118593 stalls=19444
+# PASS case=31 profile=15 rounds=300 responses=147 in=84780 out=48102 cycles=118673 stalls=19477
+# PASS case=32 profile=16 rounds=356 responses=98 in=100900 out=40100 cycles=131297 stalls=16243
+# PASS case=33 profile=16 rounds=356 responses=98 in=100900 out=40100 cycles=131328 stalls=16260
+# PASS case=34 profile=17 rounds=642 responses=67 in=170898 out=36454 cycles=206170 stalls=14834
+# PASS case=35 profile=17 rounds=642 responses=67 in=170898 out=36454 cycles=206193 stalls=14839
+# PASS busy start ignored
+# PASS 18/18 profiles, 36/36 full signature transactions
+# PASS rounds=14036 inputs=4859412 signature_bytes=1094010 stalls=446400
+# PASS P5.4.7 CROSS signature packing regression
+# ** Note: $finish    : tb/system/tb_cross_sign_pack.sv(367)
+#    Time: 59519180 ns  Iteration: 1  Instance: /tb_cross_sign_pack
+# Break in Module tb_cross_sign_pack at tb/system/tb_cross_sign_pack.sv line 367
+# 
+# quit -sim
+# End time: 00:06:59 on Dec 08,2026, Elapsed time: 0:01:02
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/sign_pack_simulation.log r]
+# file1b1abae0
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.4.7 CROSS signature packing regression" $result]<0} {
+#     error "Full signature regression failed"
+# }
