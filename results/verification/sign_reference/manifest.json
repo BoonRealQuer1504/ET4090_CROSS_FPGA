@@ -1,0 +1,440 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "profiles": [
+    {
+      "profile": 0,
+      "family": "RSDP",
+      "category": 1,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_00\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 18432,
+          "signature_sha256": "f9ea4bef5168a95f2189d452838eae6e0c2f449842be123cba89ea3006edee3a",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_00\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 18432,
+          "signature_sha256": "c5a4da08f3e8c1cf58479fe13587f2a4fec408ceca2fc3a83b8b6534d60dd6f7",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 1,
+      "family": "RSDP",
+      "category": 1,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_01\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 13152,
+          "signature_sha256": "452a0529dac144e1316bcff7b9a8482f729b3f65df216b99207f027209bd08a5",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_01\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 13152,
+          "signature_sha256": "926c5b553c46b7e3ea89028d5b306a3b7aeec59720cbb5d1b88d2c873297c6b0",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 2,
+      "family": "RSDP",
+      "category": 1,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_02\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 12432,
+          "signature_sha256": "0f3bf1eef74e2100fdc1ab71cf5a2bfc417c7baa88795ead675de87c85176d4c",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_02\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 12432,
+          "signature_sha256": "80af7333ac2d706129b8880e1b1918bee6b18844057883c7a7875e1372143361",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 3,
+      "family": "RSDP",
+      "category": 3,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_03\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 41406,
+          "signature_sha256": "76ef7380db3fbfde01623adc1707c0270e11857891daf0289ad87edb03a84392",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_03\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 41406,
+          "signature_sha256": "8bdd173c7ae3e26d5249e1e917093d14820c5089721936bda176baecaaf88740",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 4,
+      "family": "RSDP",
+      "category": 3,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_04\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 29853,
+          "signature_sha256": "dd457d9b951c38295e3c65586d2aa66796f46bac71a70f4fa1f2da1824388d8c",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_04\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 29853,
+          "signature_sha256": "66093f1b9befb9c6a46a015afa053a561008cd2c57ddb61941057bed43f1454c",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 5,
+      "family": "RSDP",
+      "category": 3,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_05\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 28391,
+          "signature_sha256": "679a7d1f2680b4cd29bcf2f517a6db97785fc8057a4c5a2f3de8b5a975c0dfd1",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_05\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 28391,
+          "signature_sha256": "159818e4c410e6c120ce751d9d4f82888078dacef1cde5e8cb70fcbd8111c115",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 6,
+      "family": "RSDP",
+      "category": 5,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_06\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 74590,
+          "signature_sha256": "6fc494d23e04deebda7487f80ef8f142663f05f0e4b101e42cb2128ccfdc546e",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_06\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 74590,
+          "signature_sha256": "6d91fad4c163c936c0c11b0fdc1668489e121c99a88dff28a420ab8c86b5cdd5",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 7,
+      "family": "RSDP",
+      "category": 5,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_07\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 53527,
+          "signature_sha256": "19dc03241e1f72570b9a480ebdc218b47aba785df56fc3766adfc011947e2611",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_07\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 53527,
+          "signature_sha256": "27fd487812d5cdb30609ed5207af81f100b960bbec0c3a3489eb9c79c466a5a2",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 8,
+      "family": "RSDP",
+      "category": 5,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_08\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 50818,
+          "signature_sha256": "a3050f4840663319d76ca970082a6aaf882e2f800533520aad1c84cda1098968",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_08\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 50818,
+          "signature_sha256": "cd3d3e44b4316ce5acf1e7fad3045b3d6af5196906cdd43ea086ce3dbf7ec1a4",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 9,
+      "family": "RSDPG",
+      "category": 1,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_09\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 11980,
+          "signature_sha256": "9f7aa36d5a89291876ccd4c807bcee580b660d2fafed2322d7130d38f593d992",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_09\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 11980,
+          "signature_sha256": "36c5deab89e7847ec9512244d390627ea59b467ef2515eaa7db37ca45f53aa5d",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 10,
+      "family": "RSDPG",
+      "category": 1,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_10\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 9120,
+          "signature_sha256": "f8ac28bcfb8190bd450054f8ddf0fdb1f04d1a9959b6aaa349dc8c7da4960fa8",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_10\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 9120,
+          "signature_sha256": "23076cd064386ee2bcf24650536af94e2ad35b2e6a10365d5226b124ee7eb0e2",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 11,
+      "family": "RSDPG",
+      "category": 1,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_11\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 8960,
+          "signature_sha256": "9d4d071498069f95763b5294284a6584af22fc83667b3c633b76da573d70c4b7",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_11\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 8960,
+          "signature_sha256": "cc92e60bcb3de5c6545e9465dece5250e9c09a94919bc7d096efbd880ec6fcb7",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 12,
+      "family": "RSDPG",
+      "category": 3,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_12\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 26772,
+          "signature_sha256": "fb01485905316e262eccb08a5e9e698b95ed87756740d1a5c34047b3947313f1",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_12\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 26772,
+          "signature_sha256": "7136e615e5de4cdd6f8ec96d72ccebf76bcecccb78efec07fddc0597b2fd6ea5",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 13,
+      "family": "RSDPG",
+      "category": 3,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_13\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 22464,
+          "signature_sha256": "79a7691ca9f95b74f5474ef7e7f7d210855a59b4f9d6ab0c4482a52227696065",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_13\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 22464,
+          "signature_sha256": "24fbbbfe9ec8478e5084ab5193fd362fe5709c8d1f8a9428070deaa2fa8ab42c",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 14,
+      "family": "RSDPG",
+      "category": 3,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_14\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 20452,
+          "signature_sha256": "d6204f236a2b5c9ff888ab01482cb2e13996f177260bdf917b9716be5c5f1aba",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_14\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 20452,
+          "signature_sha256": "bbf2b51a0726254cefc8f84a25cb79d30dd403b5f7e856ae44b775c0dd2f48b1",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 15,
+      "family": "RSDPG",
+      "category": 5,
+      "mode": "SPEED",
+      "cases": [
+        {
+          "file": "profile_15\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 48102,
+          "signature_sha256": "cc878404fa24a9039af0c3255f054f82473fd632c4d6c0d1b698f7cd10e42e92",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_15\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 48102,
+          "signature_sha256": "900f9d4a63ad06af0df4e4679e839b8d3fbeb4122deaf61788ede62599a881bb",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 16,
+      "family": "RSDPG",
+      "category": 5,
+      "mode": "BALANCED",
+      "cases": [
+        {
+          "file": "profile_16\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 40100,
+          "signature_sha256": "68fe1b66438d52ed80df551b2cf3d41afe6605de7ee38c6ec4306213f16de920",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_16\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 40100,
+          "signature_sha256": "c3c5e5ac58a4c82c5beb7b1da4336a1802dacab1aab46a6afca289b5f6caa7f4",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    },
+    {
+      "profile": 17,
+      "family": "RSDPG",
+      "category": 5,
+      "mode": "SIG_SIZE",
+      "cases": [
+        {
+          "file": "profile_17\\case_0.json",
+          "message_bytes": 32,
+          "signature_bytes": 36454,
+          "signature_sha256": "ec63aa1148c734c6e276975c8ef5ffcdab899e7e348981efc942ccede5a104d8",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        },
+        {
+          "file": "profile_17\\case_1.json",
+          "message_bytes": 137,
+          "signature_bytes": 36454,
+          "signature_sha256": "b96d4504d48a6b7998338cb723964e86fcae4b401957e6daff8802e012cdba7e",
+          "rng_keygen_calls": 1,
+          "rng_sign_calls": 2
+        }
+      ]
+    }
+  ],
+  "test_cases": 36,
+  "signature_bytes": 1094010,
+  "status": "PASS"
+}
