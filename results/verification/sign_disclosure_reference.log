@@ -1,0 +1,40 @@
+PASS profile=00 case=0 T=157 W=82 cap=82 path=82 proof=82
+PASS profile=00 case=1 T=157 W=82 cap=82 path=82 proof=82
+PASS profile=01 case=0 T=256 W=215 cap=108 path=84 proof=84
+PASS profile=01 case=1 T=256 W=215 cap=108 path=79 proof=79
+PASS profile=02 case=0 T=520 W=488 cap=129 path=108 proof=108
+PASS profile=02 case=1 T=520 W=488 cap=129 path=102 proof=102
+PASS profile=03 case=0 T=239 W=125 cap=125 path=125 proof=125
+PASS profile=03 case=1 T=239 W=125 cap=125 path=125 proof=125
+PASS profile=04 case=0 T=384 W=321 cap=165 path=125 proof=125
+PASS profile=04 case=1 T=384 W=321 cap=165 path=134 proof=134
+PASS profile=05 case=0 T=580 W=527 cap=184 path=149 proof=149
+PASS profile=05 case=1 T=580 W=527 cap=184 path=150 proof=150
+PASS profile=06 case=0 T=321 W=167 cap=167 path=167 proof=167
+PASS profile=06 case=1 T=321 W=167 cap=167 path=167 proof=167
+PASS profile=07 case=0 T=512 W=427 cap=220 path=168 proof=168
+PASS profile=07 case=1 T=512 W=427 cap=220 path=169 proof=169
+PASS profile=08 case=0 T=832 W=762 cap=251 path=206 proof=206
+PASS profile=08 case=1 T=832 W=762 cap=251 path=185 proof=185
+PASS profile=09 case=0 T=147 W=76 cap=76 path=76 proof=76
+PASS profile=09 case=1 T=147 W=76 cap=76 path=76 proof=76
+PASS profile=10 case=0 T=256 W=220 cap=101 path=86 proof=86
+PASS profile=10 case=1 T=256 W=220 cap=101 path=74 proof=74
+PASS profile=11 case=0 T=512 W=484 cap=117 path=90 proof=90
+PASS profile=11 case=1 T=512 W=484 cap=117 path=95 proof=95
+PASS profile=12 case=0 T=224 W=119 cap=119 path=119 proof=119
+PASS profile=12 case=1 T=224 W=119 cap=119 path=119 proof=119
+PASS profile=13 case=0 T=268 W=196 cap=138 path=105 proof=105
+PASS profile=13 case=1 T=268 W=196 cap=138 path=103 proof=103
+PASS profile=14 case=0 T=512 W=463 cap=165 path=133 proof=133
+PASS profile=14 case=1 T=512 W=463 cap=165 path=142 proof=142
+PASS profile=15 case=0 T=300 W=153 cap=153 path=153 proof=153
+PASS profile=15 case=1 T=300 W=153 cap=153 path=153 proof=153
+PASS profile=16 case=0 T=356 W=258 cap=185 path=139 proof=139
+PASS profile=16 case=1 T=356 W=258 cap=185 path=140 proof=140
+PASS profile=17 case=0 T=642 W=575 cap=220 path=183 proof=183
+PASS profile=17 case=1 T=642 W=575 cap=220 path=167 proof=167
+PASS: 36 exact C signature path/proof fields and independent Python trees
+PASS: 36 prior seed, commitment and Challenge 2 transcripts
+PASS {'t': 14036, 'seed_words': 88676, 'root_words': 432, 'input_words': 193980, 'output_words': 104376, 'padding_words': 16518, 'xof_calls': 22592}
+PASS: generated disclosure vectors and Quartus project
