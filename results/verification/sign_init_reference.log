@@ -1,0 +1,20 @@
+PASS profile=00 V=3876 W=0 rounds=157 output=4695 x2
+PASS profile=01 V=3876 W=0 rounds=256 output=5091 x2
+PASS profile=02 V=3876 W=0 rounds=520 output=6147 x2
+PASS profile=03 V=8436 W=0 rounds=239 output=10153 x2
+PASS profile=04 V=8436 W=0 rounds=384 output=11023 x2
+PASS profile=05 V=8436 W=0 rounds=580 output=12199 x2
+PASS profile=06 V=15150 W=0 rounds=321 output=18097 x2
+PASS profile=07 V=15150 W=0 rounds=512 output=19625 x2
+PASS profile=08 V=15150 W=0 rounds=832 output=22185 x2
+PASS profile=09 V=684 W=750 rounds=147 output=2166 x2
+PASS profile=10 V=684 W=750 rounds=256 output=2602 x2
+PASS profile=11 V=684 W=750 rounds=512 output=3626 x2
+PASS profile=12 V=1488 W=1560 rounds=224 output=4607 x2
+PASS profile=13 V=1488 W=1560 rounds=268 output=4871 x2
+PASS profile=14 V=1488 W=1560 rounds=512 output=6335 x2
+PASS profile=15 V=2553 W=2784 rounds=300 output=8019 x2
+PASS profile=16 V=2553 W=2784 rounds=356 output=8467 x2
+PASS profile=17 V=2553 W=2784 rounds=642 output=10755 x2
+PASS: 18/18 profiles, 36 C-reference Sign initialization cases
+PASS: generated Sign Init RTL, vectors and evaluation project

@@ -1,0 +1,585 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "profiles": 18,
+  "cases": 36,
+  "input_bytes": 4320,
+  "output_words": 321326,
+  "jobs": [
+    {
+      "profile": 0,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 4695,
+      "rounds": 157,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        628
+      ]
+    },
+    {
+      "profile": 0,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 4695,
+      "rounds": 157,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        628
+      ]
+    },
+    {
+      "profile": 1,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 5091,
+      "rounds": 256,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        1024
+      ]
+    },
+    {
+      "profile": 1,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 5091,
+      "rounds": 256,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        1024
+      ]
+    },
+    {
+      "profile": 2,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 6147,
+      "rounds": 520,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        2080
+      ]
+    },
+    {
+      "profile": 2,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 6147,
+      "rounds": 520,
+      "seed_words": 4,
+      "counts": [
+        64,
+        0,
+        3876,
+        127,
+        0,
+        2080
+      ]
+    },
+    {
+      "profile": 3,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 10153,
+      "rounds": 239,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        1434
+      ]
+    },
+    {
+      "profile": 3,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 10153,
+      "rounds": 239,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        1434
+      ]
+    },
+    {
+      "profile": 4,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 11023,
+      "rounds": 384,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        2304
+      ]
+    },
+    {
+      "profile": 4,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 11023,
+      "rounds": 384,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        2304
+      ]
+    },
+    {
+      "profile": 5,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 12199,
+      "rounds": 580,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        3480
+      ]
+    },
+    {
+      "profile": 5,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 12199,
+      "rounds": 580,
+      "seed_words": 6,
+      "counts": [
+        96,
+        0,
+        8436,
+        187,
+        0,
+        3480
+      ]
+    },
+    {
+      "profile": 6,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 18097,
+      "rounds": 321,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        2568
+      ]
+    },
+    {
+      "profile": 6,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 18097,
+      "rounds": 321,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        2568
+      ]
+    },
+    {
+      "profile": 7,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 19625,
+      "rounds": 512,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        4096
+      ]
+    },
+    {
+      "profile": 7,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 19625,
+      "rounds": 512,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        4096
+      ]
+    },
+    {
+      "profile": 8,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 22185,
+      "rounds": 832,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        6656
+      ]
+    },
+    {
+      "profile": 8,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 22185,
+      "rounds": 832,
+      "seed_words": 8,
+      "counts": [
+        128,
+        0,
+        15150,
+        251,
+        0,
+        6656
+      ]
+    },
+    {
+      "profile": 9,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 2166,
+      "rounds": 147,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        588
+      ]
+    },
+    {
+      "profile": 9,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 2166,
+      "rounds": 147,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        588
+      ]
+    },
+    {
+      "profile": 10,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 2602,
+      "rounds": 256,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        1024
+      ]
+    },
+    {
+      "profile": 10,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 2602,
+      "rounds": 256,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        1024
+      ]
+    },
+    {
+      "profile": 11,
+      "case": 0,
+      "input_bytes": 80,
+      "output_words": 3626,
+      "rounds": 512,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        2048
+      ]
+    },
+    {
+      "profile": 11,
+      "case": 1,
+      "input_bytes": 80,
+      "output_words": 3626,
+      "rounds": 512,
+      "seed_words": 4,
+      "counts": [
+        64,
+        750,
+        684,
+        25,
+        55,
+        2048
+      ]
+    },
+    {
+      "profile": 12,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 4607,
+      "rounds": 224,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        1344
+      ]
+    },
+    {
+      "profile": 12,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 4607,
+      "rounds": 224,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        1344
+      ]
+    },
+    {
+      "profile": 13,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 4871,
+      "rounds": 268,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        1608
+      ]
+    },
+    {
+      "profile": 13,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 4871,
+      "rounds": 268,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        1608
+      ]
+    },
+    {
+      "profile": 14,
+      "case": 0,
+      "input_bytes": 120,
+      "output_words": 6335,
+      "rounds": 512,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        3072
+      ]
+    },
+    {
+      "profile": 14,
+      "case": 1,
+      "input_bytes": 120,
+      "output_words": 6335,
+      "rounds": 512,
+      "seed_words": 6,
+      "counts": [
+        96,
+        1560,
+        1488,
+        40,
+        79,
+        3072
+      ]
+    },
+    {
+      "profile": 15,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 8019,
+      "rounds": 300,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        2400
+      ]
+    },
+    {
+      "profile": 15,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 8019,
+      "rounds": 300,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        2400
+      ]
+    },
+    {
+      "profile": 16,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 8467,
+      "rounds": 356,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        2848
+      ]
+    },
+    {
+      "profile": 16,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 8467,
+      "rounds": 356,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        2848
+      ]
+    },
+    {
+      "profile": 17,
+      "case": 0,
+      "input_bytes": 160,
+      "output_words": 10755,
+      "rounds": 642,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        5136
+      ]
+    },
+    {
+      "profile": 17,
+      "case": 1,
+      "input_bytes": 160,
+      "output_words": 10755,
+      "rounds": 642,
+      "seed_words": 8,
+      "counts": [
+        128,
+        2784,
+        2553,
+        48,
+        106,
+        5136
+      ]
+    }
+  ]
+}
