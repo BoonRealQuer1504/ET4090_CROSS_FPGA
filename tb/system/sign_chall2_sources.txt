@@ -1,0 +1,12 @@
+rtl/keccak/cross_keccak_round.v
+rtl/keccak/cross_keccak_f1600.v
+rtl/keccak/cross_shake.v
+rtl/keccak/cross_shake_dsc.v
+rtl/arithmetic/cross_mod127.v
+rtl/arithmetic/cross_mod509.v
+rtl/system/cross_exp_lut.v
+rtl/sampling/cross_fixed_weight_sampler.v
+rtl/system/cross_challenge2_unit_client.v
+rtl/system/cross_sign_chall2_profile.v
+rtl/system/cross_sign_chall2.v
+tb/system/tb_cross_sign_chall2.sv

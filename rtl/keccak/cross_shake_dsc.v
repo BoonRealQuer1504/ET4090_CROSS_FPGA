@@ -1,10 +1,10 @@
-module cross_shake_dsc (
+module cross_shake_dsc #(parameter MSG_W=16) (
     input  wire        clk,
     input  wire        rst_n,
     input  wire        start,
 
     input  wire        mode_shake256,
-    input  wire [15:0] msg_len,
+    input  wire [MSG_W-1:0] msg_len,
     input  wire [15:0] out_len,
     input  wire [15:0] dsc,
 
@@ -28,11 +28,11 @@ module cross_shake_dsc (
     localparam WAIT_DONE = 3'd4;
 
     reg [2:0]  state;
-    reg [15:0] remaining;
+    reg [MSG_W-1:0] remaining;
     reg [15:0] dsc_reg;
 
     wire        shake_start;
-    wire [15:0] shake_msg_len;
+    wire [MSG_W-1:0] shake_msg_len;
     wire [7:0]  shake_in_data;
     wire        shake_in_valid;
     wire        shake_in_ready;
@@ -40,7 +40,7 @@ module cross_shake_dsc (
     wire        shake_busy;
     wire        shake_done;
 
-    wire bad_length = (msg_len > 16'd65533);
+    wire bad_length = (msg_len > ({MSG_W{1'b1}} - 2));
 
     assign busy = (state != IDLE);
 
@@ -66,7 +66,7 @@ module cross_shake_dsc (
 
     assign out_valid = busy && shake_out_valid;
 
-    cross_shake u_shake (
+    cross_shake #(.MSG_W(MSG_W)) u_shake (
         .clk(clk),
         .rst_n(rst_n),
         .start(shake_start),

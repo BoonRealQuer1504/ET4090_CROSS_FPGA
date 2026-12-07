@@ -1,0 +1,429 @@
+# 
+# set f [open results/simulation/sign_chall2_simulation.log r]
+# file1c5dae78
+# set logtext [read $f]
+# 
+# puts "=== P5.4.5 CHALLENGE2 REGRESSION START ==="
+# === P5.4.5 CHALLENGE2 REGRESSION START ===
+# 
+# if {![file exists work_sign_chall2]} {
+#     vlib work_sign_chall2
+# }
+# 
+# vmap chall2_work work_sign_chall2
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap chall2_work work_sign_chall2 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/sign_chall2_sources.txt r]
+# file177e79b8
+# 
+# while {[gets $f src]>=0} {
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work chall2_work $src
+#     } else {
+#         vlog -work chall2_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:46 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 19:39:46 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:47 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 19:39:47 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:47 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 19:39:47 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:47 on Dec 07,2026
+# vlog -reportprogress 300 -work chall2_work rtl/system/cross_sign_chall2.v 
+# -- Compiling module cross_sign_chall2
+# 
+# Top level modules:
+# 	cross_sign_chall2
+# End time: 19:39:47 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:39:47 on Dec 07,2026
+# vlog -reportprogress 300 -sv -work chall2_work tb/system/tb_cross_sign_chall2.sv 
+# -- Compiling module tb_cross_sign_chall2
+# 
+# Top level modules:
+# 	tb_cross_sign_chall2
+# End time: 19:39:47 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# Complete functional regression.
+# vsim -onfinish stop -voptargs=+acc chall2_work.tb_cross_sign_chall2
+# vsim -onfinish stop -voptargs="+acc" chall2_work.tb_cross_sign_chall2 
+# Start time: 19:39:47 on Dec 07,2026
+# Loading sv_std.std
+# Loading chall2_work.tb_cross_sign_chall2
+# Loading chall2_work.cross_sign_chall2
+# Loading chall2_work.cross_sign_chall2_profile
+# Loading chall2_work.cross_exp_lut
+# Loading chall2_work.cross_mod127
+# Loading chall2_work.cross_mod509
+# Loading chall2_work.cross_shake_dsc
+# Loading chall2_work.cross_shake
+# Loading chall2_work.cross_keccak_f1600
+# Loading chall2_work.cross_keccak_round
+# Loading chall2_work.cross_challenge2_unit_client
+# Loading chall2_work.cross_fixed_weight_sampler
+# 
+# run -all
+# PASS invalid profile, alpha and exponent rejected
+# PASS reset during response generation
+# PASS busy start ignored
+# WAVE overview {310 ns} {1430450 ns}
+# WAVE arithmetic {335 ns} {545 ns}
+# WAVE pack {425 ns} {865 ns}
+# WAVE digest {1410655 ns} {1411905 ns}
+# WAVE sample {1413355 ns} {1414385 ns}
+# WAVE challenge {1426755 ns} {1427285 ns}
+# WAVE stall {435 ns} {645 ns}
+# PASS case=0 profile=0 rounds=157 coeff=19939 packed=17584 hash=17616 weight=82 in=20128 out=37712 xof=2 cycles=143012 stalls=2373
+# PASS case=1 profile=0 rounds=157 coeff=19939 packed=17584 hash=17616 weight=82 in=20128 out=37712 xof=2 cycles=143001 stalls=2366
+# PASS case=2 profile=1 rounds=256 coeff=32512 packed=28672 hash=28704 weight=215 in=32800 out=61472 xof=2 cycles=232955 stalls=3851
+# PASS case=3 profile=1 rounds=256 coeff=32512 packed=28672 hash=28704 weight=215 in=32800 out=61472 xof=2 cycles=232965 stalls=3852
+# PASS case=4 profile=2 rounds=520 coeff=66040 packed=58240 hash=58272 weight=488 in=66592 out=124832 xof=2 cycles=473254 stalls=7813
+# PASS case=5 profile=2 rounds=520 coeff=66040 packed=58240 hash=58272 weight=488 in=66592 out=124832 xof=2 cycles=473230 stalls=7812
+# PASS case=6 profile=3 rounds=239 coeff=44693 packed=39196 hash=39244 weight=125 in=44980 out=84176 xof=2 cycles=321587 stalls=5621
+# PASS case=7 profile=3 rounds=239 coeff=44693 packed=39196 hash=39244 weight=125 in=44980 out=84176 xof=2 cycles=321592 stalls=5622
+# PASS case=8 profile=4 rounds=384 coeff=71808 packed=62976 hash=63024 weight=321 in=72240 out=135216 xof=2 cycles=516698 stalls=9022
+# PASS case=9 profile=4 rounds=384 coeff=71808 packed=62976 hash=63024 weight=321 in=72240 out=135216 xof=2 cycles=516682 stalls=9023
+# PASS case=10 profile=5 rounds=580 coeff=108460 packed=95120 hash=95168 weight=527 in=109088 out=204208 xof=2 cycles=780262 stalls=13618
+# PASS case=11 profile=5 rounds=580 coeff=108460 packed=95120 hash=95168 weight=527 in=109088 out=204208 xof=2 cycles=780297 stalls=13618
+# PASS case=12 profile=6 rounds=321 coeff=80571 packed=70620 hash=70684 weight=167 in=80956 out=151576 xof=2 cycles=578573 stalls=10252
+# PASS case=13 profile=6 rounds=321 coeff=80571 packed=70620 hash=70684 weight=167 in=80956 out=151576 xof=2 cycles=578601 stalls=10250
+# PASS case=14 profile=7 rounds=512 coeff=128512 packed=112640 hash=112704 weight=427 in=129088 out=241728 xof=2 cycles=922301 stalls=16338
+# PASS case=15 profile=7 rounds=512 coeff=128512 packed=112640 hash=112704 weight=427 in=129088 out=241728 xof=2 cycles=922334 stalls=16340
+# PASS case=16 profile=8 rounds=832 coeff=208832 packed=183040 hash=183104 weight=762 in=209728 out=392768 xof=2 cycles=1498880 stalls=26535
+# PASS case=17 profile=8 rounds=832 coeff=208832 packed=183040 hash=183104 weight=762 in=209728 out=392768 xof=2 cycles=1498884 stalls=26534
+# PASS case=18 profile=9 rounds=147 coeff=8085 packed=9114 hash=9146 weight=76 in=8264 out=17378 xof=2 cycles=61609 stalls=897
+# PASS case=19 profile=9 rounds=147 coeff=8085 packed=9114 hash=9146 weight=76 in=8264 out=17378 xof=2 cycles=61626 stalls=899
+# PASS case=20 profile=10 rounds=256 coeff=14080 packed=15872 hash=15904 weight=220 in=14368 out=30240 xof=2 cycles=107016 stalls=1553
+# PASS case=21 profile=10 rounds=256 coeff=14080 packed=15872 hash=15904 weight=220 in=14368 out=30240 xof=2 cycles=106997 stalls=1552
+# PASS case=22 profile=11 rounds=512 coeff=28160 packed=31744 hash=31776 weight=484 in=28704 out=60448 xof=2 cycles=213906 stalls=3086
+# PASS case=23 profile=11 rounds=512 coeff=28160 packed=31744 hash=31776 weight=484 in=28704 out=60448 xof=2 cycles=213890 stalls=3085
+# PASS case=24 profile=12 rounds=224 coeff=17696 packed=19936 hash=19984 weight=119 in=17968 out=37904 xof=2 cycles=133950 stalls=1833
+# PASS case=25 profile=12 rounds=224 coeff=17696 packed=19936 hash=19984 weight=119 in=17968 out=37904 xof=2 cycles=133950 stalls=1832
+# PASS case=26 profile=13 rounds=268 coeff=21172 packed=23852 hash=23900 weight=196 in=21488 out=45340 xof=2 cycles=160319 stalls=2183
+# PASS case=27 profile=13 rounds=268 coeff=21172 packed=23852 hash=23900 weight=196 in=21488 out=45340 xof=2 cycles=160267 stalls=2184
+# PASS case=28 profile=14 rounds=512 coeff=40448 packed=45568 hash=45616 weight=463 in=41008 out=86576 xof=2 cycles=305781 stalls=4168
+# PASS case=29 profile=14 rounds=512 coeff=40448 packed=45568 hash=45616 weight=463 in=41008 out=86576 xof=2 cycles=305781 stalls=4167
+# PASS case=30 profile=15 rounds=300 coeff=31800 packed=36000 hash=36064 weight=153 in=32164 out=68164 xof=2 cycles=239759 stalls=3286
+# PASS case=31 profile=15 rounds=300 coeff=31800 packed=36000 hash=36064 weight=153 in=32164 out=68164 xof=2 cycles=239773 stalls=3286
+# PASS case=32 profile=16 rounds=356 coeff=37736 packed=42720 hash=42784 weight=258 in=38156 out=80876 xof=2 cycles=284408 stalls=3901
+# PASS case=33 profile=16 rounds=356 coeff=37736 packed=42720 hash=42784 weight=258 in=38156 out=80876 xof=2 cycles=284391 stalls=3899
+# PASS case=34 profile=17 rounds=642 coeff=68052 packed=77040 hash=77104 weight=575 in=68758 out=145798 xof=2 cycles=512528 stalls=7014
+# PASS case=35 profile=17 rounds=642 coeff=68052 packed=77040 hash=77104 weight=575 in=68758 out=145798 xof=2 cycles=512561 stalls=7015
+# PASS 18/18 profiles, 36/36 Challenge 2 transactions
+# PASS rounds=14036 coeff=2057192 packed=1939868 in=2072956 out=4012824 stalls=246680
+# PASS P5.4.5 CROSS response and Challenge 2 regression
+# ** Note: $finish    : tb/system/tb_cross_sign_chall2.sv(434)
+#    Time: 149737230 ns  Iteration: 1  Instance: /tb_cross_sign_chall2
+# Break in Module tb_cross_sign_chall2 at tb/system/tb_cross_sign_chall2.sv line 434
+# 
+# quit -sim
+# End time: 19:42:02 on Dec 07,2026, Elapsed time: 0:02:15
+# Errors: 0, Warnings: 0
+# 
+# transcript file results/simulation/sign_chall2_wave.log
+# 
+# close $f
+# 
+# if {[string first "PASS P5.4.5 CROSS response and Challenge 2 regression" $logtext]<0} {
+#     error "Full Challenge 2 regression failed"
+# }
+# 
+# Dedicated waveform capture.
+# vsim -onfinish stop -voptargs=+acc chall2_work.tb_cross_sign_chall2 +WAVE_ONLY
+# vsim -onfinish stop -voptargs="+acc" chall2_work.tb_cross_sign_chall2 "+WAVE_ONLY" 
+# Start time: 19:42:02 on Dec 07,2026
+# Loading sv_std.std
+# Loading chall2_work.tb_cross_sign_chall2
+# Loading chall2_work.cross_sign_chall2
+# Loading chall2_work.cross_sign_chall2_profile
+# Loading chall2_work.cross_exp_lut
+# Loading chall2_work.cross_mod127
+# Loading chall2_work.cross_mod509
+# Loading chall2_work.cross_shake_dsc
+# Loading chall2_work.cross_shake
+# Loading chall2_work.cross_keccak_f1600
+# Loading chall2_work.cross_keccak_round
+# Loading chall2_work.cross_challenge2_unit_client
+# Loading chall2_work.cross_fixed_weight_sampler
+# 
+# set B sim:/tb_cross_sign_chall2
+# sim:/tb_cross_sign_chall2
+# set D $B/dut
+# sim:/tb_cross_sign_chall2/dut
+# set X $D/u_xof
+# sim:/tb_cross_sign_chall2/dut/u_xof
+# set S $D/u_c2/u_sampler
+# sim:/tb_cross_sign_chall2/dut/u_c2/u_sampler
+# 
+# foreach s {
+#     clk rst_n case_id pid start
+#     busy done error
+#     in_data in_valid in_ready
+#     out_kind out_index out_data out_valid out_ready
+# } {
+#     log $B/$s
+# }
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: Radagon  Hostname: DUONGDATDEO  ProcessID: 8536
+#           Attempting to use alternate WLF file "./wlft3mhidq".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft3mhidq
+# 
+# foreach s {
+#     state active_profile t w n b round_id elem
+#     alpha ep up exp_val product add_val y_val
+#     pack_buf pack_bits pack_emit
+#     coeff_idx packed_idx hash_input_count
+#     xof_start xof_busy xof_done
+#     xof_msg_len xof_out_len xof_dsc
+#     xof_in_data xof_in_valid xof_in_ready
+#     c2_start c2_busy c2_done c2_bit c2_index c2_valid
+# } {
+#     log $D/$s
+# }
+# 
+# foreach s {state remaining} {
+#     log $X/$s
+# }
+# 
+# foreach s {
+#     state curr dest width candidate
+#     reject_candidate ram_addr ram_we ram_d
+# } {
+#     log $S/$s
+# }
+# 
+# proc p545_group {title path radix signals} {
+#     add wave -divider $title
+# 
+#     foreach s $signals {
+#         add wave -radix $radix $path/$s
+#     }
+# }
+# 
+# proc p545_wave {kind t0 t1} {
+#     set b sim:/tb_cross_sign_chall2
+#     set d $b/dut
+#     set x $d/u_xof
+#     set s $d/u_c2/u_sampler
+# 
+#     delete wave *
+# 
+#     switch -- $kind {
+#         overview {
+#             p545_group CONTROL $b unsigned {case_id pid}
+#             p545_group STATUS $b binary {busy done error}
+#             p545_group FSM $d unsigned {state round_id elem}
+#             p545_group ENGINE $d binary {xof_busy c2_busy}
+#             p545_group COUNT $d unsigned {coeff_idx packed_idx hash_input_count}
+#             p545_group OUTPUT $b unsigned {out_kind}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#         }
+# 
+#         arithmetic {
+#             p545_group CLOCK $b binary {clk}
+#             p545_group FSM $d unsigned {state round_id elem}
+#             p545_group OPERANDS $d unsigned {alpha ep up exp_val}
+#             p545_group ALU $d unsigned {product add_val y_val}
+#             p545_group OUTPUT $b unsigned {out_kind out_index out_data}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#         }
+# 
+#         pack {
+#             p545_group CONTROL $d unsigned {state elem pack_bits packed_idx}
+#             p545_group BUFFER $d hex {pack_buf}
+#             p545_group EMIT $d binary {pack_emit}
+#             p545_group SHAKE_DATA $d hex {xof_in_data}
+#             p545_group ABSORB $d binary {xof_in_valid xof_in_ready}
+#             p545_group OUTPUT $b unsigned {out_kind out_index out_data}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#         }
+# 
+#         digest {
+#             p545_group FSM $d unsigned {state hash_input_count}
+#             p545_group SHAKE $d binary {xof_start xof_busy xof_done}
+#             p545_group LENGTH $d unsigned {xof_msg_len xof_out_len xof_dsc}
+#             p545_group REMAINING $x unsigned {state remaining}
+#             p545_group OUTPUT $b unsigned {out_kind out_index}
+#             p545_group DIGEST $b hex {out_data}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#         }
+# 
+#         sample {
+#             p545_group CONTROL $d unsigned {state t w}
+#             p545_group SAMPLER $s unsigned {state curr dest width candidate}
+#             p545_group REJECTION $s binary {reject_candidate}
+#             p545_group RAM_ADDR $s unsigned {ram_addr}
+#             p545_group RAM_WRITE $s binary {ram_we ram_d}
+#             p545_group SHAKE $d binary {xof_busy c2_busy}
+#         }
+# 
+#         challenge {
+#             p545_group CONTROL $d unsigned {state t w}
+#             p545_group STATUS $d binary {c2_busy c2_done}
+#             p545_group OUTPUT $b unsigned {out_kind out_index out_data}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#         }
+# 
+#         stall {
+#             p545_group CLOCK $b binary {clk}
+#             p545_group FSM $d unsigned {state packed_idx pack_bits}
+#             p545_group BUFFER $d hex {pack_buf}
+#             p545_group ABSORB $d binary {xof_in_valid xof_in_ready}
+#             p545_group HANDSHAKE $b binary {out_valid out_ready}
+#             p545_group OUTPUT $b unsigned {out_kind out_index out_data}
+#         }
+# 
+#         default {
+#             error "Use overview, arithmetic, pack, digest, sample, challenge, stall"
+#         }
+#     }
+# 
+#     configure wave -signalnamewidth 1
+#     WaveRestoreZoom $t0 $t1
+# }
+# 
+# proc p545_show {kind} {
+#     set f [open results/simulation/sign_chall2_wave.log r]
+#     set logtext [read $f]
+#     close $f
+# 
+#     set pattern [format {WAVE %s \{([0-9]+ ns)\} \{([0-9]+ ns)\}} $kind]
+# 
+#     set found [regexp -all -inline $pattern $logtext]
+# 
+#     if {[llength $found]<3} {
+#         error "No waveform marker"
+#     }
+# 
+#     p545_wave $kind [lindex $found end-1] [lindex $found end]
+# }
+# 
+# view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# run -all
+# PASS invalid profile, alpha and exponent rejected
+# PASS reset during response generation
+# PASS busy start ignored
+# WAVE overview {310 ns} {1430450 ns}
+# WAVE arithmetic {335 ns} {545 ns}
+# WAVE pack {425 ns} {865 ns}
+# WAVE digest {1410655 ns} {1411905 ns}
+# WAVE sample {1413355 ns} {1414385 ns}
+# WAVE challenge {1426755 ns} {1427285 ns}
+# WAVE stall {435 ns} {645 ns}
+# PASS case=0 profile=0 rounds=157 coeff=19939 packed=17584 hash=17616 weight=82 in=20128 out=37712 xof=2 cycles=143012 stalls=2373
+# PASS waveform case 0
+# ** Note: $finish    : tb/system/tb_cross_sign_chall2.sv(434)
+#    Time: 1430450 ns  Iteration: 1  Instance: /tb_cross_sign_chall2
+# Break in Module tb_cross_sign_chall2 at tb/system/tb_cross_sign_chall2.sv line 434
+# 
+# p545_show overview
+p545_show overview
+p545_show arithmetic
+p545_show pack
+p545_show pack
+p545_show digest
+p545_show sample
+p545_show challenge
+p545_show stall
+# End time: 19:50:12 on Dec 07,2026, Elapsed time: 0:08:10
+# Errors: 0, Warnings: 2

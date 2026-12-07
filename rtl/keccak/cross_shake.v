@@ -2,13 +2,13 @@
 // Baseline architecture using the iterative Keccak-f[1600] core.
 // Verilog-2001.
 
-module cross_shake (
+module cross_shake #(parameter MSG_W=16) (
     input  wire        clk,
     input  wire        rst_n,
     input  wire        start,
     input  wire        mode_shake256,
 
-    input  wire [15:0] msg_len,
+    input  wire [MSG_W-1:0] msg_len,
     input  wire [15:0] out_len,
 
     input  wire [7:0]  in_data,
@@ -38,7 +38,7 @@ module cross_shake (
     reg [1:0] perm_purpose;
 
     reg mode_reg;
-    reg [15:0] msg_remaining;
+    reg [MSG_W-1:0] msg_remaining;
     reg [15:0] out_remaining;
 
     reg [7:0] absorb_pos;

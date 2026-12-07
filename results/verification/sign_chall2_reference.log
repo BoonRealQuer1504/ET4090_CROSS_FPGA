@@ -1,0 +1,22 @@
+PASS profile=00 T=157 N=127 W=82 packed=112 hash=17616 x2
+PASS profile=01 T=256 N=127 W=215 packed=112 hash=28704 x2
+PASS profile=02 T=520 N=127 W=488 packed=112 hash=58272 x2
+PASS profile=03 T=239 N=187 W=125 packed=164 hash=39244 x2
+PASS profile=04 T=384 N=187 W=321 packed=164 hash=63024 x2
+PASS profile=05 T=580 N=187 W=527 packed=164 hash=95168 x2
+PASS profile=06 T=321 N=251 W=167 packed=220 hash=70684 x2
+PASS profile=07 T=512 N=251 W=427 packed=220 hash=112704 x2
+PASS profile=08 T=832 N=251 W=762 packed=220 hash=183104 x2
+PASS profile=09 T=147 N=55 W=76 packed=62 hash=9146 x2
+PASS profile=10 T=256 N=55 W=220 packed=62 hash=15904 x2
+PASS profile=11 T=512 N=55 W=484 packed=62 hash=31776 x2
+PASS profile=12 T=224 N=79 W=119 packed=89 hash=19984 x2
+PASS profile=13 T=268 N=79 W=196 packed=89 hash=23900 x2
+PASS profile=14 T=512 N=79 W=463 packed=89 hash=45616 x2
+PASS profile=15 T=300 N=106 W=153 packed=120 hash=36064 x2
+PASS profile=16 T=356 N=106 W=258 packed=120 hash=42784 x2
+PASS profile=17 T=642 N=106 W=575 packed=120 hash=77104 x2
+PASS: 36 exact C signatures, 108 previous rounds, 36 previous Challenge 1 transcripts
+PASS: Python response, packing, long hash and fixed-weight sampling
+PASS {'rounds': 14036, 'coeff': 2057192, 'packed': 1939868, 'hash_bytes': 1941596, 'inputs': 2072956, 'outputs': 4012824}
+PASS: generated Challenge 2 vectors and Quartus project
