@@ -1,0 +1,20 @@
+PASS profile=00 T=157 round=0,78,156 x2 C signature match
+PASS profile=01 T=256 round=0,128,255 x2 C signature match
+PASS profile=02 T=520 round=0,260,519 x2 C signature match
+PASS profile=03 T=239 round=0,119,238 x2 C signature match
+PASS profile=04 T=384 round=0,192,383 x2 C signature match
+PASS profile=05 T=580 round=0,290,579 x2 C signature match
+PASS profile=06 T=321 round=0,160,320 x2 C signature match
+PASS profile=07 T=512 round=0,256,511 x2 C signature match
+PASS profile=08 T=832 round=0,416,831 x2 C signature match
+PASS profile=09 T=147 round=0,73,146 x2 C signature match
+PASS profile=10 T=256 round=0,128,255 x2 C signature match
+PASS profile=11 T=512 round=0,256,511 x2 C signature match
+PASS profile=12 T=224 round=0,112,223 x2 C signature match
+PASS profile=13 T=268 round=0,134,267 x2 C signature match
+PASS profile=14 T=512 round=0,256,511 x2 C signature match
+PASS profile=15 T=300 round=0,150,299 x2 C signature match
+PASS profile=16 T=356 round=0,178,355 x2 C signature match
+PASS profile=17 T=642 round=0,321,641 x2 C signature match
+PASS: 36 exact signatures, 108 sampled rounds, 103590 output records
+PASS: generated round RTL, C trace vectors and Quartus project

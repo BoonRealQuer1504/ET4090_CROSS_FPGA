@@ -1,0 +1,657 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "profiles": 18,
+  "cases": 36,
+  "rounds": 108,
+  "output_words": 103590,
+  "jobs": [
+    {
+      "profile": 0,
+      "case": 0,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 0,
+      "case": 0,
+      "round": 78,
+      "outputs": 843
+    },
+    {
+      "profile": 0,
+      "case": 0,
+      "round": 156,
+      "outputs": 843
+    },
+    {
+      "profile": 0,
+      "case": 1,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 0,
+      "case": 1,
+      "round": 78,
+      "outputs": 843
+    },
+    {
+      "profile": 0,
+      "case": 1,
+      "round": 156,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 0,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 0,
+      "round": 128,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 0,
+      "round": 255,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 1,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 1,
+      "round": 128,
+      "outputs": 843
+    },
+    {
+      "profile": 1,
+      "case": 1,
+      "round": 255,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 0,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 0,
+      "round": 260,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 0,
+      "round": 519,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 1,
+      "round": 0,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 1,
+      "round": 260,
+      "outputs": 843
+    },
+    {
+      "profile": 2,
+      "case": 1,
+      "round": 519,
+      "outputs": 843
+    },
+    {
+      "profile": 3,
+      "case": 0,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 3,
+      "case": 0,
+      "round": 119,
+      "outputs": 1245
+    },
+    {
+      "profile": 3,
+      "case": 0,
+      "round": 238,
+      "outputs": 1245
+    },
+    {
+      "profile": 3,
+      "case": 1,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 3,
+      "case": 1,
+      "round": 119,
+      "outputs": 1245
+    },
+    {
+      "profile": 3,
+      "case": 1,
+      "round": 238,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 0,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 0,
+      "round": 192,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 0,
+      "round": 383,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 1,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 1,
+      "round": 192,
+      "outputs": 1245
+    },
+    {
+      "profile": 4,
+      "case": 1,
+      "round": 383,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 0,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 0,
+      "round": 290,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 0,
+      "round": 579,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 1,
+      "round": 0,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 1,
+      "round": 290,
+      "outputs": 1245
+    },
+    {
+      "profile": 5,
+      "case": 1,
+      "round": 579,
+      "outputs": 1245
+    },
+    {
+      "profile": 6,
+      "case": 0,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 6,
+      "case": 0,
+      "round": 160,
+      "outputs": 1668
+    },
+    {
+      "profile": 6,
+      "case": 0,
+      "round": 320,
+      "outputs": 1668
+    },
+    {
+      "profile": 6,
+      "case": 1,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 6,
+      "case": 1,
+      "round": 160,
+      "outputs": 1668
+    },
+    {
+      "profile": 6,
+      "case": 1,
+      "round": 320,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 0,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 0,
+      "round": 256,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 0,
+      "round": 511,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 1,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 1,
+      "round": 256,
+      "outputs": 1668
+    },
+    {
+      "profile": 7,
+      "case": 1,
+      "round": 511,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 0,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 0,
+      "round": 416,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 0,
+      "round": 831,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 1,
+      "round": 0,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 1,
+      "round": 416,
+      "outputs": 1668
+    },
+    {
+      "profile": 8,
+      "case": 1,
+      "round": 831,
+      "outputs": 1668
+    },
+    {
+      "profile": 9,
+      "case": 0,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 9,
+      "case": 0,
+      "round": 73,
+      "outputs": 452
+    },
+    {
+      "profile": 9,
+      "case": 0,
+      "round": 146,
+      "outputs": 452
+    },
+    {
+      "profile": 9,
+      "case": 1,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 9,
+      "case": 1,
+      "round": 73,
+      "outputs": 452
+    },
+    {
+      "profile": 9,
+      "case": 1,
+      "round": 146,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 0,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 0,
+      "round": 128,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 0,
+      "round": 255,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 1,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 1,
+      "round": 128,
+      "outputs": 452
+    },
+    {
+      "profile": 10,
+      "case": 1,
+      "round": 255,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 0,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 0,
+      "round": 256,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 0,
+      "round": 511,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 1,
+      "round": 0,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 1,
+      "round": 256,
+      "outputs": 452
+    },
+    {
+      "profile": 11,
+      "case": 1,
+      "round": 511,
+      "outputs": 452
+    },
+    {
+      "profile": 12,
+      "case": 0,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 12,
+      "case": 0,
+      "round": 112,
+      "outputs": 672
+    },
+    {
+      "profile": 12,
+      "case": 0,
+      "round": 223,
+      "outputs": 672
+    },
+    {
+      "profile": 12,
+      "case": 1,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 12,
+      "case": 1,
+      "round": 112,
+      "outputs": 672
+    },
+    {
+      "profile": 12,
+      "case": 1,
+      "round": 223,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 0,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 0,
+      "round": 134,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 0,
+      "round": 267,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 1,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 1,
+      "round": 134,
+      "outputs": 672
+    },
+    {
+      "profile": 13,
+      "case": 1,
+      "round": 267,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 0,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 0,
+      "round": 256,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 0,
+      "round": 511,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 1,
+      "round": 0,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 1,
+      "round": 256,
+      "outputs": 672
+    },
+    {
+      "profile": 14,
+      "case": 1,
+      "round": 511,
+      "outputs": 672
+    },
+    {
+      "profile": 15,
+      "case": 0,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 15,
+      "case": 0,
+      "round": 150,
+      "outputs": 875
+    },
+    {
+      "profile": 15,
+      "case": 0,
+      "round": 299,
+      "outputs": 875
+    },
+    {
+      "profile": 15,
+      "case": 1,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 15,
+      "case": 1,
+      "round": 150,
+      "outputs": 875
+    },
+    {
+      "profile": 15,
+      "case": 1,
+      "round": 299,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 0,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 0,
+      "round": 178,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 0,
+      "round": 355,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 1,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 1,
+      "round": 178,
+      "outputs": 875
+    },
+    {
+      "profile": 16,
+      "case": 1,
+      "round": 355,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 0,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 0,
+      "round": 321,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 0,
+      "round": 641,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 1,
+      "round": 0,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 1,
+      "round": 321,
+      "outputs": 875
+    },
+    {
+      "profile": 17,
+      "case": 1,
+      "round": 641,
+      "outputs": 875
+    }
+  ]
+}
