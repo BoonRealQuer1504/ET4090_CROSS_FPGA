@@ -1,0 +1,21 @@
+PASS profile=00 2 C/Python keypairs SK=32 PK=77 V=3504 W=0 E=90
+PASS profile=01 2 C/Python keypairs SK=32 PK=77 V=3504 W=0 E=90
+PASS profile=02 2 C/Python keypairs SK=32 PK=77 V=3504 W=0 E=90
+PASS profile=03 2 C/Python keypairs SK=48 PK=115 V=7589 W=0 E=134
+PASS profile=04 2 C/Python keypairs SK=48 PK=115 V=7589 W=0 E=134
+PASS profile=05 2 C/Python keypairs SK=48 PK=115 V=7589 W=0 E=134
+PASS profile=06 2 C/Python keypairs SK=64 PK=153 V=13587 W=0 E=179
+PASS profile=07 2 C/Python keypairs SK=64 PK=153 V=13587 W=0 E=179
+PASS profile=08 2 C/Python keypairs SK=64 PK=153 V=13587 W=0 E=179
+PASS profile=09 2 C/Python keypairs SK=32 PK=54 V=828 W=710 E=43
+PASS profile=10 2 C/Python keypairs SK=32 PK=54 V=828 W=710 E=43
+PASS profile=11 2 C/Python keypairs SK=32 PK=54 V=828 W=710 E=43
+PASS profile=12 2 C/Python keypairs SK=48 PK=83 V=1777 W=1457 E=68
+PASS profile=13 2 C/Python keypairs SK=48 PK=83 V=1777 W=1457 E=68
+PASS profile=14 2 C/Python keypairs SK=48 PK=83 V=1777 W=1457 E=68
+PASS profile=15 2 C/Python keypairs SK=64 PK=106 V=3024 W=2575 E=85
+PASS profile=16 2 C/Python keypairs SK=64 PK=106 V=3024 W=2575 E=85
+PASS profile=17 2 C/Python keypairs SK=64 PK=106 V=3024 W=2575 E=85
+PASS: 18/18 profiles, 36 actual C-reference keypairs and independent Python keypairs
+PASS: generated KeyGen RTL and evaluation project
+{'reference_revision': '7e9a4d93ab072b7c59f89589d0eb2d90751330fb', 'profiles': 18, 'keypairs': 36, 'input_bytes': 1728, 'output_bytes': 5256}
