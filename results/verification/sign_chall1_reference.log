@@ -1,0 +1,22 @@
+PASS profile=00 T=157 B=32 budget=178 x2
+PASS profile=01 T=256 B=32 budget=272 x2
+PASS profile=02 T=520 B=32 budget=517 x2
+PASS profile=03 T=239 B=48 budget=271 x2
+PASS profile=04 T=384 B=48 budget=407 x2
+PASS profile=05 T=580 B=48 budget=590 x2
+PASS profile=06 T=321 B=64 budget=364 x2
+PASS profile=07 T=512 B=64 budget=544 x2
+PASS profile=08 T=832 B=64 budget=842 x2
+PASS profile=09 T=147 B=32 budget=206 x2
+PASS profile=10 T=256 B=32 budget=336 x2
+PASS profile=11 T=512 B=32 budget=636 x2
+PASS profile=12 T=224 B=48 budget=313 x2
+PASS profile=13 T=268 B=48 budget=366 x2
+PASS profile=14 T=512 B=48 budget=655 x2
+PASS profile=15 T=300 B=64 budget=420 x2
+PASS profile=16 T=356 B=64 budget=488 x2
+PASS profile=17 T=642 B=64 budget=825 x2
+PASS: 36 exact C signatures, 108 previous commitment pairs, independent Python hash/sampling
+PASS: 18/18 profiles, 36 cases, 14036 commitment pairs
+PASS input_words=891530 output_words=21380
+PASS: generated Challenge 1 RTL, vectors and Quartus project
