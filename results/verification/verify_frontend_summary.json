@@ -1,0 +1,419 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "jobs": [
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 0,
+      "input_bytes": 18541,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 1,
+      "input_bytes": 18541,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 2,
+      "input_bytes": 18541,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 3,
+      "input_bytes": 18541,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 4,
+      "input_bytes": 18541,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 0,
+      "profile": 0,
+      "variant": 5,
+      "input_bytes": 18509,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 1,
+      "profile": 0,
+      "variant": 0,
+      "input_bytes": 18646,
+      "challenge_values": 378,
+      "rounds": 157,
+      "weight": 82
+    },
+    {
+      "case": 2,
+      "profile": 1,
+      "variant": 0,
+      "input_bytes": 13261,
+      "challenge_values": 576,
+      "rounds": 256,
+      "weight": 215
+    },
+    {
+      "case": 3,
+      "profile": 1,
+      "variant": 0,
+      "input_bytes": 13366,
+      "challenge_values": 576,
+      "rounds": 256,
+      "weight": 215
+    },
+    {
+      "case": 4,
+      "profile": 2,
+      "variant": 0,
+      "input_bytes": 12541,
+      "challenge_values": 1104,
+      "rounds": 520,
+      "weight": 488
+    },
+    {
+      "case": 5,
+      "profile": 2,
+      "variant": 0,
+      "input_bytes": 12646,
+      "challenge_values": 1104,
+      "rounds": 520,
+      "weight": 488
+    },
+    {
+      "case": 6,
+      "profile": 3,
+      "variant": 0,
+      "input_bytes": 41553,
+      "challenge_values": 574,
+      "rounds": 239,
+      "weight": 125
+    },
+    {
+      "case": 7,
+      "profile": 3,
+      "variant": 0,
+      "input_bytes": 41658,
+      "challenge_values": 574,
+      "rounds": 239,
+      "weight": 125
+    },
+    {
+      "case": 8,
+      "profile": 4,
+      "variant": 0,
+      "input_bytes": 30000,
+      "challenge_values": 864,
+      "rounds": 384,
+      "weight": 321
+    },
+    {
+      "case": 9,
+      "profile": 4,
+      "variant": 0,
+      "input_bytes": 30105,
+      "challenge_values": 864,
+      "rounds": 384,
+      "weight": 321
+    },
+    {
+      "case": 10,
+      "profile": 5,
+      "variant": 0,
+      "input_bytes": 28538,
+      "challenge_values": 1256,
+      "rounds": 580,
+      "weight": 527
+    },
+    {
+      "case": 11,
+      "profile": 5,
+      "variant": 0,
+      "input_bytes": 28643,
+      "challenge_values": 1256,
+      "rounds": 580,
+      "weight": 527
+    },
+    {
+      "case": 12,
+      "profile": 6,
+      "variant": 0,
+      "input_bytes": 74775,
+      "challenge_values": 770,
+      "rounds": 321,
+      "weight": 167
+    },
+    {
+      "case": 13,
+      "profile": 6,
+      "variant": 0,
+      "input_bytes": 74880,
+      "challenge_values": 770,
+      "rounds": 321,
+      "weight": 167
+    },
+    {
+      "case": 14,
+      "profile": 7,
+      "variant": 0,
+      "input_bytes": 53712,
+      "challenge_values": 1152,
+      "rounds": 512,
+      "weight": 427
+    },
+    {
+      "case": 15,
+      "profile": 7,
+      "variant": 0,
+      "input_bytes": 53817,
+      "challenge_values": 1152,
+      "rounds": 512,
+      "weight": 427
+    },
+    {
+      "case": 16,
+      "profile": 8,
+      "variant": 0,
+      "input_bytes": 51003,
+      "challenge_values": 1792,
+      "rounds": 832,
+      "weight": 762
+    },
+    {
+      "case": 17,
+      "profile": 8,
+      "variant": 0,
+      "input_bytes": 51108,
+      "challenge_values": 1792,
+      "rounds": 832,
+      "weight": 762
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 0,
+      "input_bytes": 12066,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 1,
+      "input_bytes": 12066,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 2,
+      "input_bytes": 12066,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 3,
+      "input_bytes": 12066,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 4,
+      "input_bytes": 12066,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "variant": 5,
+      "input_bytes": 12034,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 19,
+      "profile": 9,
+      "variant": 0,
+      "input_bytes": 12171,
+      "challenge_values": 358,
+      "rounds": 147,
+      "weight": 76
+    },
+    {
+      "case": 20,
+      "profile": 10,
+      "variant": 0,
+      "input_bytes": 9206,
+      "challenge_values": 576,
+      "rounds": 256,
+      "weight": 220
+    },
+    {
+      "case": 21,
+      "profile": 10,
+      "variant": 0,
+      "input_bytes": 9311,
+      "challenge_values": 576,
+      "rounds": 256,
+      "weight": 220
+    },
+    {
+      "case": 22,
+      "profile": 11,
+      "variant": 0,
+      "input_bytes": 9046,
+      "challenge_values": 1088,
+      "rounds": 512,
+      "weight": 484
+    },
+    {
+      "case": 23,
+      "profile": 11,
+      "variant": 0,
+      "input_bytes": 9151,
+      "challenge_values": 1088,
+      "rounds": 512,
+      "weight": 484
+    },
+    {
+      "case": 24,
+      "profile": 12,
+      "variant": 0,
+      "input_bytes": 26887,
+      "challenge_values": 544,
+      "rounds": 224,
+      "weight": 119
+    },
+    {
+      "case": 25,
+      "profile": 12,
+      "variant": 0,
+      "input_bytes": 26992,
+      "challenge_values": 544,
+      "rounds": 224,
+      "weight": 119
+    },
+    {
+      "case": 26,
+      "profile": 13,
+      "variant": 0,
+      "input_bytes": 22579,
+      "challenge_values": 632,
+      "rounds": 268,
+      "weight": 196
+    },
+    {
+      "case": 27,
+      "profile": 13,
+      "variant": 0,
+      "input_bytes": 22684,
+      "challenge_values": 632,
+      "rounds": 268,
+      "weight": 196
+    },
+    {
+      "case": 28,
+      "profile": 14,
+      "variant": 0,
+      "input_bytes": 20567,
+      "challenge_values": 1120,
+      "rounds": 512,
+      "weight": 463
+    },
+    {
+      "case": 29,
+      "profile": 14,
+      "variant": 0,
+      "input_bytes": 20672,
+      "challenge_values": 1120,
+      "rounds": 512,
+      "weight": 463
+    },
+    {
+      "case": 30,
+      "profile": 15,
+      "variant": 0,
+      "input_bytes": 48240,
+      "challenge_values": 728,
+      "rounds": 300,
+      "weight": 153
+    },
+    {
+      "case": 31,
+      "profile": 15,
+      "variant": 0,
+      "input_bytes": 48345,
+      "challenge_values": 728,
+      "rounds": 300,
+      "weight": 153
+    },
+    {
+      "case": 32,
+      "profile": 16,
+      "variant": 0,
+      "input_bytes": 40238,
+      "challenge_values": 840,
+      "rounds": 356,
+      "weight": 258
+    },
+    {
+      "case": 33,
+      "profile": 16,
+      "variant": 0,
+      "input_bytes": 40343,
+      "challenge_values": 840,
+      "rounds": 356,
+      "weight": 258
+    },
+    {
+      "case": 34,
+      "profile": 17,
+      "variant": 0,
+      "input_bytes": 36592,
+      "challenge_values": 1412,
+      "rounds": 642,
+      "weight": 575
+    },
+    {
+      "case": 35,
+      "profile": 17,
+      "variant": 0,
+      "input_bytes": 36697,
+      "challenge_values": 1412,
+      "rounds": 642,
+      "weight": 575
+    }
+  ]
+}

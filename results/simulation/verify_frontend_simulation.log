@@ -1,0 +1,510 @@
+# 
+# if {![file exists work_verify_frontend]} {
+#     vlib work_verify_frontend
+# }
+# 
+# vmap verify_frontend_work work_verify_frontend
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_frontend_work work_verify_frontend 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_frontend_sources.txt r]
+# filefc7c228
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_frontend_work $src
+#     } else {
+#         vlog -work verify_frontend_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_verify_frontend.v 
+# -- Compiling module cross_verify_frontend
+# 
+# Top level modules:
+# 	cross_verify_frontend
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -sv -work verify_frontend_work tb/system/tb_cross_verify_frontend.sv 
+# -- Compiling module tb_cross_verify_frontend
+# 
+# Top level modules:
+# 	tb_cross_verify_frontend
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_frontend_work.tb_cross_verify_frontend
+# vsim -onfinish stop verify_frontend_work.tb_cross_verify_frontend 
+# Start time: 19:19:53 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_frontend_work.tb_cross_verify_frontend
+# Loading verify_frontend_work.cross_verify_frontend
+# Loading verify_frontend_work.cross_sign_chall1_profile
+# Loading verify_frontend_work.cross_sign_chall2_profile
+# Loading verify_frontend_work.cross_verify_parse
+# Loading verify_frontend_work.cross_sign_pack_profile
+# Loading verify_frontend_work.cross_keygen_profile
+# Loading verify_frontend_work.cross_sample_unit_v22_client
+# Loading verify_frontend_work.cross_fixed_sampler
+# Loading verify_frontend_work.cross_challenge2_unit_client
+# Loading verify_frontend_work.cross_fixed_weight_sampler
+# Loading verify_frontend_work.cross_shake_dsc
+# Loading verify_frontend_work.cross_shake
+# Loading verify_frontend_work.cross_keccak_f1600
+# Loading verify_frontend_work.cross_keccak_round
+# 
+# run -all
+# PASS malformed headers rejected
+# PASS early last rejected
+# PASS reset during field stall
+# PASS missing final last rejected
+# PASS case=0 profile=0 variant=0 in=18541 values=378 weight=82 cycles=30765 field_stalls=6742 challenge_stalls=111
+# PASS case=0 profile=0 variant=1 in=18541 values=378 weight=82 cycles=30767 field_stalls=6742 challenge_stalls=111
+# PASS case=0 profile=0 variant=2 in=18541 values=378 weight=82 cycles=30763 field_stalls=6742 challenge_stalls=110
+# PASS case=0 profile=0 variant=3 in=18541 values=378 weight=82 cycles=30763 field_stalls=6742 challenge_stalls=110
+# PASS case=0 profile=0 variant=4 in=18541 values=378 weight=82 cycles=30798 field_stalls=6742 challenge_stalls=112
+# PASS case=0 profile=0 variant=5 in=18509 values=378 weight=82 cycles=30717 field_stalls=6731 challenge_stalls=110
+# PASS case=1 profile=0 variant=0 in=18646 values=378 weight=82 cycles=30919 field_stalls=6781 challenge_stalls=111
+# PASS case=2 profile=1 variant=0 in=13261 values=576 weight=215 cycles=23973 field_stalls=4821 challenge_stalls=178
+# PASS case=3 profile=1 variant=0 in=13366 values=576 weight=215 cycles=24129 field_stalls=4860 challenge_stalls=168
+# PASS case=4 profile=2 variant=0 in=12541 values=1104 weight=488 cycles=26637 field_stalls=4561 challenge_stalls=326
+# PASS case=5 profile=2 variant=0 in=12646 values=1104 weight=488 cycles=26773 field_stalls=4599 challenge_stalls=326
+# PASS case=6 profile=3 variant=0 in=41553 values=574 weight=125 cycles=67091 field_stalls=15110 challenge_stalls=178
+# PASS case=7 profile=3 variant=0 in=41658 values=574 weight=125 cycles=67273 field_stalls=15150 challenge_stalls=172
+# PASS case=8 profile=4 variant=0 in=30000 values=864 weight=321 cycles=51634 field_stalls=10911 challenge_stalls=243
+# PASS case=9 profile=4 variant=0 in=30105 values=864 weight=321 cycles=51816 field_stalls=10948 challenge_stalls=260
+# PASS case=10 profile=5 variant=0 in=28538 values=1256 weight=527 cycles=52183 field_stalls=10378 challenge_stalls=360
+# PASS case=11 profile=5 variant=0 in=28643 values=1256 weight=527 cycles=52414 field_stalls=10416 challenge_stalls=364
+# PASS case=12 profile=6 variant=0 in=74775 values=770 weight=167 cycles=119135 field_stalls=27192 challenge_stalls=221
+# PASS case=13 profile=6 variant=0 in=74880 values=770 weight=167 cycles=119349 field_stalls=27228 challenge_stalls=221
+# PASS case=14 profile=7 variant=0 in=53712 values=1152 weight=427 cycles=89503 field_stalls=19533 challenge_stalls=337
+# PASS case=15 profile=7 variant=0 in=53817 values=1152 weight=427 cycles=89719 field_stalls=19567 challenge_stalls=338
+# PASS case=16 profile=8 variant=0 in=51003 values=1792 weight=762 cycles=90134 field_stalls=18547 challenge_stalls=515
+# PASS case=17 profile=8 variant=0 in=51108 values=1792 weight=762 cycles=90333 field_stalls=18584 challenge_stalls=532
+# PASS case=18 profile=9 variant=0 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=1 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=2 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=3 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=102
+# PASS case=18 profile=9 variant=4 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=102
+# PASS case=18 profile=9 variant=5 in=12034 values=358 weight=76 cycles=20774 field_stalls=4377 challenge_stalls=100
+# PASS case=19 profile=9 variant=0 in=12171 values=358 weight=76 cycles=21000 field_stalls=4427 challenge_stalls=99
+# PASS case=20 profile=10 variant=0 in=9206 values=576 weight=220 cycles=17858 field_stalls=3347 challenge_stalls=163
+# PASS case=21 profile=10 variant=0 in=9311 values=576 weight=220 cycles=18006 field_stalls=3386 challenge_stalls=164
+# PASS case=22 profile=11 variant=0 in=9046 values=1088 weight=484 cycles=21142 field_stalls=3291 challenge_stalls=315
+# PASS case=23 profile=11 variant=0 in=9151 values=1088 weight=484 cycles=21294 field_stalls=3328 challenge_stalls=311
+# PASS case=24 profile=12 variant=0 in=26887 values=544 weight=119 cycles=44662 field_stalls=9778 challenge_stalls=155
+# PASS case=25 profile=12 variant=0 in=26992 values=544 weight=119 cycles=44854 field_stalls=9816 challenge_stalls=158
+# PASS case=26 profile=13 variant=0 in=22579 values=632 weight=196 cycles=38827 field_stalls=8210 challenge_stalls=181
+# PASS case=27 profile=13 variant=0 in=22684 values=632 weight=196 cycles=38962 field_stalls=8250 challenge_stalls=181
+# PASS case=28 profile=14 variant=0 in=20567 values=1120 weight=463 cycles=39037 field_stalls=7480 challenge_stalls=324
+# PASS case=29 profile=14 variant=0 in=20672 values=1120 weight=463 cycles=39228 field_stalls=7516 challenge_stalls=331
+# PASS case=30 profile=15 variant=0 in=48240 values=728 weight=153 cycles=78605 field_stalls=17543 challenge_stalls=211
+# PASS case=31 profile=15 variant=0 in=48345 values=728 weight=153 cycles=78797 field_stalls=17579 challenge_stalls=208
+# PASS case=32 profile=16 variant=0 in=40238 values=840 weight=258 cycles=67219 field_stalls=14633 challenge_stalls=246
+# PASS case=33 profile=16 variant=0 in=40343 values=840 weight=258 cycles=67384 field_stalls=14670 challenge_stalls=243
+# PASS case=34 profile=17 variant=0 in=36592 values=1412 weight=575 cycles=65812 field_stalls=13309 challenge_stalls=407
+# PASS case=35 profile=17 variant=0 in=36697 values=1412 weight=575 cycles=66025 field_stalls=13344 challenge_stalls=407
+# PASS busy start ignored; both output streams checked under backpressure
+# PASS transactions=46 bytes=1253551 values=35208
+# PASS P5.5.2b CROSS Verify challenge frontend regression
+# ** Note: $finish    : tb/system/tb_cross_verify_frontend.sv(233)
+#    Time: 21795550 ns  Iteration: 1  Instance: /tb_cross_verify_frontend
+# Break in Module tb_cross_verify_frontend at tb/system/tb_cross_verify_frontend.sv line 233
+# Stopped at tb/system/tb_cross_verify_frontend.sv line 233
+# 
+# quit -sim
+# End time: 19:20:12 on Dec 08,2026, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_frontend_simulation.log r]
+# filefe0d310
+# set result [read $f]
+# 
+# if {![file exists work_verify_frontend]} {
+#     vlib work_verify_frontend
+# }
+# 
+# vmap verify_frontend_work work_verify_frontend
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_frontend_work work_verify_frontend 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_frontend_sources.txt r]
+# filefc7c228
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_frontend_work $src
+#     } else {
+#         vlog -work verify_frontend_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 19:19:52 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:52 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -work verify_frontend_work rtl/system/cross_verify_frontend.v 
+# -- Compiling module cross_verify_frontend
+# 
+# Top level modules:
+# 	cross_verify_frontend
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:19:53 on Dec 08,2026
+# vlog -sv -work verify_frontend_work tb/system/tb_cross_verify_frontend.sv 
+# -- Compiling module tb_cross_verify_frontend
+# 
+# Top level modules:
+# 	tb_cross_verify_frontend
+# End time: 19:19:53 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_frontend_work.tb_cross_verify_frontend
+# vsim -onfinish stop verify_frontend_work.tb_cross_verify_frontend 
+# Start time: 19:19:53 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_frontend_work.tb_cross_verify_frontend
+# Loading verify_frontend_work.cross_verify_frontend
+# Loading verify_frontend_work.cross_sign_chall1_profile
+# Loading verify_frontend_work.cross_sign_chall2_profile
+# Loading verify_frontend_work.cross_verify_parse
+# Loading verify_frontend_work.cross_sign_pack_profile
+# Loading verify_frontend_work.cross_keygen_profile
+# Loading verify_frontend_work.cross_sample_unit_v22_client
+# Loading verify_frontend_work.cross_fixed_sampler
+# Loading verify_frontend_work.cross_challenge2_unit_client
+# Loading verify_frontend_work.cross_fixed_weight_sampler
+# Loading verify_frontend_work.cross_shake_dsc
+# Loading verify_frontend_work.cross_shake
+# Loading verify_frontend_work.cross_keccak_f1600
+# Loading verify_frontend_work.cross_keccak_round
+# 
+# run -all
+# PASS malformed headers rejected
+# PASS early last rejected
+# PASS reset during field stall
+# PASS missing final last rejected
+# PASS case=0 profile=0 variant=0 in=18541 values=378 weight=82 cycles=30765 field_stalls=6742 challenge_stalls=111
+# PASS case=0 profile=0 variant=1 in=18541 values=378 weight=82 cycles=30767 field_stalls=6742 challenge_stalls=111
+# PASS case=0 profile=0 variant=2 in=18541 values=378 weight=82 cycles=30763 field_stalls=6742 challenge_stalls=110
+# PASS case=0 profile=0 variant=3 in=18541 values=378 weight=82 cycles=30763 field_stalls=6742 challenge_stalls=110
+# PASS case=0 profile=0 variant=4 in=18541 values=378 weight=82 cycles=30798 field_stalls=6742 challenge_stalls=112
+# PASS case=0 profile=0 variant=5 in=18509 values=378 weight=82 cycles=30717 field_stalls=6731 challenge_stalls=110
+# PASS case=1 profile=0 variant=0 in=18646 values=378 weight=82 cycles=30919 field_stalls=6781 challenge_stalls=111
+# PASS case=2 profile=1 variant=0 in=13261 values=576 weight=215 cycles=23973 field_stalls=4821 challenge_stalls=178
+# PASS case=3 profile=1 variant=0 in=13366 values=576 weight=215 cycles=24129 field_stalls=4860 challenge_stalls=168
+# PASS case=4 profile=2 variant=0 in=12541 values=1104 weight=488 cycles=26637 field_stalls=4561 challenge_stalls=326
+# PASS case=5 profile=2 variant=0 in=12646 values=1104 weight=488 cycles=26773 field_stalls=4599 challenge_stalls=326
+# PASS case=6 profile=3 variant=0 in=41553 values=574 weight=125 cycles=67091 field_stalls=15110 challenge_stalls=178
+# PASS case=7 profile=3 variant=0 in=41658 values=574 weight=125 cycles=67273 field_stalls=15150 challenge_stalls=172
+# PASS case=8 profile=4 variant=0 in=30000 values=864 weight=321 cycles=51634 field_stalls=10911 challenge_stalls=243
+# PASS case=9 profile=4 variant=0 in=30105 values=864 weight=321 cycles=51816 field_stalls=10948 challenge_stalls=260
+# PASS case=10 profile=5 variant=0 in=28538 values=1256 weight=527 cycles=52183 field_stalls=10378 challenge_stalls=360
+# PASS case=11 profile=5 variant=0 in=28643 values=1256 weight=527 cycles=52414 field_stalls=10416 challenge_stalls=364
+# PASS case=12 profile=6 variant=0 in=74775 values=770 weight=167 cycles=119135 field_stalls=27192 challenge_stalls=221
+# PASS case=13 profile=6 variant=0 in=74880 values=770 weight=167 cycles=119349 field_stalls=27228 challenge_stalls=221
+# PASS case=14 profile=7 variant=0 in=53712 values=1152 weight=427 cycles=89503 field_stalls=19533 challenge_stalls=337
+# PASS case=15 profile=7 variant=0 in=53817 values=1152 weight=427 cycles=89719 field_stalls=19567 challenge_stalls=338
+# PASS case=16 profile=8 variant=0 in=51003 values=1792 weight=762 cycles=90134 field_stalls=18547 challenge_stalls=515
+# PASS case=17 profile=8 variant=0 in=51108 values=1792 weight=762 cycles=90333 field_stalls=18584 challenge_stalls=532
+# PASS case=18 profile=9 variant=0 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=1 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=2 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=103
+# PASS case=18 profile=9 variant=3 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=102
+# PASS case=18 profile=9 variant=4 in=12066 values=358 weight=76 cycles=20827 field_stalls=4389 challenge_stalls=102
+# PASS case=18 profile=9 variant=5 in=12034 values=358 weight=76 cycles=20774 field_stalls=4377 challenge_stalls=100
+# PASS case=19 profile=9 variant=0 in=12171 values=358 weight=76 cycles=21000 field_stalls=4427 challenge_stalls=99
+# PASS case=20 profile=10 variant=0 in=9206 values=576 weight=220 cycles=17858 field_stalls=3347 challenge_stalls=163
+# PASS case=21 profile=10 variant=0 in=9311 values=576 weight=220 cycles=18006 field_stalls=3386 challenge_stalls=164
+# PASS case=22 profile=11 variant=0 in=9046 values=1088 weight=484 cycles=21142 field_stalls=3291 challenge_stalls=315
+# PASS case=23 profile=11 variant=0 in=9151 values=1088 weight=484 cycles=21294 field_stalls=3328 challenge_stalls=311
+# PASS case=24 profile=12 variant=0 in=26887 values=544 weight=119 cycles=44662 field_stalls=9778 challenge_stalls=155
+# PASS case=25 profile=12 variant=0 in=26992 values=544 weight=119 cycles=44854 field_stalls=9816 challenge_stalls=158
+# PASS case=26 profile=13 variant=0 in=22579 values=632 weight=196 cycles=38827 field_stalls=8210 challenge_stalls=181
+# PASS case=27 profile=13 variant=0 in=22684 values=632 weight=196 cycles=38962 field_stalls=8250 challenge_stalls=181
+# PASS case=28 profile=14 variant=0 in=20567 values=1120 weight=463 cycles=39037 field_stalls=7480 challenge_stalls=324
+# PASS case=29 profile=14 variant=0 in=20672 values=1120 weight=463 cycles=39228 field_stalls=7516 challenge_stalls=331
+# PASS case=30 profile=15 variant=0 in=48240 values=728 weight=153 cycles=78605 field_stalls=17543 challenge_stalls=211
+# PASS case=31 profile=15 variant=0 in=48345 values=728 weight=153 cycles=78797 field_stalls=17579 challenge_stalls=208
+# PASS case=32 profile=16 variant=0 in=40238 values=840 weight=258 cycles=67219 field_stalls=14633 challenge_stalls=246
+# PASS case=33 profile=16 variant=0 in=40343 values=840 weight=258 cycles=67384 field_stalls=14670 challenge_stalls=243
+# PASS case=34 profile=17 variant=0 in=36592 values=1412 weight=575 cycles=65812 field_stalls=13309 challenge_stalls=407
+# PASS case=35 profile=17 variant=0 in=36697 values=1412 weight=575 cycles=66025 field_stalls=13344 challenge_stalls=407
+# PASS busy start ignored; both output streams checked under backpressure
+# PASS transactions=46 bytes=1253551 values=35208
+# PASS P5.5.2b CROSS Verify challenge frontend regression
+# ** Note: $finish    : tb/system/tb_cross_verify_frontend.sv(233)
+#    Time: 21795550 ns  Iteration: 1  Instance: /tb_cross_verify_frontend
+# Break in Module tb_cross_verify_frontend at tb/system/tb_cross_verify_frontend.sv line 233
+# Stopped at tb/system/tb_cross_verify_frontend.sv line 233
+# 
+# quit -sim
+# End time: 19:20:12 on Dec 08,2026, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_frontend_simulation.log r]
+# filefe0d310
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.2b CROSS Verify challenge frontend regression" $result]<0} {
+#     error "Verify frontend regression failed"
+# }
+# 
+# quit -f -code 0
