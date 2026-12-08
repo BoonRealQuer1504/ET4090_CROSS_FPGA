@@ -1,0 +1,846 @@
+# 
+# if {![file exists work_verify_round_hidden]} {
+#     vlib work_verify_round_hidden
+# }
+# 
+# vmap verify_round_hidden_work work_verify_round_hidden
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_round_hidden_work work_verify_round_hidden 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_round_hidden_sources.txt r]
+# filefd228b8
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+# 
+#         vlog -sv -work verify_round_hidden_work $src
+# 
+#     } else {
+# 
+#         vlog -work verify_round_hidden_work $src
+# 
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:03 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 00:12:03 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_verify_round_hidden.v 
+# -- Compiling module cross_verify_round_hidden
+# 
+# Top level modules:
+# 	cross_verify_round_hidden
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -sv -work verify_round_hidden_work tb/system/tb_cross_verify_round_hidden.sv 
+# -- Compiling module tb_cross_verify_round_hidden
+# 
+# Top level modules:
+# 	tb_cross_verify_round_hidden
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_round_hidden_work.tb_cross_verify_round_hidden
+# vsim -onfinish stop verify_round_hidden_work.tb_cross_verify_round_hidden 
+# Start time: 00:12:05 on Dec 09,2026
+# Loading sv_std.std
+# Loading verify_round_hidden_work.tb_cross_verify_round_hidden
+# Loading verify_round_hidden_work.cross_verify_round_hidden
+# Loading verify_round_hidden_work.cross_vector_profile
+# Loading verify_round_hidden_work.cross_keygen_profile
+# Loading verify_round_hidden_work.cross_sign_pack_profile
+# Loading verify_round_hidden_work.cross_mod127
+# Loading verify_round_hidden_work.cross_mod509
+# Loading verify_round_hidden_work.cross_verify_unpack
+# Loading verify_round_hidden_work.cross_sdp_ram
+# Loading verify_round_hidden_work.cross_vector_engine
+# Loading verify_round_hidden_work.cross_exp_lut
+# Loading verify_round_hidden_work.cross_arithmetic_unit_timing
+# Loading verify_round_hidden_work.cross_arithmetic_unit
+# Loading verify_round_hidden_work.cross_mod7
+# Loading verify_round_hidden_work.cross_shake_dsc
+# Loading verify_round_hidden_work.cross_shake
+# Loading verify_round_hidden_work.cross_keccak_f1600
+# Loading verify_round_hidden_work.cross_keccak_round
+# 
+# run -all
+# PASS invalid profile and missing context rejected
+# PASS illegal matrix coefficient rejected
+# PASS reset during context load
+# PASS case=0 profile=0 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=0 profile=0 round=0 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=90 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=156 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=156 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=1 profile=0 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=1 profile=0 round=4 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=74 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=152 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=152 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=2 profile=1 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=2 profile=1 round=1 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=118 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=253 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=253 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=3 profile=1 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=3 profile=1 round=4 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=100 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=242 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=242 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=4 profile=2 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=4 profile=2 round=3 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=232 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=499 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=499 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=5 profile=2 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=5 profile=2 round=17 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=224 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=502 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=502 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=6 profile=3 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=6 profile=3 round=0 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=124 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=235 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=235 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=7 profile=3 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=7 profile=3 round=1 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=112 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=238 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=238 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=8 profile=4 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=8 profile=4 round=1 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=178 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=379 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=379 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=9 profile=4 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=9 profile=4 round=5 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=190 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=380 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=380 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=10 profile=5 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=10 profile=5 round=18 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=373 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=579 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=579 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=11 profile=5 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=11 profile=5 round=6 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=250 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=566 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=566 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=12 profile=6 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=12 profile=6 round=1 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=147 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=320 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=320 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=13 profile=6 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=13 profile=6 round=0 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=173 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=319 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=319 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=14 profile=7 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=14 profile=7 round=0 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=285 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=494 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=494 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=15 profile=7 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=15 profile=7 round=3 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=248 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=501 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=501 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=16 profile=8 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=16 profile=8 round=5 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=431 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=825 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=825 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=17 profile=8 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=17 profile=8 round=9 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=450 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=828 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=828 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=18 profile=9 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=18 profile=9 round=0 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=78 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=144 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=144 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=19 profile=9 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=19 profile=9 round=2 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=76 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=142 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=142 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=20 profile=10 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=20 profile=10 round=0 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=107 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=241 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=241 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=21 profile=10 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=21 profile=10 round=12 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=135 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=252 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=252 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=22 profile=11 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=22 profile=11 round=27 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=314 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=478 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=478 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=23 profile=11 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=23 profile=11 round=1 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=255 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=504 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=504 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=24 profile=12 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=24 profile=12 round=1 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=114 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=222 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=222 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=25 profile=12 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=25 profile=12 round=3 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=119 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=218 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=218 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=26 profile=13 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=26 profile=13 round=0 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=122 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=251 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=251 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=27 profile=13 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=27 profile=13 round=4 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=123 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=264 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=264 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=28 profile=14 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=28 profile=14 round=2 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=217 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=501 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=501 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=29 profile=14 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=29 profile=14 round=13 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=225 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=486 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=486 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=30 profile=15 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=30 profile=15 round=0 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=142 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=297 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=297 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=31 profile=15 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=31 profile=15 round=1 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=153 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=296 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=296 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS case=32 profile=16 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=32 profile=16 round=0 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=199 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=352 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=352 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=33 profile=16 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=33 profile=16 round=1 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=172 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=348 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=348 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS case=34 profile=17 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=34 profile=17 round=3 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=320 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=640 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=640 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=35 profile=17 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=35 profile=17 round=4 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=311 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=641 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=641 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS wrong context, invalid round and alpha rejected; busy start ignored
+# PASS rounds=108 contexts=36 rejects=36 in=262563 out=24858 hashes=108 stalls=22518
+# PASS P5.5.4 CROSS Verify hidden round regression
+# ** Note: $finish    : tb/system/tb_cross_verify_round_hidden.sv(401)
+#    Time: 52735360 ns  Iteration: 1  Instance: /tb_cross_verify_round_hidden
+# Break in Module tb_cross_verify_round_hidden at tb/system/tb_cross_verify_round_hidden.sv line 401
+# Stopped at tb/system/tb_cross_verify_round_hidden.sv line 401
+# 
+# quit -sim
+# End time: 00:14:10 on Dec 09,2026, Elapsed time: 0:02:05
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_round_hidden_simulation.log r]
+# filefd24ff0
+# set result [read $f]
+# 
+# if {![file exists work_verify_round_hidden]} {
+#     vlib work_verify_round_hidden
+# }
+# 
+# vmap verify_round_hidden_work work_verify_round_hidden
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_round_hidden_work work_verify_round_hidden 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_round_hidden_sources.txt r]
+# filefd228b8
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+# 
+#         vlog -sv -work verify_round_hidden_work $src
+# 
+#     } else {
+# 
+#         vlog -work verify_round_hidden_work $src
+# 
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:03 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 00:12:03 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:04 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 00:12:04 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -work verify_round_hidden_work rtl/system/cross_verify_round_hidden.v 
+# -- Compiling module cross_verify_round_hidden
+# 
+# Top level modules:
+# 	cross_verify_round_hidden
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:12:05 on Dec 09,2026
+# vlog -sv -work verify_round_hidden_work tb/system/tb_cross_verify_round_hidden.sv 
+# -- Compiling module tb_cross_verify_round_hidden
+# 
+# Top level modules:
+# 	tb_cross_verify_round_hidden
+# End time: 00:12:05 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_round_hidden_work.tb_cross_verify_round_hidden
+# vsim -onfinish stop verify_round_hidden_work.tb_cross_verify_round_hidden 
+# Start time: 00:12:05 on Dec 09,2026
+# Loading sv_std.std
+# Loading verify_round_hidden_work.tb_cross_verify_round_hidden
+# Loading verify_round_hidden_work.cross_verify_round_hidden
+# Loading verify_round_hidden_work.cross_vector_profile
+# Loading verify_round_hidden_work.cross_keygen_profile
+# Loading verify_round_hidden_work.cross_sign_pack_profile
+# Loading verify_round_hidden_work.cross_mod127
+# Loading verify_round_hidden_work.cross_mod509
+# Loading verify_round_hidden_work.cross_verify_unpack
+# Loading verify_round_hidden_work.cross_sdp_ram
+# Loading verify_round_hidden_work.cross_vector_engine
+# Loading verify_round_hidden_work.cross_exp_lut
+# Loading verify_round_hidden_work.cross_arithmetic_unit_timing
+# Loading verify_round_hidden_work.cross_arithmetic_unit
+# Loading verify_round_hidden_work.cross_mod7
+# Loading verify_round_hidden_work.cross_shake_dsc
+# Loading verify_round_hidden_work.cross_shake
+# Loading verify_round_hidden_work.cross_keccak_f1600
+# Loading verify_round_hidden_work.cross_keccak_round
+# 
+# run -all
+# PASS invalid profile and missing context rejected
+# PASS illegal matrix coefficient rejected
+# PASS reset during context load
+# PASS case=0 profile=0 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=0 profile=0 round=0 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=90 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=156 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=0 profile=0 round=156 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=1 profile=0 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=1 profile=0 round=4 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=74 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=152 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=1 profile=0 round=152 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=2 profile=1 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=2 profile=1 round=1 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=118 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=253 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=2 profile=1 round=253 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=3 profile=1 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=3 profile=1 round=4 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=100 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=242 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=3 profile=1 round=242 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=4 profile=2 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=4 profile=2 round=3 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=232 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=499 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=4 profile=2 round=499 context=0 variant=1 in=144 out=0 error=1 hashes=0 cycles=280 stalls=0
+# PASS case=5 profile=2 round=0 context=1 variant=0 in=3921 out=0 error=0 hashes=0 cycles=4725 stalls=0
+# PASS case=5 profile=2 round=17 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=224 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=502 context=0 variant=0 in=224 out=191 error=0 hashes=1 cycles=29458 stalls=177
+# PASS case=5 profile=2 round=502 context=0 variant=2 in=192 out=0 error=1 hashes=0 cycles=712 stalls=0
+# PASS case=6 profile=3 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=6 profile=3 round=0 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=124 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=235 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=6 profile=3 round=235 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=7 profile=3 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=7 profile=3 round=1 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=112 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=238 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=7 profile=3 round=238 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=8 profile=4 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=8 profile=4 round=1 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=178 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=379 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=8 profile=4 round=379 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=9 profile=4 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=9 profile=4 round=5 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=190 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=380 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=9 profile=4 round=380 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=10 profile=5 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=10 profile=5 round=18 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=373 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=579 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=10 profile=5 round=579 context=0 variant=1 in=212 out=0 error=1 hashes=0 cycles=411 stalls=0
+# PASS case=11 profile=5 round=0 context=1 variant=0 in=8503 out=0 error=0 hashes=0 cycles=10142 stalls=0
+# PASS case=11 profile=5 round=6 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=250 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=566 context=0 variant=0 in=331 out=283 error=0 hashes=1 cycles=62493 stalls=259
+# PASS case=11 profile=5 round=566 context=0 variant=2 in=283 out=0 error=1 hashes=0 cycles=1046 stalls=0
+# PASS case=12 profile=6 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=12 profile=6 round=1 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=147 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=320 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=12 profile=6 round=320 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=13 profile=6 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=13 profile=6 round=0 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=173 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=319 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=13 profile=6 round=319 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=14 profile=7 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=14 profile=7 round=0 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=285 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=494 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=14 profile=7 round=494 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=15 profile=7 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=15 profile=7 round=3 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=248 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=501 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=15 profile=7 round=501 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=16 profile=8 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=16 profile=8 round=5 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=431 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=825 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=16 profile=8 round=825 context=0 variant=1 in=284 out=0 error=1 hashes=0 cycles=550 stalls=0
+# PASS case=17 profile=8 round=0 context=1 variant=0 in=15239 out=0 error=0 hashes=0 cycles=18072 stalls=0
+# PASS case=17 profile=8 round=9 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=450 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=828 context=0 variant=0 in=443 out=379 error=0 hashes=1 cycles=110635 stalls=349
+# PASS case=17 profile=8 round=828 context=0 variant=2 in=379 out=0 error=1 hashes=0 cycles=1401 stalls=0
+# PASS case=18 profile=9 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=18 profile=9 round=0 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=78 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=144 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=18 profile=9 round=144 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=19 profile=9 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=19 profile=9 round=2 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=76 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=142 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=19 profile=9 round=142 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=20 profile=10 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=20 profile=10 round=0 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=107 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=241 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=20 profile=10 round=241 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=21 profile=10 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=21 profile=10 round=12 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=135 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=252 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=21 profile=10 round=252 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=22 profile=11 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=22 profile=11 round=27 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=314 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=478 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=22 profile=11 round=478 context=0 variant=1 in=94 out=0 error=1 hashes=0 cycles=160 stalls=0
+# PASS case=23 profile=11 round=0 context=1 variant=0 in=1456 out=0 error=0 hashes=0 cycles=1758 stalls=0
+# PASS case=23 profile=11 round=1 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=255 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=504 context=0 variant=0 in=148 out=119 error=0 hashes=1 cycles=11308 stalls=106
+# PASS case=23 profile=11 round=504 context=0 variant=2 in=116 out=0 error=1 hashes=0 cycles=320 stalls=0
+# PASS case=24 profile=12 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=24 profile=12 round=1 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=114 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=222 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=24 profile=12 round=222 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=25 profile=12 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=25 profile=12 round=3 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=119 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=218 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=25 profile=12 round=218 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=26 profile=13 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=26 profile=13 round=0 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=122 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=251 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=26 profile=13 round=251 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=27 profile=13 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=27 profile=13 round=4 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=123 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=264 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=27 profile=13 round=264 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=28 profile=14 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=28 profile=14 round=2 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=217 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=501 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=28 profile=14 round=501 context=0 variant=1 in=137 out=0 error=1 hashes=0 cycles=233 stalls=0
+# PASS case=29 profile=14 round=0 context=1 variant=0 in=3083 out=0 error=0 hashes=0 cycles=3690 stalls=0
+# PASS case=29 profile=14 round=13 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=225 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=486 context=0 variant=0 in=220 out=175 error=0 hashes=1 cycles=23223 stalls=154
+# PASS case=29 profile=14 round=486 context=0 variant=2 in=172 out=0 error=1 hashes=0 cycles=469 stalls=0
+# PASS case=30 profile=15 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=30 profile=15 round=0 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=142 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=297 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=30 profile=15 round=297 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=31 profile=15 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=31 profile=15 round=1 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=153 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=296 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=31 profile=15 round=296 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS case=32 profile=16 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=32 profile=16 round=0 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=199 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=352 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=32 profile=16 round=352 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=33 profile=16 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=33 profile=16 round=1 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=172 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=348 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=33 profile=16 round=348 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS case=34 profile=17 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=34 profile=17 round=3 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=320 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=640 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=34 profile=17 round=640 context=0 variant=1 in=184 out=0 error=1 hashes=0 cycles=311 stalls=0
+# PASS case=35 profile=17 round=0 context=1 variant=0 in=5379 out=0 error=0 hashes=0 cycles=6389 stalls=0
+# PASS case=35 profile=17 round=4 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=311 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=641 context=0 variant=0 in=290 out=234 error=0 hashes=1 cycles=39810 stalls=206
+# PASS case=35 profile=17 round=641 context=0 variant=2 in=226 out=0 error=1 hashes=0 cycles=616 stalls=0
+# PASS wrong context, invalid round and alpha rejected; busy start ignored
+# PASS rounds=108 contexts=36 rejects=36 in=262563 out=24858 hashes=108 stalls=22518
+# PASS P5.5.4 CROSS Verify hidden round regression
+# ** Note: $finish    : tb/system/tb_cross_verify_round_hidden.sv(401)
+#    Time: 52735360 ns  Iteration: 1  Instance: /tb_cross_verify_round_hidden
+# Break in Module tb_cross_verify_round_hidden at tb/system/tb_cross_verify_round_hidden.sv line 401
+# Stopped at tb/system/tb_cross_verify_round_hidden.sv line 401
+# 
+# quit -sim
+# End time: 00:14:10 on Dec 09,2026, Elapsed time: 0:02:05
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_round_hidden_simulation.log r]
+# filefd24ff0
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.4 CROSS Verify hidden round regression" $result]<0} {
+# 
+#     error "Verify hidden round regression failed"
+# 
+# }
+# 
+# quit -f -code 0
