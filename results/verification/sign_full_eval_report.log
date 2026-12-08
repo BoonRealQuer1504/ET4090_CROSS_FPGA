@@ -1,0 +1,16 @@
+PASS: 36 full Sign transactions, 1094010 byte-exact signature bytes
+PASS: results\verification\sign_full_validation.md
+=== P5.4.9 Full Sign evaluation ===
+Total logic elements: 42,407 / 114,480 ( 37 % )
+Total registers: 20093
+Total memory bits: 1,495,330 / 3,981,312 ( 38 % )
+M9Ks: 211 / 432 ( 49 % )
+Embedded Multiplier 9-bit elements: 8 / 532 ( 2 % )
+Minimum Fmax: 51.26 MHz
+Worst setup slack: 0.492 ns
+Worst hold slack: 0.141 ns
+Worst recovery slack: 9.253 ns
+Worst removal slack: 2.808 ns
+Worst minimum pulse width slack: 9.196 ns
+Unconstrained paths notice: True
+PASS: P5.4.9 integrated Sign resource and constrained timing evaluation

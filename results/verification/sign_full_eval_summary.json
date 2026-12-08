@@ -1,0 +1,38 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "status": "PASS",
+  "metrics": {
+    "cases": 36,
+    "profiles": 18,
+    "input_bytes": 7362,
+    "signature_bytes": 1094010,
+    "cycles": 854801034,
+    "scratch_reads": 9315504,
+    "scratch_writes": 9709344,
+    "output_stalls": 1037415,
+    "memory_stalls": 616854,
+    "target_mhz": 50.0,
+    "fmax_mhz": 51.26,
+    "slack_ns": {
+      "setup": 0.492,
+      "hold": 0.141,
+      "recovery": 9.253,
+      "removal": 2.808,
+      "minimum pulse width": 9.196
+    },
+    "resources": {
+      "Total logic elements": "42,407 / 114,480 ( 37 % )",
+      "Total registers": "20093",
+      "Total memory bits": "1,495,330 / 3,981,312 ( 38 % )",
+      "M9Ks": "211 / 432 ( 49 % )",
+      "Embedded Multiplier 9-bit elements": "8 / 532 ( 2 % )"
+    }
+  },
+  "checks": {
+    "virtual_pin_evaluation": true,
+    "physical_board_signoff": false,
+    "unconstrained_notice": true,
+    "critical_messages": [],
+    "issues": []
+  }
+}
