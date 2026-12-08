@@ -1,0 +1,442 @@
+# 
+# if {![file exists work_verify_seed]} {
+#     vlib work_verify_seed
+# }
+# 
+# vmap verify_seed_work work_verify_seed
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_seed_work work_verify_seed 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_seed_sources.txt r]
+# filefc51310
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_seed_work $src
+#     } else {
+#         vlog -work verify_seed_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/system/cross_verify_seed_rebuild.v 
+# -- Compiling module cross_verify_seed_rebuild
+# 
+# Top level modules:
+# 	cross_verify_seed_rebuild
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -sv -work verify_seed_work tb/system/tb_cross_verify_seed.sv 
+# -- Compiling module tb_cross_verify_seed
+# 
+# Top level modules:
+# 	tb_cross_verify_seed
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_seed_work.tb_cross_verify_seed
+# vsim -onfinish stop verify_seed_work.tb_cross_verify_seed 
+# Start time: 19:45:24 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_seed_work.tb_cross_verify_seed
+# Loading verify_seed_work.cross_verify_seed_rebuild
+# Loading verify_seed_work.cross_disclosure_layout
+# Loading verify_seed_work.cross_tree_disclosure_ctrl
+# Loading verify_seed_work.cross_tree_memory
+# Loading verify_seed_work.cross_sdp_ram
+# Loading verify_seed_work.cross_shake_dsc
+# Loading verify_seed_work.cross_shake
+# Loading verify_seed_work.cross_keccak_f1600
+# Loading verify_seed_work.cross_keccak_round
+# 
+# run -all
+# PASS malformed headers rejected
+# PASS reset during salt load
+# PASS case=0 profile=0 variant=0 in=493 out=328 error=0 published=82 hashes=0 cycles=3099 stalls=449
+# PASS case=0 profile=0 variant=1 in=493 out=328 error=0 published=82 hashes=0 cycles=3099 stalls=449
+# PASS case=0 profile=0 variant=3 in=165 out=0 error=1 published=0 hashes=0 cycles=198 stalls=0
+# PASS case=1 profile=0 variant=0 in=493 out=328 error=0 published=82 hashes=0 cycles=3116 stalls=468
+# PASS case=2 profile=1 variant=0 in=696 out=860 error=0 published=84 hashes=131 cycles=25996 stalls=1091
+# PASS case=2 profile=1 variant=1 in=696 out=860 error=0 published=84 hashes=131 cycles=25996 stalls=1091
+# PASS case=2 profile=1 variant=2 in=696 out=0 error=1 published=84 hashes=0 cycles=3175 stalls=0
+# PASS case=3 profile=1 variant=0 in=696 out=860 error=0 published=79 hashes=136 cycles=26646 stalls=1110
+# PASS case=3 profile=1 variant=2 in=696 out=0 error=1 published=79 hashes=0 cycles=3171 stalls=0
+# PASS case=4 profile=2 variant=0 in=1044 out=1952 error=0 published=108 hashes=380 cycles=67576 stalls=2319
+# PASS case=4 profile=2 variant=2 in=1044 out=0 error=1 published=108 hashes=0 cycles=5979 stalls=0
+# PASS case=5 profile=2 variant=0 in=1044 out=1952 error=0 published=102 hashes=386 cycles=68366 stalls=2345
+# PASS case=5 profile=2 variant=2 in=1044 out=0 error=1 published=102 hashes=0 cycles=5981 stalls=0
+# PASS case=6 profile=3 variant=0 in=1001 out=750 error=0 published=125 hashes=0 cycles=6281 stalls=1203
+# PASS case=7 profile=3 variant=0 in=1001 out=750 error=0 published=125 hashes=0 cycles=6257 stalls=1187
+# PASS case=8 profile=4 variant=0 in=1386 out=1926 error=0 published=125 hashes=196 cycles=52006 stalls=2991
+# PASS case=8 profile=4 variant=2 in=1386 out=0 error=1 published=125 hashes=0 cycles=5166 stalls=0
+# PASS case=9 profile=4 variant=0 in=1386 out=1926 error=0 published=134 hashes=187 cycles=50446 stalls=3010
+# PASS case=9 profile=4 variant=2 in=1386 out=0 error=1 published=134 hashes=0 cycles=5162 stalls=0
+# PASS case=10 profile=5 variant=0 in=1696 out=3162 error=0 published=149 hashes=378 cycles=93584 stalls=4907
+# PASS case=10 profile=5 variant=2 in=1696 out=0 error=1 published=149 hashes=0 cycles=7300 stalls=0
+# PASS case=11 profile=5 variant=0 in=1696 out=3162 error=0 published=150 hashes=377 cycles=93401 stalls=4902
+# PASS case=11 profile=5 variant=2 in=1696 out=0 error=1 published=150 hashes=0 cycles=7297 stalls=0
+# PASS case=12 profile=6 variant=0 in=1673 out=1336 error=0 published=167 hashes=0 cycles=10474 stalls=2255
+# PASS case=13 profile=6 variant=0 in=1673 out=1336 error=0 published=167 hashes=0 cycles=10451 stalls=2239
+# PASS case=14 profile=7 variant=0 in=2288 out=3416 error=0 published=168 hashes=259 cycles=85966 stalls=5520
+# PASS case=14 profile=7 variant=2 in=2288 out=0 error=1 published=168 hashes=0 cycles=7412 stalls=0
+# PASS case=15 profile=7 variant=0 in=2288 out=3416 error=0 published=169 hashes=258 cycles=85731 stalls=5513
+# PASS case=15 profile=7 variant=2 in=2288 out=0 error=1 published=169 hashes=0 cycles=7407 stalls=0
+# PASS case=16 profile=8 variant=0 in=2856 out=6096 error=0 published=206 hashes=556 cycles=171451 stalls=9946
+# PASS case=16 profile=8 variant=2 in=2856 out=0 error=1 published=206 hashes=0 cycles=10985 stalls=0
+# PASS case=17 profile=8 variant=0 in=2856 out=6096 error=0 published=185 hashes=577 cycles=176151 stalls=9979
+# PASS case=17 profile=8 variant=2 in=2856 out=0 error=1 published=185 hashes=0 cycles=10969 stalls=0
+# PASS case=18 profile=9 variant=0 in=459 out=304 error=0 published=76 hashes=0 cycles=2906 stalls=440
+# PASS case=18 profile=9 variant=4 in=9 out=0 error=1 published=0 hashes=0 cycles=15 stalls=0
+# PASS case=19 profile=9 variant=0 in=459 out=304 error=0 published=76 hashes=0 cycles=2881 stalls=410
+# PASS case=20 profile=10 variant=0 in=668 out=880 error=0 published=86 hashes=134 cycles=26391 stalls=1073
+# PASS case=20 profile=10 variant=2 in=668 out=0 error=1 published=86 hashes=0 cycles=3142 stalls=0
+# PASS case=21 profile=10 variant=0 in=668 out=880 error=0 published=74 hashes=146 cycles=27926 stalls=1087
+# PASS case=21 profile=10 variant=2 in=668 out=0 error=1 published=74 hashes=0 cycles=3139 stalls=0
+# PASS case=22 profile=11 variant=0 in=988 out=1936 error=0 published=90 hashes=394 cycles=69051 stalls=2288
+# PASS case=22 profile=11 variant=2 in=988 out=0 error=1 published=90 hashes=0 cycles=5831 stalls=0
+# PASS case=23 profile=11 variant=0 in=988 out=1936 error=0 published=95 hashes=389 cycles=68431 stalls=2306
+# PASS case=23 profile=11 variant=2 in=988 out=0 error=1 published=95 hashes=0 cycles=5828 stalls=0
+# PASS case=24 profile=12 variant=0 in=950 out=714 error=0 published=119 hashes=0 cycles=5946 stalls=1141
+# PASS case=25 profile=12 variant=0 in=950 out=714 error=0 published=119 hashes=0 cycles=5971 stalls=1166
+# PASS case=26 profile=13 variant=0 in=1108 out=1176 error=0 published=105 hashes=91 cycles=27662 stalls=1823
+# PASS case=26 profile=13 variant=2 in=1108 out=0 error=1 published=105 hashes=0 cycles=3784 stalls=0
+# PASS case=27 profile=13 variant=0 in=1108 out=1176 error=0 published=103 hashes=93 cycles=28026 stalls=1841
+# PASS case=27 profile=13 variant=2 in=1108 out=0 error=1 published=103 hashes=0 cycles=3780 stalls=0
+# PASS case=28 profile=14 variant=0 in=1514 out=2778 error=0 published=133 hashes=330 cycles=81996 stalls=4373
+# PASS case=28 profile=14 variant=2 in=1514 out=0 error=1 published=133 hashes=0 cycles=6474 stalls=0
+# PASS case=29 profile=14 variant=0 in=1514 out=2778 error=0 published=142 hashes=321 cycles=80352 stalls=4299
+# PASS case=29 profile=14 variant=2 in=1514 out=0 error=1 published=142 hashes=0 cycles=6479 stalls=0
+# PASS case=30 profile=15 variant=0 in=1540 out=1224 error=0 published=153 hashes=0 cycles=9626 stalls=2054
+# PASS case=31 profile=15 variant=0 in=1540 out=1224 error=0 published=153 hashes=0 cycles=9611 stalls=2036
+# PASS case=32 profile=16 variant=0 in=1852 out=2064 error=0 published=139 hashes=119 cycles=45071 stalls=3408
+# PASS case=32 profile=16 variant=2 in=1852 out=0 error=1 published=139 hashes=0 cycles=5478 stalls=0
+# PASS case=33 profile=16 variant=0 in=1852 out=2064 error=0 published=140 hashes=118 cycles=44826 stalls=3380
+# PASS case=33 profile=16 variant=2 in=1852 out=0 error=1 published=140 hashes=0 cycles=5484 stalls=0
+# PASS case=34 profile=17 variant=0 in=2418 out=4600 error=0 published=183 hashes=392 cycles=123776 stalls=7470
+# PASS case=34 profile=17 variant=2 in=2418 out=0 error=1 published=183 hashes=0 cycles=8743 stalls=0
+# PASS case=35 profile=17 variant=0 in=2418 out=4600 error=0 published=167 hashes=408 cycles=127344 stalls=7478
+# PASS case=35 profile=17 variant=2 in=2418 out=0 error=1 published=167 hashes=0 cycles=8735 stalls=0
+# PASS busy start ignored; seed order and backpressure checked
+# PASS transactions=64 accepted_structural=38 rejected_structural=26 in=87651 out=72192 hashes=6887
+# PASS P5.5.3 CROSS Verify seed reconstruction regression
+# ** Note: $finish    : tb/system/tb_cross_verify_seed.sv(177)
+#    Time: 20011500 ns  Iteration: 1  Instance: /tb_cross_verify_seed
+# Break in Module tb_cross_verify_seed at tb/system/tb_cross_verify_seed.sv line 177
+# Stopped at tb/system/tb_cross_verify_seed.sv line 177
+# 
+# quit -sim
+# End time: 19:46:05 on Dec 08,2026, Elapsed time: 0:00:41
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_seed_simulation.log r]
+# filefe50588
+# set result [read $f]
+# 
+# if {![file exists work_verify_seed]} {
+#     vlib work_verify_seed
+# }
+# 
+# vmap verify_seed_work work_verify_seed
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_seed_work work_verify_seed 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_seed_sources.txt r]
+# filefc51310
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_seed_work $src
+#     } else {
+#         vlog -work verify_seed_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 19:45:22 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:22 on Dec 08,2026
+# vlog -work verify_seed_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -work verify_seed_work rtl/system/cross_verify_seed_rebuild.v 
+# -- Compiling module cross_verify_seed_rebuild
+# 
+# Top level modules:
+# 	cross_verify_seed_rebuild
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:45:23 on Dec 08,2026
+# vlog -sv -work verify_seed_work tb/system/tb_cross_verify_seed.sv 
+# -- Compiling module tb_cross_verify_seed
+# 
+# Top level modules:
+# 	tb_cross_verify_seed
+# End time: 19:45:23 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_seed_work.tb_cross_verify_seed
+# vsim -onfinish stop verify_seed_work.tb_cross_verify_seed 
+# Start time: 19:45:24 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_seed_work.tb_cross_verify_seed
+# Loading verify_seed_work.cross_verify_seed_rebuild
+# Loading verify_seed_work.cross_disclosure_layout
+# Loading verify_seed_work.cross_tree_disclosure_ctrl
+# Loading verify_seed_work.cross_tree_memory
+# Loading verify_seed_work.cross_sdp_ram
+# Loading verify_seed_work.cross_shake_dsc
+# Loading verify_seed_work.cross_shake
+# Loading verify_seed_work.cross_keccak_f1600
+# Loading verify_seed_work.cross_keccak_round
+# 
+# run -all
+# PASS malformed headers rejected
+# PASS reset during salt load
+# PASS case=0 profile=0 variant=0 in=493 out=328 error=0 published=82 hashes=0 cycles=3099 stalls=449
+# PASS case=0 profile=0 variant=1 in=493 out=328 error=0 published=82 hashes=0 cycles=3099 stalls=449
+# PASS case=0 profile=0 variant=3 in=165 out=0 error=1 published=0 hashes=0 cycles=198 stalls=0
+# PASS case=1 profile=0 variant=0 in=493 out=328 error=0 published=82 hashes=0 cycles=3116 stalls=468
+# PASS case=2 profile=1 variant=0 in=696 out=860 error=0 published=84 hashes=131 cycles=25996 stalls=1091
+# PASS case=2 profile=1 variant=1 in=696 out=860 error=0 published=84 hashes=131 cycles=25996 stalls=1091
+# PASS case=2 profile=1 variant=2 in=696 out=0 error=1 published=84 hashes=0 cycles=3175 stalls=0
+# PASS case=3 profile=1 variant=0 in=696 out=860 error=0 published=79 hashes=136 cycles=26646 stalls=1110
+# PASS case=3 profile=1 variant=2 in=696 out=0 error=1 published=79 hashes=0 cycles=3171 stalls=0
+# PASS case=4 profile=2 variant=0 in=1044 out=1952 error=0 published=108 hashes=380 cycles=67576 stalls=2319
+# PASS case=4 profile=2 variant=2 in=1044 out=0 error=1 published=108 hashes=0 cycles=5979 stalls=0
+# PASS case=5 profile=2 variant=0 in=1044 out=1952 error=0 published=102 hashes=386 cycles=68366 stalls=2345
+# PASS case=5 profile=2 variant=2 in=1044 out=0 error=1 published=102 hashes=0 cycles=5981 stalls=0
+# PASS case=6 profile=3 variant=0 in=1001 out=750 error=0 published=125 hashes=0 cycles=6281 stalls=1203
+# PASS case=7 profile=3 variant=0 in=1001 out=750 error=0 published=125 hashes=0 cycles=6257 stalls=1187
+# PASS case=8 profile=4 variant=0 in=1386 out=1926 error=0 published=125 hashes=196 cycles=52006 stalls=2991
+# PASS case=8 profile=4 variant=2 in=1386 out=0 error=1 published=125 hashes=0 cycles=5166 stalls=0
+# PASS case=9 profile=4 variant=0 in=1386 out=1926 error=0 published=134 hashes=187 cycles=50446 stalls=3010
+# PASS case=9 profile=4 variant=2 in=1386 out=0 error=1 published=134 hashes=0 cycles=5162 stalls=0
+# PASS case=10 profile=5 variant=0 in=1696 out=3162 error=0 published=149 hashes=378 cycles=93584 stalls=4907
+# PASS case=10 profile=5 variant=2 in=1696 out=0 error=1 published=149 hashes=0 cycles=7300 stalls=0
+# PASS case=11 profile=5 variant=0 in=1696 out=3162 error=0 published=150 hashes=377 cycles=93401 stalls=4902
+# PASS case=11 profile=5 variant=2 in=1696 out=0 error=1 published=150 hashes=0 cycles=7297 stalls=0
+# PASS case=12 profile=6 variant=0 in=1673 out=1336 error=0 published=167 hashes=0 cycles=10474 stalls=2255
+# PASS case=13 profile=6 variant=0 in=1673 out=1336 error=0 published=167 hashes=0 cycles=10451 stalls=2239
+# PASS case=14 profile=7 variant=0 in=2288 out=3416 error=0 published=168 hashes=259 cycles=85966 stalls=5520
+# PASS case=14 profile=7 variant=2 in=2288 out=0 error=1 published=168 hashes=0 cycles=7412 stalls=0
+# PASS case=15 profile=7 variant=0 in=2288 out=3416 error=0 published=169 hashes=258 cycles=85731 stalls=5513
+# PASS case=15 profile=7 variant=2 in=2288 out=0 error=1 published=169 hashes=0 cycles=7407 stalls=0
+# PASS case=16 profile=8 variant=0 in=2856 out=6096 error=0 published=206 hashes=556 cycles=171451 stalls=9946
+# PASS case=16 profile=8 variant=2 in=2856 out=0 error=1 published=206 hashes=0 cycles=10985 stalls=0
+# PASS case=17 profile=8 variant=0 in=2856 out=6096 error=0 published=185 hashes=577 cycles=176151 stalls=9979
+# PASS case=17 profile=8 variant=2 in=2856 out=0 error=1 published=185 hashes=0 cycles=10969 stalls=0
+# PASS case=18 profile=9 variant=0 in=459 out=304 error=0 published=76 hashes=0 cycles=2906 stalls=440
+# PASS case=18 profile=9 variant=4 in=9 out=0 error=1 published=0 hashes=0 cycles=15 stalls=0
+# PASS case=19 profile=9 variant=0 in=459 out=304 error=0 published=76 hashes=0 cycles=2881 stalls=410
+# PASS case=20 profile=10 variant=0 in=668 out=880 error=0 published=86 hashes=134 cycles=26391 stalls=1073
+# PASS case=20 profile=10 variant=2 in=668 out=0 error=1 published=86 hashes=0 cycles=3142 stalls=0
+# PASS case=21 profile=10 variant=0 in=668 out=880 error=0 published=74 hashes=146 cycles=27926 stalls=1087
+# PASS case=21 profile=10 variant=2 in=668 out=0 error=1 published=74 hashes=0 cycles=3139 stalls=0
+# PASS case=22 profile=11 variant=0 in=988 out=1936 error=0 published=90 hashes=394 cycles=69051 stalls=2288
+# PASS case=22 profile=11 variant=2 in=988 out=0 error=1 published=90 hashes=0 cycles=5831 stalls=0
+# PASS case=23 profile=11 variant=0 in=988 out=1936 error=0 published=95 hashes=389 cycles=68431 stalls=2306
+# PASS case=23 profile=11 variant=2 in=988 out=0 error=1 published=95 hashes=0 cycles=5828 stalls=0
+# PASS case=24 profile=12 variant=0 in=950 out=714 error=0 published=119 hashes=0 cycles=5946 stalls=1141
+# PASS case=25 profile=12 variant=0 in=950 out=714 error=0 published=119 hashes=0 cycles=5971 stalls=1166
+# PASS case=26 profile=13 variant=0 in=1108 out=1176 error=0 published=105 hashes=91 cycles=27662 stalls=1823
+# PASS case=26 profile=13 variant=2 in=1108 out=0 error=1 published=105 hashes=0 cycles=3784 stalls=0
+# PASS case=27 profile=13 variant=0 in=1108 out=1176 error=0 published=103 hashes=93 cycles=28026 stalls=1841
+# PASS case=27 profile=13 variant=2 in=1108 out=0 error=1 published=103 hashes=0 cycles=3780 stalls=0
+# PASS case=28 profile=14 variant=0 in=1514 out=2778 error=0 published=133 hashes=330 cycles=81996 stalls=4373
+# PASS case=28 profile=14 variant=2 in=1514 out=0 error=1 published=133 hashes=0 cycles=6474 stalls=0
+# PASS case=29 profile=14 variant=0 in=1514 out=2778 error=0 published=142 hashes=321 cycles=80352 stalls=4299
+# PASS case=29 profile=14 variant=2 in=1514 out=0 error=1 published=142 hashes=0 cycles=6479 stalls=0
+# PASS case=30 profile=15 variant=0 in=1540 out=1224 error=0 published=153 hashes=0 cycles=9626 stalls=2054
+# PASS case=31 profile=15 variant=0 in=1540 out=1224 error=0 published=153 hashes=0 cycles=9611 stalls=2036
+# PASS case=32 profile=16 variant=0 in=1852 out=2064 error=0 published=139 hashes=119 cycles=45071 stalls=3408
+# PASS case=32 profile=16 variant=2 in=1852 out=0 error=1 published=139 hashes=0 cycles=5478 stalls=0
+# PASS case=33 profile=16 variant=0 in=1852 out=2064 error=0 published=140 hashes=118 cycles=44826 stalls=3380
+# PASS case=33 profile=16 variant=2 in=1852 out=0 error=1 published=140 hashes=0 cycles=5484 stalls=0
+# PASS case=34 profile=17 variant=0 in=2418 out=4600 error=0 published=183 hashes=392 cycles=123776 stalls=7470
+# PASS case=34 profile=17 variant=2 in=2418 out=0 error=1 published=183 hashes=0 cycles=8743 stalls=0
+# PASS case=35 profile=17 variant=0 in=2418 out=4600 error=0 published=167 hashes=408 cycles=127344 stalls=7478
+# PASS case=35 profile=17 variant=2 in=2418 out=0 error=1 published=167 hashes=0 cycles=8735 stalls=0
+# PASS busy start ignored; seed order and backpressure checked
+# PASS transactions=64 accepted_structural=38 rejected_structural=26 in=87651 out=72192 hashes=6887
+# PASS P5.5.3 CROSS Verify seed reconstruction regression
+# ** Note: $finish    : tb/system/tb_cross_verify_seed.sv(177)
+#    Time: 20011500 ns  Iteration: 1  Instance: /tb_cross_verify_seed
+# Break in Module tb_cross_verify_seed at tb/system/tb_cross_verify_seed.sv line 177
+# Stopped at tb/system/tb_cross_verify_seed.sv line 177
+# 
+# quit -sim
+# End time: 19:46:05 on Dec 08,2026, Elapsed time: 0:00:41
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_seed_simulation.log r]
+# filefe50588
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.3 CROSS Verify seed reconstruction regression" $result]<0} {
+#     error "Verify seed reconstruction regression failed"
+# }
+# 
+# quit -f -code 0
