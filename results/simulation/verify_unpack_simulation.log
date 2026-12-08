@@ -1,0 +1,942 @@
+# 
+# if {![file exists work_verify_unpack]} {
+#     vlib work_verify_unpack
+# }
+# 
+# vmap verify_unpack_work work_verify_unpack
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_unpack_work work_verify_unpack 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_unpack_sources.txt r]
+# file176798e0
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_unpack_work $src
+#     } else {
+#         vlog -work verify_unpack_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 23:57:01 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 23:57:01 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work verify_unpack_work tb/system/tb_cross_verify_unpack.sv 
+# -- Compiling module tb_cross_verify_unpack
+# 
+# Top level modules:
+# 	tb_cross_verify_unpack
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_unpack_work.tb_cross_verify_unpack
+# vsim -onfinish stop verify_unpack_work.tb_cross_verify_unpack 
+# Start time: 23:57:03 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_unpack_work.tb_cross_verify_unpack
+# Loading verify_unpack_work.cross_verify_unpack
+# Loading verify_unpack_work.cross_vector_profile
+# Loading verify_unpack_work.cross_sign_pack_profile
+# Loading verify_unpack_work.cross_keygen_profile
+# Loading verify_unpack_work.cross_sdp_ram
+# 
+# run -all
+# PASS invalid headers rejected
+# PASS reset during load
+# PASS reset during output stall
+# PASS case=0 profile=0 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=0 profile=0 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=0 profile=0 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=0 profile=0 round=0 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=0 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=0 profile=0 round=0 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=0 profile=0 round=0 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=0 profile=0 round=0 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=0 profile=0 round=0 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=0 profile=0 round=90 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=90 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=0 profile=0 round=156 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=156 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=1 profile=0 round=4 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=4 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=74 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=74 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=152 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=152 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=2 profile=1 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=2 profile=1 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=2 profile=1 round=1 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=1 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=2 profile=1 round=1 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=2 profile=1 round=1 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=1 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=2 profile=1 round=1 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=2 profile=1 round=118 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=118 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=253 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=253 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=3 profile=1 round=4 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=4 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=100 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=100 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=242 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=242 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=4 profile=2 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=4 profile=2 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=4 profile=2 round=3 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=3 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=4 profile=2 round=3 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=4 profile=2 round=3 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=3 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=4 profile=2 round=3 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=4 profile=2 round=232 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=232 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=499 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=499 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=5 profile=2 round=17 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=17 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=224 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=224 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=502 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=502 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=6 profile=3 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=6 profile=3 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=6 profile=3 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=6 profile=3 round=0 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=0 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=6 profile=3 round=0 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=6 profile=3 round=0 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=6 profile=3 round=0 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=6 profile=3 round=0 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=6 profile=3 round=124 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=124 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=6 profile=3 round=235 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=235 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=7 profile=3 round=1 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=1 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=112 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=112 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=238 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=238 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=8 profile=4 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=8 profile=4 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=8 profile=4 round=1 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=1 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=8 profile=4 round=1 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=8 profile=4 round=1 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=1 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=8 profile=4 round=1 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=8 profile=4 round=178 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=178 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=379 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=379 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=9 profile=4 round=5 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=5 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=190 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=190 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=380 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=380 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=10 profile=5 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=10 profile=5 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=10 profile=5 round=18 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=18 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=10 profile=5 round=18 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=10 profile=5 round=18 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=18 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=10 profile=5 round=18 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=10 profile=5 round=373 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=373 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=579 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=579 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=11 profile=5 round=6 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=6 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=250 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=250 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=566 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=566 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=12 profile=6 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=12 profile=6 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=12 profile=6 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=12 profile=6 round=1 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=1 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=12 profile=6 round=1 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=12 profile=6 round=1 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=12 profile=6 round=1 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=12 profile=6 round=1 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=12 profile=6 round=147 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=147 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=12 profile=6 round=320 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=320 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=13 profile=6 round=0 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=0 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=173 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=173 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=319 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=319 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=14 profile=7 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=14 profile=7 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=14 profile=7 round=0 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=0 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=14 profile=7 round=0 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=14 profile=7 round=0 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=0 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=14 profile=7 round=0 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=14 profile=7 round=285 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=285 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=494 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=494 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=15 profile=7 round=3 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=3 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=248 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=248 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=501 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=501 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=16 profile=8 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=16 profile=8 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=16 profile=8 round=5 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=5 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=16 profile=8 round=5 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=16 profile=8 round=5 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=5 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=16 profile=8 round=5 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=16 profile=8 round=431 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=431 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=825 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=825 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=17 profile=8 round=9 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=9 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=450 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=450 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=828 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=828 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=18 profile=9 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=18 profile=9 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=18 profile=9 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=18 profile=9 round=0 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=0 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=18 profile=9 round=0 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=18 profile=9 round=0 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=18 profile=9 round=0 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=18 profile=9 round=0 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=18 profile=9 round=78 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=78 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=18 profile=9 round=144 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=144 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=19 profile=9 round=2 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=2 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=76 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=76 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=142 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=142 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=20 profile=10 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=20 profile=10 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=20 profile=10 round=0 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=0 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=20 profile=10 round=0 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=20 profile=10 round=0 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=0 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=20 profile=10 round=0 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=20 profile=10 round=107 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=107 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=241 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=241 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=21 profile=10 round=12 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=12 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=135 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=135 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=252 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=252 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=22 profile=11 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=22 profile=11 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=22 profile=11 round=27 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=27 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=22 profile=11 round=27 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=22 profile=11 round=27 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=27 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=22 profile=11 round=27 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=22 profile=11 round=314 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=314 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=478 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=478 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=23 profile=11 round=1 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=1 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=255 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=255 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=504 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=504 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=24 profile=12 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=24 profile=12 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=24 profile=12 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=24 profile=12 round=1 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=1 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=24 profile=12 round=1 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=24 profile=12 round=1 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=24 profile=12 round=1 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=24 profile=12 round=114 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=114 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=24 profile=12 round=222 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=222 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=25 profile=12 round=3 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=3 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=119 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=119 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=218 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=218 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=26 profile=13 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=26 profile=13 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=26 profile=13 round=0 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=0 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=26 profile=13 round=0 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=26 profile=13 round=0 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=0 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=26 profile=13 round=122 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=122 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=251 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=251 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=27 profile=13 round=4 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=4 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=123 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=123 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=264 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=264 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=28 profile=14 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=28 profile=14 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=28 profile=14 round=2 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=2 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=28 profile=14 round=2 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=28 profile=14 round=2 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=2 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=28 profile=14 round=217 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=217 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=501 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=501 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=29 profile=14 round=13 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=13 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=225 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=225 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=486 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=486 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=30 profile=15 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=30 profile=15 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=30 profile=15 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=30 profile=15 round=0 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=0 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=30 profile=15 round=0 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=30 profile=15 round=0 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=30 profile=15 round=0 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=30 profile=15 round=142 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=142 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=30 profile=15 round=297 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=297 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=31 profile=15 round=1 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=1 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=153 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=153 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=296 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=296 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=32 profile=16 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=32 profile=16 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=32 profile=16 round=0 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=0 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=32 profile=16 round=0 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=32 profile=16 round=0 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=0 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=32 profile=16 round=199 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=199 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=352 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=352 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=33 profile=16 round=1 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=1 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=172 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=172 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=348 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=348 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=34 profile=17 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=34 profile=17 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=34 profile=17 round=3 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=3 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=34 profile=17 round=3 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=34 profile=17 round=3 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=3 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=34 profile=17 round=320 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=320 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=640 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=640 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=35 profile=17 round=4 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=4 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=311 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=311 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=641 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=641 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS busy start ignored; atomic rejection and backpressure checked
+# PASS accepted=252 rejected=102 in=29289 out=28584 stalls=42684
+# PASS P5.5.4b1 CROSS Verify unpack regression
+# ** Note: $finish    : tb/system/tb_cross_verify_unpack.sv(305)
+#    Time: 1696430 ns  Iteration: 1  Instance: /tb_cross_verify_unpack
+# Break in Module tb_cross_verify_unpack at tb/system/tb_cross_verify_unpack.sv line 305
+# 
+# quit -sim
+# End time: 23:57:12 on Dec 08,2026, Elapsed time: 0:00:09
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_unpack_simulation.log r]
+# file1b86ae20
+# set result [read $f]
+# 
+# if {![file exists work_verify_unpack]} {
+#     vlib work_verify_unpack
+# }
+# 
+# vmap verify_unpack_work work_verify_unpack
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_unpack_work work_verify_unpack 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_unpack_sources.txt r]
+# file176798e0
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_unpack_work $src
+#     } else {
+#         vlog -work verify_unpack_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 23:57:01 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 23:57:01 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:01 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_unpack_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:57:02 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work verify_unpack_work tb/system/tb_cross_verify_unpack.sv 
+# -- Compiling module tb_cross_verify_unpack
+# 
+# Top level modules:
+# 	tb_cross_verify_unpack
+# End time: 23:57:02 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_unpack_work.tb_cross_verify_unpack
+# vsim -onfinish stop verify_unpack_work.tb_cross_verify_unpack 
+# Start time: 23:57:03 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_unpack_work.tb_cross_verify_unpack
+# Loading verify_unpack_work.cross_verify_unpack
+# Loading verify_unpack_work.cross_vector_profile
+# Loading verify_unpack_work.cross_sign_pack_profile
+# Loading verify_unpack_work.cross_keygen_profile
+# Loading verify_unpack_work.cross_sdp_ram
+# 
+# run -all
+# PASS invalid headers rejected
+# PASS reset during load
+# PASS reset during output stall
+# PASS case=0 profile=0 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=0 profile=0 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=0 profile=0 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=0 profile=0 round=0 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=0 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=0 profile=0 round=0 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=0 profile=0 round=0 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=0 profile=0 round=0 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=0 profile=0 round=0 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=0 profile=0 round=90 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=90 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=0 profile=0 round=156 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=0 profile=0 round=156 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=1 profile=0 round=4 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=4 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=74 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=74 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=1 profile=0 round=152 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=1 profile=0 round=152 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=2 profile=1 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=2 profile=1 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=2 profile=1 round=1 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=1 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=2 profile=1 round=1 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=2 profile=1 round=1 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=1 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=2 profile=1 round=1 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=2 profile=1 round=118 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=118 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=2 profile=1 round=253 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=2 profile=1 round=253 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=3 profile=1 round=4 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=4 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=100 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=100 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=3 profile=1 round=242 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=3 profile=1 round=242 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=4 profile=2 round=0 kind=2 variant=1 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=4 profile=2 round=0 kind=2 variant=2 in=45 out=0 error=1 cycles=97 stalls=0
+# PASS case=4 profile=2 round=3 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=3 kind=0 variant=1 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=4 profile=2 round=3 kind=0 variant=2 in=112 out=0 error=1 cycles=240 stalls=0
+# PASS case=4 profile=2 round=3 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=3 kind=1 variant=1 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=4 profile=2 round=3 kind=1 variant=2 in=48 out=0 error=1 cycles=176 stalls=0
+# PASS case=4 profile=2 round=232 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=232 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=4 profile=2 round=499 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=4 profile=2 round=499 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=0 kind=2 variant=0 in=45 out=51 error=0 cycles=277 stalls=78
+# PASS case=5 profile=2 round=17 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=17 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=224 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=224 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=5 profile=2 round=502 kind=0 variant=0 in=112 out=127 error=0 cycles=683 stalls=189
+# PASS case=5 profile=2 round=502 kind=1 variant=0 in=48 out=127 error=0 cycles=620 stalls=190
+# PASS case=6 profile=3 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=6 profile=3 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=6 profile=3 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=6 profile=3 round=0 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=0 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=6 profile=3 round=0 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=6 profile=3 round=0 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=6 profile=3 round=0 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=6 profile=3 round=0 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=6 profile=3 round=124 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=124 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=6 profile=3 round=235 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=6 profile=3 round=235 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=7 profile=3 round=1 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=1 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=112 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=112 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=7 profile=3 round=238 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=7 profile=3 round=238 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=8 profile=4 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=8 profile=4 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=8 profile=4 round=1 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=1 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=8 profile=4 round=1 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=8 profile=4 round=1 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=1 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=8 profile=4 round=1 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=8 profile=4 round=178 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=178 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=8 profile=4 round=379 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=8 profile=4 round=379 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=9 profile=4 round=5 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=5 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=190 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=190 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=9 profile=4 round=380 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=9 profile=4 round=380 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=10 profile=5 round=0 kind=2 variant=1 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=10 profile=5 round=0 kind=2 variant=2 in=67 out=0 error=1 cycles=144 stalls=0
+# PASS case=10 profile=5 round=18 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=18 kind=0 variant=1 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=10 profile=5 round=18 kind=0 variant=2 in=164 out=0 error=1 cycles=352 stalls=0
+# PASS case=10 profile=5 round=18 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=18 kind=1 variant=1 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=10 profile=5 round=18 kind=1 variant=2 in=71 out=0 error=1 cycles=259 stalls=0
+# PASS case=10 profile=5 round=373 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=373 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=10 profile=5 round=579 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=10 profile=5 round=579 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=0 kind=2 variant=0 in=67 out=76 error=0 cycles=410 stalls=114
+# PASS case=11 profile=5 round=6 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=6 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=250 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=250 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=11 profile=5 round=566 kind=0 variant=0 in=164 out=187 error=0 cycles=1005 stalls=279
+# PASS case=11 profile=5 round=566 kind=1 variant=0 in=71 out=187 error=0 cycles=914 stalls=281
+# PASS case=12 profile=6 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=12 profile=6 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=12 profile=6 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=12 profile=6 round=1 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=1 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=12 profile=6 round=1 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=12 profile=6 round=1 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=12 profile=6 round=1 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=12 profile=6 round=1 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=12 profile=6 round=147 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=147 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=12 profile=6 round=320 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=12 profile=6 round=320 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=13 profile=6 round=0 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=0 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=173 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=173 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=13 profile=6 round=319 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=13 profile=6 round=319 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=14 profile=7 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=14 profile=7 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=14 profile=7 round=0 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=0 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=14 profile=7 round=0 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=14 profile=7 round=0 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=0 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=14 profile=7 round=0 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=14 profile=7 round=285 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=285 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=14 profile=7 round=494 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=14 profile=7 round=494 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=15 profile=7 round=3 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=3 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=248 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=248 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=15 profile=7 round=501 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=15 profile=7 round=501 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=16 profile=8 round=0 kind=2 variant=1 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=16 profile=8 round=0 kind=2 variant=2 in=89 out=0 error=1 cycles=191 stalls=0
+# PASS case=16 profile=8 round=5 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=5 kind=0 variant=1 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=16 profile=8 round=5 kind=0 variant=2 in=220 out=0 error=1 cycles=472 stalls=0
+# PASS case=16 profile=8 round=5 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=5 kind=1 variant=1 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=16 profile=8 round=5 kind=1 variant=2 in=95 out=0 error=1 cycles=347 stalls=0
+# PASS case=16 profile=8 round=431 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=431 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=16 profile=8 round=825 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=16 profile=8 round=825 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=0 kind=2 variant=0 in=89 out=101 error=0 cycles=543 stalls=150
+# PASS case=17 profile=8 round=9 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=9 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=450 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=450 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=17 profile=8 round=828 kind=0 variant=0 in=220 out=251 error=0 cycles=1348 stalls=374
+# PASS case=17 profile=8 round=828 kind=1 variant=0 in=95 out=251 error=0 cycles=1224 stalls=375
+# PASS case=18 profile=9 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=18 profile=9 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=18 profile=9 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=18 profile=9 round=0 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=0 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=18 profile=9 round=0 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=18 profile=9 round=0 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=18 profile=9 round=0 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=18 profile=9 round=0 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=18 profile=9 round=78 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=78 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=18 profile=9 round=144 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=18 profile=9 round=144 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=19 profile=9 round=2 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=2 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=76 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=76 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=19 profile=9 round=142 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=19 profile=9 round=142 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=20 profile=10 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=20 profile=10 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=20 profile=10 round=0 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=0 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=20 profile=10 round=0 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=20 profile=10 round=0 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=0 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=20 profile=10 round=0 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=20 profile=10 round=107 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=107 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=20 profile=10 round=241 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=20 profile=10 round=241 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=21 profile=10 round=12 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=12 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=135 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=135 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=21 profile=10 round=252 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=21 profile=10 round=252 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=22 profile=11 round=0 kind=2 variant=1 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=22 profile=11 round=0 kind=2 variant=2 in=22 out=0 error=1 cycles=42 stalls=0
+# PASS case=22 profile=11 round=27 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=27 kind=0 variant=1 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=22 profile=11 round=27 kind=0 variant=2 in=62 out=0 error=1 cycles=119 stalls=0
+# PASS case=22 profile=11 round=27 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=27 kind=1 variant=1 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=22 profile=11 round=27 kind=1 variant=2 in=22 out=0 error=1 cycles=48 stalls=0
+# PASS case=22 profile=11 round=314 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=314 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=22 profile=11 round=478 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=22 profile=11 round=478 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=0 kind=2 variant=0 in=22 out=19 error=0 cycles=109 stalls=29
+# PASS case=23 profile=11 round=1 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=1 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=255 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=255 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=23 profile=11 round=504 kind=0 variant=0 in=62 out=55 error=0 cycles=312 stalls=83
+# PASS case=23 profile=11 round=504 kind=1 variant=0 in=22 out=25 error=0 cycles=137 stalls=39
+# PASS case=24 profile=12 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=24 profile=12 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=24 profile=12 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=24 profile=12 round=1 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=1 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=24 profile=12 round=1 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=24 profile=12 round=1 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=24 profile=12 round=1 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=24 profile=12 round=114 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=114 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=24 profile=12 round=222 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=24 profile=12 round=222 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=25 profile=12 round=3 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=3 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=119 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=119 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=25 profile=12 round=218 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=25 profile=12 round=218 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=26 profile=13 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=26 profile=13 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=26 profile=13 round=0 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=0 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=26 profile=13 round=0 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=26 profile=13 round=0 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=0 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=26 profile=13 round=122 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=122 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=26 profile=13 round=251 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=26 profile=13 round=251 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=27 profile=13 round=4 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=4 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=123 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=123 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=27 profile=13 round=264 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=27 profile=13 round=264 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=28 profile=14 round=0 kind=2 variant=1 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=28 profile=14 round=0 kind=2 variant=2 in=35 out=0 error=1 cycles=67 stalls=0
+# PASS case=28 profile=14 round=2 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=2 kind=0 variant=1 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=28 profile=14 round=2 kind=0 variant=2 in=89 out=0 error=1 cycles=172 stalls=0
+# PASS case=28 profile=14 round=2 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=2 kind=1 variant=1 in=35 out=0 error=1 cycles=76 stalls=0
+# PASS case=28 profile=14 round=217 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=217 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=28 profile=14 round=501 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=28 profile=14 round=501 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=0 kind=2 variant=0 in=35 out=31 error=0 cycles=174 stalls=45
+# PASS case=29 profile=14 round=13 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=13 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=225 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=225 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=29 profile=14 round=486 kind=0 variant=0 in=89 out=79 error=0 cycles=447 stalls=117
+# PASS case=29 profile=14 round=486 kind=1 variant=0 in=35 out=40 error=0 cycles=216 stalls=60
+# PASS case=30 profile=15 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=30 profile=15 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=30 profile=15 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=30 profile=15 round=0 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=0 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=30 profile=15 round=0 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=30 profile=15 round=0 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=30 profile=15 round=0 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=30 profile=15 round=142 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=142 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=30 profile=15 round=297 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=30 profile=15 round=297 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=31 profile=15 round=1 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=1 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=153 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=153 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=31 profile=15 round=296 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=31 profile=15 round=296 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=32 profile=16 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=32 profile=16 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=32 profile=16 round=0 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=0 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=32 profile=16 round=0 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=32 profile=16 round=0 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=0 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=32 profile=16 round=199 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=199 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=32 profile=16 round=352 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=32 profile=16 round=352 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=33 profile=16 round=1 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=1 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=172 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=172 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=33 profile=16 round=348 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=33 profile=16 round=348 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=34 profile=17 round=0 kind=2 variant=1 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=34 profile=17 round=0 kind=2 variant=2 in=42 out=0 error=1 cycles=80 stalls=0
+# PASS case=34 profile=17 round=3 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=3 kind=0 variant=1 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=34 profile=17 round=3 kind=0 variant=2 in=120 out=0 error=1 cycles=232 stalls=0
+# PASS case=34 profile=17 round=3 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=3 kind=1 variant=1 in=42 out=0 error=1 cycles=91 stalls=0
+# PASS case=34 profile=17 round=320 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=320 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=34 profile=17 round=640 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=34 profile=17 round=640 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=0 kind=2 variant=0 in=42 out=37 error=0 cycles=207 stalls=53
+# PASS case=35 profile=17 round=4 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=4 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=311 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=311 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS case=35 profile=17 round=641 kind=0 variant=0 in=120 out=106 error=0 cycles=601 stalls=157
+# PASS case=35 profile=17 round=641 kind=1 variant=0 in=42 out=48 error=0 cycles=258 stalls=71
+# PASS busy start ignored; atomic rejection and backpressure checked
+# PASS accepted=252 rejected=102 in=29289 out=28584 stalls=42684
+# PASS P5.5.4b1 CROSS Verify unpack regression
+# ** Note: $finish    : tb/system/tb_cross_verify_unpack.sv(305)
+#    Time: 1696430 ns  Iteration: 1  Instance: /tb_cross_verify_unpack
+# Break in Module tb_cross_verify_unpack at tb/system/tb_cross_verify_unpack.sv line 305
+# 
+# quit -sim
+# End time: 23:57:12 on Dec 08,2026, Elapsed time: 0:00:09
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_unpack_simulation.log r]
+# file1b86ae20
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.4b1 CROSS Verify unpack regression" $result]<0} {
+#     error "Verify unpack regression failed"
+# }
+# 
+# quit -f -code 0

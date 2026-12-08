@@ -1,0 +1,6 @@
+rtl/memory/cross_sdp_ram.v
+rtl/system/cross_vector_profile.v
+rtl/system/cross_sign_pack_profile.v
+rtl/system/cross_keygen_profile.v
+rtl/system/cross_verify_unpack.v
+tb/system/tb_cross_verify_unpack.sv
