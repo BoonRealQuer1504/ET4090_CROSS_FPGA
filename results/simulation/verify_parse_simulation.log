@@ -1,0 +1,272 @@
+# 
+# if {![file exists work_verify_parse]} {
+#     vlib work_verify_parse
+# }
+# 
+# vmap verify_parse_work work_verify_parse
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_parse_work work_verify_parse 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_parse_sources.txt r]
+# file17818910
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_parse_work $src
+#     } else {
+#         vlog -work verify_parse_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work verify_parse_work tb/system/tb_cross_verify_parse.sv 
+# -- Compiling module tb_cross_verify_parse
+# 
+# Top level modules:
+# 	tb_cross_verify_parse
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_parse_work.tb_cross_verify_parse
+# vsim -onfinish stop verify_parse_work.tb_cross_verify_parse 
+# Start time: 19:04:04 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_parse_work.tb_cross_verify_parse
+# Loading verify_parse_work.cross_verify_parse
+# Loading verify_parse_work.cross_sign_pack_profile
+# Loading verify_parse_work.cross_keygen_profile
+# 
+# run -all
+# PASS invalid profile and 90 invalid length headers
+# PASS early last rejected
+# PASS reset during output stall
+# PASS missing final last rejected
+# PASS empty message framing
+# PASS altered bytes parsed structurally (not Verify)
+# PASS case=0 profile=0 bytes=18541 stalls=6742
+# PASS case=1 profile=0 bytes=18646 stalls=6781
+# PASS case=2 profile=1 bytes=13261 stalls=4821
+# PASS case=3 profile=1 bytes=13366 stalls=4860
+# PASS case=4 profile=2 bytes=12541 stalls=4561
+# PASS case=5 profile=2 bytes=12646 stalls=4599
+# PASS case=6 profile=3 bytes=41553 stalls=15110
+# PASS case=7 profile=3 bytes=41658 stalls=15150
+# PASS case=8 profile=4 bytes=30000 stalls=10910
+# PASS case=9 profile=4 bytes=30105 stalls=10948
+# PASS case=10 profile=5 bytes=28538 stalls=10378
+# PASS case=11 profile=5 bytes=28643 stalls=10417
+# PASS case=12 profile=6 bytes=74775 stalls=27192
+# PASS case=13 profile=6 bytes=74880 stalls=27228
+# PASS case=14 profile=7 bytes=53712 stalls=19532
+# PASS case=15 profile=7 bytes=53817 stalls=19570
+# PASS case=16 profile=8 bytes=51003 stalls=18547
+# PASS case=17 profile=8 bytes=51108 stalls=18585
+# PASS case=18 profile=9 bytes=12066 stalls=4387
+# PASS case=19 profile=9 bytes=12171 stalls=4426
+# PASS case=20 profile=10 bytes=9206 stalls=3347
+# PASS case=21 profile=10 bytes=9311 stalls=3386
+# PASS case=22 profile=11 bytes=9046 stalls=3290
+# PASS case=23 profile=11 bytes=9151 stalls=3327
+# PASS case=24 profile=12 bytes=26887 stalls=9777
+# PASS case=25 profile=12 bytes=26992 stalls=9815
+# PASS case=26 profile=13 bytes=22579 stalls=8210
+# PASS case=27 profile=13 bytes=22684 stalls=8250
+# PASS case=28 profile=14 bytes=20567 stalls=7479
+# PASS case=29 profile=14 bytes=20672 stalls=7518
+# PASS case=30 profile=15 bytes=48240 stalls=17543
+# PASS case=31 profile=15 bytes=48345 stalls=17581
+# PASS case=32 profile=16 bytes=40238 stalls=14633
+# PASS case=33 profile=16 bytes=40343 stalls=14669
+# PASS case=34 profile=17 bytes=36592 stalls=13307
+# PASS case=35 profile=17 bytes=36697 stalls=13345
+# PASS busy start ignored; all output fields and backpressure checked
+# PASS cases=36 bytes=1100580 stalls=400221
+# PASS P5.5.2a CROSS Verify parser regression
+# ** Note: $finish    : tb/system/tb_cross_verify_parse.sv(462)
+#    Time: 17596780 ns  Iteration: 1  Instance: /tb_cross_verify_parse
+# Break in Module tb_cross_verify_parse at tb/system/tb_cross_verify_parse.sv line 462
+# 
+# quit -sim
+# End time: 19:04:16 on Dec 08,2026, Elapsed time: 0:00:12
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_parse_simulation.log r]
+# file10174070
+# set result [read $f]
+# 
+# if {![file exists work_verify_parse]} {
+#     vlib work_verify_parse
+# }
+# 
+# vmap verify_parse_work work_verify_parse
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_parse_work work_verify_parse 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_parse_sources.txt r]
+# file17818910
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_parse_work $src
+#     } else {
+#         vlog -work verify_parse_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -work verify_parse_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 19:04:03 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work verify_parse_work tb/system/tb_cross_verify_parse.sv 
+# -- Compiling module tb_cross_verify_parse
+# 
+# Top level modules:
+# 	tb_cross_verify_parse
+# End time: 19:04:03 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_parse_work.tb_cross_verify_parse
+# vsim -onfinish stop verify_parse_work.tb_cross_verify_parse 
+# Start time: 19:04:04 on Dec 08,2026
+# Loading sv_std.std
+# Loading verify_parse_work.tb_cross_verify_parse
+# Loading verify_parse_work.cross_verify_parse
+# Loading verify_parse_work.cross_sign_pack_profile
+# Loading verify_parse_work.cross_keygen_profile
+# 
+# run -all
+# PASS invalid profile and 90 invalid length headers
+# PASS early last rejected
+# PASS reset during output stall
+# PASS missing final last rejected
+# PASS empty message framing
+# PASS altered bytes parsed structurally (not Verify)
+# PASS case=0 profile=0 bytes=18541 stalls=6742
+# PASS case=1 profile=0 bytes=18646 stalls=6781
+# PASS case=2 profile=1 bytes=13261 stalls=4821
+# PASS case=3 profile=1 bytes=13366 stalls=4860
+# PASS case=4 profile=2 bytes=12541 stalls=4561
+# PASS case=5 profile=2 bytes=12646 stalls=4599
+# PASS case=6 profile=3 bytes=41553 stalls=15110
+# PASS case=7 profile=3 bytes=41658 stalls=15150
+# PASS case=8 profile=4 bytes=30000 stalls=10910
+# PASS case=9 profile=4 bytes=30105 stalls=10948
+# PASS case=10 profile=5 bytes=28538 stalls=10378
+# PASS case=11 profile=5 bytes=28643 stalls=10417
+# PASS case=12 profile=6 bytes=74775 stalls=27192
+# PASS case=13 profile=6 bytes=74880 stalls=27228
+# PASS case=14 profile=7 bytes=53712 stalls=19532
+# PASS case=15 profile=7 bytes=53817 stalls=19570
+# PASS case=16 profile=8 bytes=51003 stalls=18547
+# PASS case=17 profile=8 bytes=51108 stalls=18585
+# PASS case=18 profile=9 bytes=12066 stalls=4387
+# PASS case=19 profile=9 bytes=12171 stalls=4426
+# PASS case=20 profile=10 bytes=9206 stalls=3347
+# PASS case=21 profile=10 bytes=9311 stalls=3386
+# PASS case=22 profile=11 bytes=9046 stalls=3290
+# PASS case=23 profile=11 bytes=9151 stalls=3327
+# PASS case=24 profile=12 bytes=26887 stalls=9777
+# PASS case=25 profile=12 bytes=26992 stalls=9815
+# PASS case=26 profile=13 bytes=22579 stalls=8210
+# PASS case=27 profile=13 bytes=22684 stalls=8250
+# PASS case=28 profile=14 bytes=20567 stalls=7479
+# PASS case=29 profile=14 bytes=20672 stalls=7518
+# PASS case=30 profile=15 bytes=48240 stalls=17543
+# PASS case=31 profile=15 bytes=48345 stalls=17581
+# PASS case=32 profile=16 bytes=40238 stalls=14633
+# PASS case=33 profile=16 bytes=40343 stalls=14669
+# PASS case=34 profile=17 bytes=36592 stalls=13307
+# PASS case=35 profile=17 bytes=36697 stalls=13345
+# PASS busy start ignored; all output fields and backpressure checked
+# PASS cases=36 bytes=1100580 stalls=400221
+# PASS P5.5.2a CROSS Verify parser regression
+# ** Note: $finish    : tb/system/tb_cross_verify_parse.sv(462)
+#    Time: 17596780 ns  Iteration: 1  Instance: /tb_cross_verify_parse
+# Break in Module tb_cross_verify_parse at tb/system/tb_cross_verify_parse.sv line 462
+# 
+# quit -sim
+# End time: 19:04:16 on Dec 08,2026, Elapsed time: 0:00:12
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_parse_simulation.log r]
+# file10174070
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.2a CROSS Verify parser regression" $result]<0} {
+#     error "Verify parser regression failed"
+# }
+# 
+# quit -f -code 0

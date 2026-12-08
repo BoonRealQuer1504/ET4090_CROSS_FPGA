@@ -1,0 +1,4 @@
+rtl/system/cross_sign_pack_profile.v
+rtl/system/cross_keygen_profile.v
+rtl/system/cross_verify_parse.v
+tb/system/tb_cross_verify_parse.sv
