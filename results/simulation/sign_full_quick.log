@@ -1,0 +1,1100 @@
+# puts "=== P5.4.8 SIGN FULL START ==="
+# === P5.4.8 SIGN FULL START ===
+# 
+# if {![file exists work_sign_full]} {
+#     vlib work_sign_full
+# }
+# 
+# vmap full_work work_sign_full
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap full_work work_sign_full 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/sign_full_sources.txt r]
+# file17095220
+# 
+# while {[gets $f src]>=0} {
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {continue}
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work full_work +incdir+rtl/system $src
+#     } else {
+#         vlog -work full_work +incdir+rtl/system $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 00:26:36 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 00:26:36 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_merkle_layout.v 
+# -- Compiling module cross_merkle_layout
+# 
+# Top level modules:
+# 	cross_merkle_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_merkle_tree_ctrl.v 
+# -- Compiling module cross_merkle_tree_ctrl
+# 
+# Top level modules:
+# 	cross_merkle_tree_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_tree_fabric.v 
+# -- Compiling module cross_tree_fabric
+# 
+# Top level modules:
+# 	cross_tree_fabric
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_tree_unit_client.v 
+# -- Compiling module cross_tree_unit_client
+# 
+# Top level modules:
+# 	cross_tree_unit_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_system_core.v 
+# -- Compiling module cross_system_core
+# 
+# Top level modules:
+# 	cross_system_core
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_system_datapath.v 
+# -- Compiling module cross_system_datapath
+# 
+# Top level modules:
+# 	cross_system_datapath
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_round_profile.v 
+# -- Compiling module cross_sign_round_profile
+# 
+# Top level modules:
+# 	cross_sign_round_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall2.v 
+# -- Compiling module cross_sign_chall2
+# 
+# Top level modules:
+# 	cross_sign_chall2
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_init_client.v 
+# -- Compiling module cross_sign_init_client
+# 
+# Top level modules:
+# 	cross_sign_init_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_round_client.v 
+# -- Compiling module cross_sign_round_client
+# 
+# Top level modules:
+# 	cross_sign_round_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall1_client.v 
+# -- Compiling module cross_sign_chall1_client
+# 
+# Top level modules:
+# 	cross_sign_chall1_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_disclosure_client.v 
+# -- Compiling module cross_sign_disclosure_client
+# 
+# Top level modules:
+# 	cross_sign_disclosure_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_full.v 
+# -- Compiling module cross_sign_full
+# 
+# Top level modules:
+# 	cross_sign_full
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work full_work "+incdir+rtl/system" tb/system/tb_cross_sign_full.sv 
+# -- Compiling module tb_cross_sign_full
+# 
+# Top level modules:
+# 	tb_cross_sign_full
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# eval [concat [list vsim -onfinish stop full_work.tb_cross_sign_full] $opts]
+# vsim -onfinish stop full_work.tb_cross_sign_full "+QUICK" 
+# Start time: 00:26:39 on Dec 08,2026
+# Loading sv_std.std
+# Loading full_work.tb_cross_sign_full
+# Loading full_work.cross_sign_full
+# Loading full_work.cross_sign_pack_profile
+# Loading full_work.cross_vector_profile
+# Loading full_work.cross_sign_init_client
+# Loading full_work.cross_keygen_profile
+# Loading full_work.cross_sdp_ram
+# Loading full_work.cross_sign_round_client
+# Loading full_work.cross_sign_round_profile
+# Loading full_work.cross_sign_chall1_client
+# Loading full_work.cross_sign_chall1_profile
+# Loading full_work.cross_sign_disclosure_client
+# Loading full_work.cross_disclosure_layout
+# Loading full_work.cross_system_datapath
+# Loading full_work.cross_system_core
+# Loading full_work.cross_sample_unit_v22_client
+# Loading full_work.cross_fixed_sampler
+# Loading full_work.cross_challenge2_unit_client
+# Loading full_work.cross_fixed_weight_sampler
+# Loading full_work.cross_tree_unit_client
+# Loading full_work.cross_tree_fabric
+# Loading full_work.cross_seed_tree_ctrl
+# Loading full_work.cross_seed_layout
+# Loading full_work.cross_merkle_tree_ctrl
+# Loading full_work.cross_merkle_layout
+# Loading full_work.cross_tree_disclosure_ctrl
+# Loading full_work.cross_tree_memory
+# Loading full_work.cross_arithmetic_unit_timing
+# Loading full_work.cross_arithmetic_unit
+# Loading full_work.cross_mod7
+# Loading full_work.cross_mod127
+# Loading full_work.cross_mod509
+# Loading full_work.cross_shake_dsc
+# Loading full_work.cross_shake
+# Loading full_work.cross_keccak_f1600
+# Loading full_work.cross_keccak_round
+# Loading full_work.cross_vector_engine
+# Loading full_work.cross_exp_lut
+# Loading full_work.cross_sign_chall2
+# Loading full_work.cross_sign_chall2_profile
+# Loading full_work.cross_sign_pack
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# 
+# run -all
+# PASS invalid profile and oversized message rejected
+# PASS reset during input load
+# STAGE case=0 stage=1 cycles=0
+# STAGE case=0 stage=2 cycles=1
+# STAGE case=0 stage=3 cycles=226
+# STAGE case=0 stage=4 cycles=15565
+# STAGE case=0 stage=5 cycles=39589
+# STAGE case=0 stage=6 cycles=4973249
+# STAGE case=0 stage=7 cycles=5021792
+# STAGE case=0 stage=8 cycles=5264628
+# STAGE case=0 stage=9 cycles=5292739
+# PASS case=0 profile=0 in=112 out=18432 cycles=5598299 reads=86288 writes=93586 stalls=18887 mem_stalls=7230
+# STAGE case=18 stage=1 cycles=0
+# STAGE case=18 stage=2 cycles=1
+# STAGE case=18 stage=3 cycles=227
+# STAGE case=18 stage=4 cycles=15430
+# STAGE case=18 stage=5 cycles=24522
+# STAGE case=18 stage=6 cycles=1851492
+# STAGE case=18 stage=7 cycles=1897116
+# STAGE case=18 stage=8 cycles=2000005
+# STAGE case=18 stage=9 cycles=2026424
+# PASS case=18 profile=9 in=112 out=11980 cycles=2167767 reads=45613 writes=41883 stalls=9629 mem_stalls=2755
+# PASS full-sign cases=2 signature_bytes=30412
+# ** Note: $finish    : tb/system/tb_cross_sign_full.sv(304)
+#    Time: 77660890 ns  Iteration: 1  Instance: /tb_cross_sign_full
+# Break in Module tb_cross_sign_full at tb/system/tb_cross_sign_full.sv line 304
+# quit -sim
+# End time: 00:29:14 on Dec 08,2026, Elapsed time: 0:02:35
+# Errors: 0, Warnings: 33
+# 
+# set f [open $log r]
+# file18e5f2e8
+# set result [read $f]
+# puts "=== P5.4.8 SIGN FULL START ==="
+# === P5.4.8 SIGN FULL START ===
+# 
+# if {![file exists work_sign_full]} {
+#     vlib work_sign_full
+# }
+# 
+# vmap full_work work_sign_full
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap full_work work_sign_full 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/sign_full_sources.txt r]
+# file17095220
+# 
+# while {[gets $f src]>=0} {
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {continue}
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work full_work +incdir+rtl/system $src
+#     } else {
+#         vlog -work full_work +incdir+rtl/system $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 00:26:36 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 00:26:36 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:36 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_merkle_layout.v 
+# -- Compiling module cross_merkle_layout
+# 
+# Top level modules:
+# 	cross_merkle_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_merkle_tree_ctrl.v 
+# -- Compiling module cross_merkle_tree_ctrl
+# 
+# Top level modules:
+# 	cross_merkle_tree_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/tree/cross_tree_fabric.v 
+# -- Compiling module cross_tree_fabric
+# 
+# Top level modules:
+# 	cross_tree_fabric
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 00:26:37 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:37 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_tree_unit_client.v 
+# -- Compiling module cross_tree_unit_client
+# 
+# Top level modules:
+# 	cross_tree_unit_client
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_system_core.v 
+# -- Compiling module cross_system_core
+# 
+# Top level modules:
+# 	cross_system_core
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_system_datapath.v 
+# -- Compiling module cross_system_datapath
+# 
+# Top level modules:
+# 	cross_system_datapath
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_round_profile.v 
+# -- Compiling module cross_sign_round_profile
+# 
+# Top level modules:
+# 	cross_sign_round_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:38 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 00:26:38 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall2.v 
+# -- Compiling module cross_sign_chall2
+# 
+# Top level modules:
+# 	cross_sign_chall2
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_init_client.v 
+# -- Compiling module cross_sign_init_client
+# 
+# Top level modules:
+# 	cross_sign_init_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_round_client.v 
+# -- Compiling module cross_sign_round_client
+# 
+# Top level modules:
+# 	cross_sign_round_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_chall1_client.v 
+# -- Compiling module cross_sign_chall1_client
+# 
+# Top level modules:
+# 	cross_sign_chall1_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_disclosure_client.v 
+# -- Compiling module cross_sign_disclosure_client
+# 
+# Top level modules:
+# 	cross_sign_disclosure_client
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -work full_work "+incdir+rtl/system" rtl/system/cross_sign_full.v 
+# -- Compiling module cross_sign_full
+# 
+# Top level modules:
+# 	cross_sign_full
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:26:39 on Dec 08,2026
+# vlog -reportprogress 300 -sv -work full_work "+incdir+rtl/system" tb/system/tb_cross_sign_full.sv 
+# -- Compiling module tb_cross_sign_full
+# 
+# Top level modules:
+# 	tb_cross_sign_full
+# End time: 00:26:39 on Dec 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# eval [concat [list vsim -onfinish stop full_work.tb_cross_sign_full] $opts]
+# vsim -onfinish stop full_work.tb_cross_sign_full "+QUICK" 
+# Start time: 00:26:39 on Dec 08,2026
+# Loading sv_std.std
+# Loading full_work.tb_cross_sign_full
+# Loading full_work.cross_sign_full
+# Loading full_work.cross_sign_pack_profile
+# Loading full_work.cross_vector_profile
+# Loading full_work.cross_sign_init_client
+# Loading full_work.cross_keygen_profile
+# Loading full_work.cross_sdp_ram
+# Loading full_work.cross_sign_round_client
+# Loading full_work.cross_sign_round_profile
+# Loading full_work.cross_sign_chall1_client
+# Loading full_work.cross_sign_chall1_profile
+# Loading full_work.cross_sign_disclosure_client
+# Loading full_work.cross_disclosure_layout
+# Loading full_work.cross_system_datapath
+# Loading full_work.cross_system_core
+# Loading full_work.cross_sample_unit_v22_client
+# Loading full_work.cross_fixed_sampler
+# Loading full_work.cross_challenge2_unit_client
+# Loading full_work.cross_fixed_weight_sampler
+# Loading full_work.cross_tree_unit_client
+# Loading full_work.cross_tree_fabric
+# Loading full_work.cross_seed_tree_ctrl
+# Loading full_work.cross_seed_layout
+# Loading full_work.cross_merkle_tree_ctrl
+# Loading full_work.cross_merkle_layout
+# Loading full_work.cross_tree_disclosure_ctrl
+# Loading full_work.cross_tree_memory
+# Loading full_work.cross_arithmetic_unit_timing
+# Loading full_work.cross_arithmetic_unit
+# Loading full_work.cross_mod7
+# Loading full_work.cross_mod127
+# Loading full_work.cross_mod509
+# Loading full_work.cross_shake_dsc
+# Loading full_work.cross_shake
+# Loading full_work.cross_keccak_f1600
+# Loading full_work.cross_keccak_round
+# Loading full_work.cross_vector_engine
+# Loading full_work.cross_exp_lut
+# Loading full_work.cross_sign_chall2
+# Loading full_work.cross_sign_chall2_profile
+# Loading full_work.cross_sign_pack
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_sign_full/dut/u_shared/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# 
+# run -all
+# PASS invalid profile and oversized message rejected
+# PASS reset during input load
+# STAGE case=0 stage=1 cycles=0
+# STAGE case=0 stage=2 cycles=1
+# STAGE case=0 stage=3 cycles=226
+# STAGE case=0 stage=4 cycles=15565
+# STAGE case=0 stage=5 cycles=39589
+# STAGE case=0 stage=6 cycles=4973249
+# STAGE case=0 stage=7 cycles=5021792
+# STAGE case=0 stage=8 cycles=5264628
+# STAGE case=0 stage=9 cycles=5292739
+# PASS case=0 profile=0 in=112 out=18432 cycles=5598299 reads=86288 writes=93586 stalls=18887 mem_stalls=7230
+# STAGE case=18 stage=1 cycles=0
+# STAGE case=18 stage=2 cycles=1
+# STAGE case=18 stage=3 cycles=227
+# STAGE case=18 stage=4 cycles=15430
+# STAGE case=18 stage=5 cycles=24522
+# STAGE case=18 stage=6 cycles=1851492
+# STAGE case=18 stage=7 cycles=1897116
+# STAGE case=18 stage=8 cycles=2000005
+# STAGE case=18 stage=9 cycles=2026424
+# PASS case=18 profile=9 in=112 out=11980 cycles=2167767 reads=45613 writes=41883 stalls=9629 mem_stalls=2755
+# PASS full-sign cases=2 signature_bytes=30412
+# ** Note: $finish    : tb/system/tb_cross_sign_full.sv(304)
+#    Time: 77660890 ns  Iteration: 1  Instance: /tb_cross_sign_full
+# Break in Module tb_cross_sign_full at tb/system/tb_cross_sign_full.sv line 304
+# quit -sim
+# End time: 00:29:14 on Dec 08,2026, Elapsed time: 0:02:35
+# Errors: 0, Warnings: 33
+# 
+# set f [open $log r]
+# file18e5f2e8
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS full-sign cases=" $result]<0} {
+#     error "Sign regression failed"
+# }
+do sim/scripts/run_sign_full.do full
+# 0
+# full
+# full
+# full
+# results/simulation/sign_full_full.log

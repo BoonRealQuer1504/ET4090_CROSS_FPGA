@@ -1,0 +1,259 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "profiles": 18,
+  "cases": 36,
+  "jobs": [
+    {
+      "profile": 0,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 18432
+    },
+    {
+      "profile": 0,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 18432
+    },
+    {
+      "profile": 1,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 13152
+    },
+    {
+      "profile": 1,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 13152
+    },
+    {
+      "profile": 2,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 12432
+    },
+    {
+      "profile": 2,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 12432
+    },
+    {
+      "profile": 3,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 41406
+    },
+    {
+      "profile": 3,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 41406
+    },
+    {
+      "profile": 4,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 29853
+    },
+    {
+      "profile": 4,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 29853
+    },
+    {
+      "profile": 5,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 28391
+    },
+    {
+      "profile": 5,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 28391
+    },
+    {
+      "profile": 6,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 74590
+    },
+    {
+      "profile": 6,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 74590
+    },
+    {
+      "profile": 7,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 53527
+    },
+    {
+      "profile": 7,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 53527
+    },
+    {
+      "profile": 8,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 50818
+    },
+    {
+      "profile": 8,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 50818
+    },
+    {
+      "profile": 9,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 11980
+    },
+    {
+      "profile": 9,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 11980
+    },
+    {
+      "profile": 10,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 9120
+    },
+    {
+      "profile": 10,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 9120
+    },
+    {
+      "profile": 11,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 112,
+      "outputs": 8960
+    },
+    {
+      "profile": 11,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 217,
+      "outputs": 8960
+    },
+    {
+      "profile": 12,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 26772
+    },
+    {
+      "profile": 12,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 26772
+    },
+    {
+      "profile": 13,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 22464
+    },
+    {
+      "profile": 13,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 22464
+    },
+    {
+      "profile": 14,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 152,
+      "outputs": 20452
+    },
+    {
+      "profile": 14,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 257,
+      "outputs": 20452
+    },
+    {
+      "profile": 15,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 48102
+    },
+    {
+      "profile": 15,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 48102
+    },
+    {
+      "profile": 16,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 40100
+    },
+    {
+      "profile": 16,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 40100
+    },
+    {
+      "profile": 17,
+      "case": 0,
+      "message_bytes": 32,
+      "inputs": 192,
+      "outputs": 36454
+    },
+    {
+      "profile": 17,
+      "case": 1,
+      "message_bytes": 137,
+      "inputs": 297,
+      "outputs": 36454
+    }
+  ]
+}
