@@ -1,0 +1,8 @@
+rtl/keccak/cross_keccak_round.v
+rtl/keccak/cross_keccak_f1600.v
+rtl/keccak/cross_shake.v
+rtl/keccak/cross_shake_dsc.v
+rtl/system/cross_sign_chall2_profile.v
+rtl/system/cross_verify_digest_client.v
+rtl/system/cross_verify_digest.v
+tb/system/tb_cross_verify_digest.sv

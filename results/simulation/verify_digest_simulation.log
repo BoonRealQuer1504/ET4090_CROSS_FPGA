@@ -1,0 +1,386 @@
+# 
+# if {![file exists work_verify_digest]} {
+#     vlib work_verify_digest
+# }
+# 
+# vmap verify_digest_work work_verify_digest
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_digest_work work_verify_digest 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_digest_sources.txt r]
+# filefd85aa8
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_digest_work $src
+#     } else {
+#         vlog -work verify_digest_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_verify_digest_client.v 
+# -- Compiling module cross_verify_digest_client
+# 
+# Top level modules:
+# 	cross_verify_digest_client
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_verify_digest.v 
+# -- Compiling module cross_verify_digest
+# 
+# Top level modules:
+# 	cross_verify_digest
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -sv -work verify_digest_work tb/system/tb_cross_verify_digest.sv 
+# -- Compiling module tb_cross_verify_digest
+# 
+# Top level modules:
+# 	tb_cross_verify_digest
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_digest_work.tb_cross_verify_digest
+# vsim -onfinish stop verify_digest_work.tb_cross_verify_digest 
+# Start time: 01:02:16 on Dec 09,2026
+# Loading sv_std.std
+# Loading verify_digest_work.tb_cross_verify_digest
+# Loading verify_digest_work.cross_verify_digest
+# Loading verify_digest_work.cross_verify_digest_client
+# Loading verify_digest_work.cross_sign_chall2_profile
+# Loading verify_digest_work.cross_shake_dsc
+# Loading verify_digest_work.cross_shake
+# Loading verify_digest_work.cross_keccak_f1600
+# Loading verify_digest_work.cross_keccak_round
+# 
+# run -all
+# PASS invalid profile rejected
+# PASS reset during header
+# PASS case=0 profile=0 variant=0 prior=1 b=32 in=25091 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=1 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=2 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=3 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=4 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=5 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=6 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=7 prior=0 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=8 prior=1 b=32 in=5153 out=64 error=1 verified=0 mc=0 md=0 hashes=3 cycles=7003 stalls=54
+# PASS case=0 profile=0 variant=9 prior=1 b=32 in=1 out=0 error=1 verified=0 mc=0 md=0 hashes=0 cycles=2 stalls=0
+# PASS case=0 profile=0 variant=10 prior=1 b=32 in=129 out=0 error=1 verified=0 mc=0 md=0 hashes=1 cycles=152 stalls=0
+# PASS case=1 profile=0 variant=0 prior=1 b=32 in=25091 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=2 profile=1 variant=0 prior=1 b=32 in=40832 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=108740 stalls=78
+# PASS case=3 profile=1 variant=0 prior=1 b=32 in=40832 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=108740 stalls=78
+# PASS case=4 profile=2 variant=0 prior=1 b=32 in=82808 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=220401 stalls=78
+# PASS case=5 profile=2 variant=0 prior=1 b=32 in=82808 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=220401 stalls=78
+# PASS case=6 profile=3 variant=0 prior=1 b=48 in=56357 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=151675 stalls=117
+# PASS case=7 profile=3 variant=0 prior=1 b=48 in=56357 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=151675 stalls=117
+# PASS case=8 profile=4 variant=0 prior=1 b=48 in=90432 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=243265 stalls=116
+# PASS case=9 profile=4 variant=0 prior=1 b=48 in=90432 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=243265 stalls=116
+# PASS case=10 profile=5 variant=0 prior=1 b=48 in=136492 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=367051 stalls=115
+# PASS case=11 profile=5 variant=0 prior=1 b=48 in=136492 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=367051 stalls=115
+# PASS case=12 profile=6 variant=0 prior=1 b=64 in=101371 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=272851 stalls=160
+# PASS case=13 profile=6 variant=0 prior=1 b=64 in=101371 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=272851 stalls=160
+# PASS case=14 profile=7 variant=0 prior=1 b=64 in=161536 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=434625 stalls=161
+# PASS case=15 profile=7 variant=0 prior=1 b=64 in=161536 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=434625 stalls=161
+# PASS case=16 profile=8 variant=0 prior=1 b=64 in=262336 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=705716 stalls=159
+# PASS case=17 profile=8 variant=0 prior=1 b=64 in=262336 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=705716 stalls=159
+# PASS case=18 profile=9 variant=0 prior=1 b=32 in=12917 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=1 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=2 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=3 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=4 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=5 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=6 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=7 prior=0 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=8 prior=1 b=32 in=4833 out=64 error=1 verified=0 mc=0 md=0 hashes=3 cycles=6604 stalls=54
+# PASS case=18 profile=9 variant=9 prior=1 b=32 in=1 out=0 error=1 verified=0 mc=0 md=0 hashes=0 cycles=2 stalls=0
+# PASS case=18 profile=9 variant=10 prior=1 b=32 in=129 out=0 error=1 verified=0 mc=0 md=0 hashes=1 cycles=152 stalls=0
+# PASS case=19 profile=9 variant=0 prior=1 b=32 in=12917 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=20 profile=10 variant=0 prior=1 b=32 in=22400 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=57611 stalls=77
+# PASS case=21 profile=10 variant=0 prior=1 b=32 in=22400 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=57611 stalls=77
+# PASS case=22 profile=11 variant=0 prior=1 b=32 in=44672 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=114765 stalls=82
+# PASS case=23 profile=11 variant=0 prior=1 b=32 in=44672 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=114765 stalls=82
+# PASS case=24 profile=12 variant=0 prior=1 b=48 in=28640 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=74166 stalls=120
+# PASS case=25 profile=12 variant=0 prior=1 b=48 in=28640 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=74166 stalls=120
+# PASS case=26 profile=13 variant=0 prior=1 b=48 in=34228 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=88581 stalls=116
+# PASS case=27 profile=13 variant=0 prior=1 b=48 in=34228 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=88581 stalls=116
+# PASS case=28 profile=14 variant=0 prior=1 b=48 in=65216 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=168602 stalls=122
+# PASS case=29 profile=14 variant=0 prior=1 b=48 in=65216 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=168602 stalls=122
+# PASS case=30 profile=15 variant=0 prior=1 b=64 in=51256 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=132991 stalls=159
+# PASS case=31 profile=15 variant=0 prior=1 b=64 in=51256 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=132991 stalls=159
+# PASS case=32 profile=16 variant=0 prior=1 b=64 in=60776 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=157620 stalls=161
+# PASS case=33 profile=16 variant=0 prior=1 b=64 in=60776 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=157620 stalls=161
+# PASS case=34 profile=17 variant=0 prior=1 b=64 in=109396 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=283505 stalls=159
+# PASS case=35 profile=17 variant=0 prior=1 b=64 in=109396 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=283505 stalls=159
+# PASS busy start ignored; digest order and backpressure checked
+# PASS transactions=56 verified=36 rejected=14 malformed=6 in=3049814 out=6656 hashes=158
+# PASS P5.5.6 CROSS Verify digest recomputation regression
+# ** Note: $finish    : tb/system/tb_cross_verify_digest.sv(310)
+#    Time: 80800520 ns  Iteration: 1  Instance: /tb_cross_verify_digest
+# Break in Module tb_cross_verify_digest at tb/system/tb_cross_verify_digest.sv line 310
+# Stopped at tb/system/tb_cross_verify_digest.sv line 310
+# 
+# quit -sim
+# End time: 01:05:49 on Dec 09,2026, Elapsed time: 0:03:33
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_digest_simulation.log r]
+# filefd88320
+# set result [read $f]
+# 
+# if {![file exists work_verify_digest]} {
+#     vlib work_verify_digest
+# }
+# 
+# vmap verify_digest_work work_verify_digest
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap verify_digest_work work_verify_digest 
+# Modifying modelsim.ini
+# 
+# set f [open tb/system/verify_digest_sources.txt r]
+# filefd85aa8
+# 
+# while {[gets $f src]>=0} {
+# 
+#     set src [string trim $src]
+# 
+#     if {$src eq ""} {
+#         continue
+#     }
+# 
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv -work verify_digest_work $src
+#     } else {
+#         vlog -work verify_digest_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_verify_digest_client.v 
+# -- Compiling module cross_verify_digest_client
+# 
+# Top level modules:
+# 	cross_verify_digest_client
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -work verify_digest_work rtl/system/cross_verify_digest.v 
+# -- Compiling module cross_verify_digest
+# 
+# Top level modules:
+# 	cross_verify_digest
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:02:16 on Dec 09,2026
+# vlog -sv -work verify_digest_work tb/system/tb_cross_verify_digest.sv 
+# -- Compiling module tb_cross_verify_digest
+# 
+# Top level modules:
+# 	tb_cross_verify_digest
+# End time: 01:02:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# close $f
+# 
+# vsim -onfinish stop verify_digest_work.tb_cross_verify_digest
+# vsim -onfinish stop verify_digest_work.tb_cross_verify_digest 
+# Start time: 01:02:16 on Dec 09,2026
+# Loading sv_std.std
+# Loading verify_digest_work.tb_cross_verify_digest
+# Loading verify_digest_work.cross_verify_digest
+# Loading verify_digest_work.cross_verify_digest_client
+# Loading verify_digest_work.cross_sign_chall2_profile
+# Loading verify_digest_work.cross_shake_dsc
+# Loading verify_digest_work.cross_shake
+# Loading verify_digest_work.cross_keccak_f1600
+# Loading verify_digest_work.cross_keccak_round
+# 
+# run -all
+# PASS invalid profile rejected
+# PASS reset during header
+# PASS case=0 profile=0 variant=0 prior=1 b=32 in=25091 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=1 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=2 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=3 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=4 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=5 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=6 prior=1 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=7 prior=0 b=32 in=25091 out=96 error=0 verified=0 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=0 profile=0 variant=8 prior=1 b=32 in=5153 out=64 error=1 verified=0 mc=0 md=0 hashes=3 cycles=7003 stalls=54
+# PASS case=0 profile=0 variant=9 prior=1 b=32 in=1 out=0 error=1 verified=0 mc=0 md=0 hashes=0 cycles=2 stalls=0
+# PASS case=0 profile=0 variant=10 prior=1 b=32 in=129 out=0 error=1 verified=0 mc=0 md=0 hashes=1 cycles=152 stalls=0
+# PASS case=1 profile=0 variant=0 prior=1 b=32 in=25091 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=66871 stalls=79
+# PASS case=2 profile=1 variant=0 prior=1 b=32 in=40832 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=108740 stalls=78
+# PASS case=3 profile=1 variant=0 prior=1 b=32 in=40832 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=108740 stalls=78
+# PASS case=4 profile=2 variant=0 prior=1 b=32 in=82808 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=220401 stalls=78
+# PASS case=5 profile=2 variant=0 prior=1 b=32 in=82808 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=220401 stalls=78
+# PASS case=6 profile=3 variant=0 prior=1 b=48 in=56357 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=151675 stalls=117
+# PASS case=7 profile=3 variant=0 prior=1 b=48 in=56357 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=151675 stalls=117
+# PASS case=8 profile=4 variant=0 prior=1 b=48 in=90432 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=243265 stalls=116
+# PASS case=9 profile=4 variant=0 prior=1 b=48 in=90432 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=243265 stalls=116
+# PASS case=10 profile=5 variant=0 prior=1 b=48 in=136492 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=367051 stalls=115
+# PASS case=11 profile=5 variant=0 prior=1 b=48 in=136492 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=367051 stalls=115
+# PASS case=12 profile=6 variant=0 prior=1 b=64 in=101371 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=272851 stalls=160
+# PASS case=13 profile=6 variant=0 prior=1 b=64 in=101371 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=272851 stalls=160
+# PASS case=14 profile=7 variant=0 prior=1 b=64 in=161536 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=434625 stalls=161
+# PASS case=15 profile=7 variant=0 prior=1 b=64 in=161536 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=434625 stalls=161
+# PASS case=16 profile=8 variant=0 prior=1 b=64 in=262336 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=705716 stalls=159
+# PASS case=17 profile=8 variant=0 prior=1 b=64 in=262336 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=705716 stalls=159
+# PASS case=18 profile=9 variant=0 prior=1 b=32 in=12917 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=1 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=2 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=3 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=4 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=0 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=5 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=6 prior=1 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=0 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=7 prior=0 b=32 in=12917 out=96 error=0 verified=0 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=18 profile=9 variant=8 prior=1 b=32 in=4833 out=64 error=1 verified=0 mc=0 md=0 hashes=3 cycles=6604 stalls=54
+# PASS case=18 profile=9 variant=9 prior=1 b=32 in=1 out=0 error=1 verified=0 mc=0 md=0 hashes=0 cycles=2 stalls=0
+# PASS case=18 profile=9 variant=10 prior=1 b=32 in=129 out=0 error=1 verified=0 mc=0 md=0 hashes=1 cycles=152 stalls=0
+# PASS case=19 profile=9 variant=0 prior=1 b=32 in=12917 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=33316 stalls=81
+# PASS case=20 profile=10 variant=0 prior=1 b=32 in=22400 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=57611 stalls=77
+# PASS case=21 profile=10 variant=0 prior=1 b=32 in=22400 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=57611 stalls=77
+# PASS case=22 profile=11 variant=0 prior=1 b=32 in=44672 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=114765 stalls=82
+# PASS case=23 profile=11 variant=0 prior=1 b=32 in=44672 out=96 error=0 verified=1 mc=1 md=1 hashes=3 cycles=114765 stalls=82
+# PASS case=24 profile=12 variant=0 prior=1 b=48 in=28640 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=74166 stalls=120
+# PASS case=25 profile=12 variant=0 prior=1 b=48 in=28640 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=74166 stalls=120
+# PASS case=26 profile=13 variant=0 prior=1 b=48 in=34228 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=88581 stalls=116
+# PASS case=27 profile=13 variant=0 prior=1 b=48 in=34228 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=88581 stalls=116
+# PASS case=28 profile=14 variant=0 prior=1 b=48 in=65216 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=168602 stalls=122
+# PASS case=29 profile=14 variant=0 prior=1 b=48 in=65216 out=144 error=0 verified=1 mc=1 md=1 hashes=3 cycles=168602 stalls=122
+# PASS case=30 profile=15 variant=0 prior=1 b=64 in=51256 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=132991 stalls=159
+# PASS case=31 profile=15 variant=0 prior=1 b=64 in=51256 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=132991 stalls=159
+# PASS case=32 profile=16 variant=0 prior=1 b=64 in=60776 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=157620 stalls=161
+# PASS case=33 profile=16 variant=0 prior=1 b=64 in=60776 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=157620 stalls=161
+# PASS case=34 profile=17 variant=0 prior=1 b=64 in=109396 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=283505 stalls=159
+# PASS case=35 profile=17 variant=0 prior=1 b=64 in=109396 out=192 error=0 verified=1 mc=1 md=1 hashes=3 cycles=283505 stalls=159
+# PASS busy start ignored; digest order and backpressure checked
+# PASS transactions=56 verified=36 rejected=14 malformed=6 in=3049814 out=6656 hashes=158
+# PASS P5.5.6 CROSS Verify digest recomputation regression
+# ** Note: $finish    : tb/system/tb_cross_verify_digest.sv(310)
+#    Time: 80800520 ns  Iteration: 1  Instance: /tb_cross_verify_digest
+# Break in Module tb_cross_verify_digest at tb/system/tb_cross_verify_digest.sv line 310
+# Stopped at tb/system/tb_cross_verify_digest.sv line 310
+# 
+# quit -sim
+# End time: 01:05:49 on Dec 09,2026, Elapsed time: 0:03:33
+# Errors: 0, Warnings: 0
+# 
+# set f [open results/simulation/verify_digest_simulation.log r]
+# filefd88320
+# set result [read $f]
+# 
+# close $f
+# 
+# if {[string first "PASS P5.5.6 CROSS Verify digest recomputation regression" $result]<0} {
+#     error "Verify digest recomputation regression failed"
+# }
+# 
+# quit -f -code 0
