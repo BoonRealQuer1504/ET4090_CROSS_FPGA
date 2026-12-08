@@ -1,0 +1,39 @@
+PASS: 36 signature layouts and independent Challenge 1/2 checks
+PASS profile=00 case=0 accepted=1 rejected=10
+PASS profile=00 case=1 accepted=1 rejected=10
+PASS profile=01 case=0 accepted=1 rejected=10
+PASS profile=01 case=1 accepted=1 rejected=10
+PASS profile=02 case=0 accepted=1 rejected=10
+PASS profile=02 case=1 accepted=1 rejected=10
+PASS profile=03 case=0 accepted=1 rejected=10
+PASS profile=03 case=1 accepted=1 rejected=10
+PASS profile=04 case=0 accepted=1 rejected=10
+PASS profile=04 case=1 accepted=1 rejected=10
+PASS profile=05 case=0 accepted=1 rejected=10
+PASS profile=05 case=1 accepted=1 rejected=10
+PASS profile=06 case=0 accepted=1 rejected=10
+PASS profile=06 case=1 accepted=1 rejected=10
+PASS profile=07 case=0 accepted=1 rejected=10
+PASS profile=07 case=1 accepted=1 rejected=10
+PASS profile=08 case=0 accepted=1 rejected=10
+PASS profile=08 case=1 accepted=1 rejected=10
+PASS profile=09 case=0 accepted=1 rejected=10
+PASS profile=09 case=1 accepted=1 rejected=10
+PASS profile=10 case=0 accepted=1 rejected=10
+PASS profile=10 case=1 accepted=1 rejected=10
+PASS profile=11 case=0 accepted=1 rejected=10
+PASS profile=11 case=1 accepted=1 rejected=10
+PASS profile=12 case=0 accepted=1 rejected=10
+PASS profile=12 case=1 accepted=1 rejected=10
+PASS profile=13 case=0 accepted=1 rejected=10
+PASS profile=13 case=1 accepted=1 rejected=10
+PASS profile=14 case=0 accepted=1 rejected=10
+PASS profile=14 case=1 accepted=1 rejected=10
+PASS profile=15 case=0 accepted=1 rejected=10
+PASS profile=15 case=1 accepted=1 rejected=10
+PASS profile=16 case=0 accepted=1 rejected=10
+PASS profile=16 case=1 accepted=1 rejected=10
+PASS profile=17 case=0 accepted=1 rejected=10
+PASS profile=17 case=1 accepted=1 rejected=10
+PASS: 36 valid + 360 altered transactions
+PASS: P5.5.1 C Verify reference corpus generated
