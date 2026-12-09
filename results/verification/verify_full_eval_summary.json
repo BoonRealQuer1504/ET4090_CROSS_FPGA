@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "device": "EP4CE115F29C7",
+  "target_clock_mhz": 50,
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "transactions": 56,
+  "accepted": 36,
+  "rejected": 20,
+  "resources": {
+    "Total logic elements": "29,950 / 114,480 ( 26 % )",
+    "Total registers": "11948",
+    "Total memory bits": "1,468,409 / 3,981,312 ( 37 % )",
+    "M9Ks": "211 / 432 ( 49 % )",
+    "Embedded Multiplier 9-bit elements": "18 / 532 ( 3 % )"
+  },
+  "resource_numbers": {
+    "Total logic elements": {
+      "used": 29950,
+      "capacity": 114480,
+      "percent": 26.1617749825297
+    },
+    "Total memory bits": {
+      "used": 1468409,
+      "capacity": 3981312,
+      "percent": 36.88254022794496
+    },
+    "M9Ks": {
+      "used": 211,
+      "capacity": 432,
+      "percent": 48.842592592592595
+    },
+    "Embedded Multiplier 9-bit elements": {
+      "used": 18,
+      "capacity": 532,
+      "percent": 3.3834586466165413
+    }
+  },
+  "minimum_fmax_mhz": 55.81,
+  "worst_slack_ns": {
+    "setup": 2.083,
+    "hold": 0.122,
+    "recovery": 9.037,
+    "removal": 1.306,
+    "minimum pulse width": 9.199
+  },
+  "unconstrained_paths_notice": true,
+  "critical_warnings": [],
+  "profiles": [
+    {
+      "profile": 0,
+      "case0_cycles": 2650710,
+      "case1_cycles": 2650770,
+      "average_latency_ms": 53.0148
+    },
+    {
+      "profile": 1,
+      "case0_cycles": 1973228,
+      "case1_cycles": 1973256,
+      "average_latency_ms": 39.46484
+    },
+    {
+      "profile": 2,
+      "case0_cycles": 2472306,
+      "case1_cycles": 2472198,
+      "average_latency_ms": 49.44504
+    },
+    {
+      "profile": 3,
+      "case0_cycles": 8108740,
+      "case1_cycles": 8109042,
+      "average_latency_ms": 162.17782
+    },
+    {
+      "profile": 4,
+      "case0_cycles": 5614534,
+      "case1_cycles": 5615136,
+      "average_latency_ms": 112.2967
+    },
+    {
+      "profile": 5,
+      "case0_cycles": 5821678,
+      "case1_cycles": 5821860,
+      "average_latency_ms": 116.43538
+    },
+    {
+      "profile": 6,
+      "case0_cycles": 18796784,
+      "case1_cycles": 18796696,
+      "average_latency_ms": 375.9348
+    },
+    {
+      "profile": 7,
+      "case0_cycles": 12373018,
+      "case1_cycles": 12373360,
+      "average_latency_ms": 247.46378
+    },
+    {
+      "profile": 8,
+      "case0_cycles": 12516788,
+      "case1_cycles": 12514784,
+      "average_latency_ms": 250.31572
+    },
+    {
+      "profile": 9,
+      "case0_cycles": 1477676,
+      "case1_cycles": 1477784,
+      "average_latency_ms": 29.5546
+    },
+    {
+      "profile": 10,
+      "case0_cycles": 2078524,
+      "case1_cycles": 2078248,
+      "average_latency_ms": 41.56772
+    },
+    {
+      "profile": 11,
+      "case0_cycles": 3868078,
+      "case1_cycles": 3868324,
+      "average_latency_ms": 77.36402
+    },
+    {
+      "profile": 12,
+      "case0_cycles": 4352554,
+      "case1_cycles": 4352698,
+      "average_latency_ms": 87.05252
+    },
+    {
+      "profile": 13,
+      "case0_cycles": 4603352,
+      "case1_cycles": 4603272,
+      "average_latency_ms": 92.06624
+    },
+    {
+      "profile": 14,
+      "case0_cycles": 7679131,
+      "case1_cycles": 7679685,
+      "average_latency_ms": 153.58816
+    },
+    {
+      "profile": 15,
+      "case0_cycles": 9906672,
+      "case1_cycles": 9906884,
+      "average_latency_ms": 198.13556
+    },
+    {
+      "profile": 16,
+      "case0_cycles": 10300274,
+      "case1_cycles": 10300402,
+      "average_latency_ms": 206.00676
+    },
+    {
+      "profile": 17,
+      "case0_cycles": 16306320,
+      "case1_cycles": 16305394,
+      "average_latency_ms": 326.11714
+    }
+  ],
+  "board_validated": false
+}

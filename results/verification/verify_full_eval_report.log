@@ -1,0 +1,22 @@
+PASS: 56 Full Verify transactions: 36 accepted, 20 rejected
+PASS: C:\FPGA\cross-fpga-de2-115\results\verification\verify_full_validation.md
+PASS: Quartus flow and FPGA device
+PASS: all FPGA resource capacity gates
+
+=== P5.5.8 Full Verify evaluation ===
+Total logic elements: 29,950 / 114,480 ( 26 % )
+Total registers: 11948
+Total memory bits: 1,468,409 / 3,981,312 ( 37 % )
+M9Ks: 211 / 432 ( 49 % )
+Embedded Multiplier 9-bit elements: 18 / 532 ( 3 % )
+Minimum Fmax: 55.81 MHz
+Worst setup slack: 2.083 ns
+Worst hold slack: 0.122 ns
+Worst recovery slack: 9.037 ns
+Worst removal slack: 1.306 ns
+Worst minimum pulse width slack: 9.199 ns
+Unconstrained paths notice: True
+Critical warnings/errors: 0
+
+PASS: P5.5.8 integrated Verify resource and constrained timing evaluation
+PASS: automatic report evidence archived

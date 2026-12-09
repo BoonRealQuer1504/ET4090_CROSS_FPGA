@@ -1,0 +1,213 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY cross_verify_full
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name FITTER_EFFORT "STANDARD FIT"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_global_assignment -name SEED 1
+set_location_assignment PIN_Y2 -to clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
+set_global_assignment -name SEARCH_PATH "../../../rtl/system"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_keccak_round.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_keccak_f1600.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_shake.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_shake_dsc.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/sampling/cross_fixed_sampler.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/sampling/cross_fixed_weight_sampler.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sample_unit_v22_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_challenge2_unit_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_keygen_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_pack_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_chall1_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_chall2_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_parse.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/memory/cross_sdp_ram.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/memory/cross_tree_memory.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_disclosure_layout.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_tree_disclosure_ctrl.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod7.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod127.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod509.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_arithmetic_unit.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_arithmetic_unit_timing.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_exp_lut.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_vector_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_vector_engine.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_round_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_unpack.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_digest_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_frontend_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_seed_rebuild_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_merkle_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_round_open_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_round_hidden_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_full.v"
+set_global_assignment -name SDC_FILE cross_verify_full_eval.sdc
+set_instance_assignment -name VIRTUAL_PIN ON -to rst_n
+set_instance_assignment -name VIRTUAL_PIN ON -to start
+set_instance_assignment -name VIRTUAL_PIN ON -to profile[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to profile[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to profile[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to profile[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to profile[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to pk_len[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to message_len[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to signature_len[16]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_data[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_valid
+set_instance_assignment -name VIRTUAL_PIN ON -to in_last
+set_instance_assignment -name VIRTUAL_PIN ON -to in_ready
+set_instance_assignment -name VIRTUAL_PIN ON -to busy
+set_instance_assignment -name VIRTUAL_PIN ON -to done
+set_instance_assignment -name VIRTUAL_PIN ON -to error
+set_instance_assignment -name VIRTUAL_PIN ON -to verified
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_valid
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_ready
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[16]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[17]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_addr[18]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[16]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[17]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[18]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[19]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[20]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[21]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[22]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[23]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[24]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[25]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[26]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[27]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[28]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[29]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[30]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wdata[31]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wstrb[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wstrb[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wstrb[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_wstrb[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rvalid
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rready
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[0]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[1]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[2]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[3]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[4]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[5]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[6]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[7]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[8]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[9]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[10]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[11]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[12]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[13]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[14]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[15]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[16]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[17]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[18]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[19]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[20]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[21]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[22]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[23]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[24]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[25]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[26]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[27]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[28]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[29]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[30]
+set_instance_assignment -name VIRTUAL_PIN ON -to mem_rdata[31]
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
