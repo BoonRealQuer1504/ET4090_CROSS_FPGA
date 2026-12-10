@@ -1,0 +1,1778 @@
+# if {![file exists work_pqc_system]} {vlib work_pqc_system}
+# vmap pqc_system_work work_pqc_system
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap pqc_system_work work_pqc_system 
+# Modifying modelsim.ini
+# set f [open tb/system/pqc_system_sources.txt r]
+# filefc91a48
+# while {[gets $f src]>=0} {
+#     set src [string trim $src]
+#     if {$src eq ""} {continue}
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv +incdir+rtl/system -work pqc_system_work $src
+#     } else {
+#         vlog +incdir+rtl/system -work pqc_system_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 20:16:14 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 20:16:14 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_merkle_layout.v 
+# -- Compiling module cross_merkle_layout
+# 
+# Top level modules:
+# 	cross_merkle_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_merkle_tree_ctrl.v 
+# -- Compiling module cross_merkle_tree_ctrl
+# 
+# Top level modules:
+# 	cross_merkle_tree_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_tree_fabric.v 
+# -- Compiling module cross_tree_fabric
+# 
+# Top level modules:
+# 	cross_tree_fabric
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_round_profile.v 
+# -- Compiling module cross_sign_round_profile
+# 
+# Top level modules:
+# 	cross_sign_round_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_init_client.v 
+# -- Compiling module cross_sign_init_client
+# 
+# Top level modules:
+# 	cross_sign_init_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_round_client.v 
+# -- Compiling module cross_sign_round_client
+# 
+# Top level modules:
+# 	cross_sign_round_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall1_client.v 
+# -- Compiling module cross_sign_chall1_client
+# 
+# Top level modules:
+# 	cross_sign_chall1_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_disclosure_client.v 
+# -- Compiling module cross_sign_disclosure_client
+# 
+# Top level modules:
+# 	cross_sign_disclosure_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_digest_client.v 
+# -- Compiling module cross_verify_digest_client
+# 
+# Top level modules:
+# 	cross_verify_digest_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_frontend_full_client.v 
+# -- Compiling module cross_verify_frontend_full_client
+# 
+# Top level modules:
+# 	cross_verify_frontend_full_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_seed_rebuild_full_client.v 
+# -- Compiling module cross_verify_seed_rebuild_full_client
+# 
+# Top level modules:
+# 	cross_verify_seed_rebuild_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_merkle_full_client.v 
+# -- Compiling module cross_verify_merkle_full_client
+# 
+# Top level modules:
+# 	cross_verify_merkle_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_round_open_full_client.v 
+# -- Compiling module cross_verify_round_open_full_client
+# 
+# Top level modules:
+# 	cross_verify_round_open_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_round_hidden_full_client.v 
+# -- Compiling module cross_verify_round_hidden_full_client
+# 
+# Top level modules:
+# 	cross_verify_round_hidden_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_tree.v 
+# -- Compiling module cross_p56_tree
+# 
+# Top level modules:
+# 	cross_p56_tree
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_core.v 
+# -- Compiling module cross_p56_core
+# 
+# Top level modules:
+# 	cross_p56_core
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_datapath.v 
+# -- Compiling module cross_p56_datapath
+# 
+# Top level modules:
+# 	cross_p56_datapath
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_keygen.v 
+# -- Compiling module cross_p56_keygen
+# 
+# Top level modules:
+# 	cross_p56_keygen
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_chall2.v 
+# -- Compiling module cross_p56_chall2
+# 
+# Top level modules:
+# 	cross_p56_chall2
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_sign.v 
+# -- Compiling module cross_p56_sign
+# 
+# Top level modules:
+# 	cross_p56_sign
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_verify.v 
+# -- Compiling module cross_p56_verify
+# 
+# Top level modules:
+# 	cross_p56_verify
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:19 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_pqc_system.v 
+# -- Compiling module cross_pqc_system
+# 
+# Top level modules:
+# 	cross_pqc_system
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:19 on Dec 09,2026
+# vlog -sv "+incdir+rtl/system" -work pqc_system_work tb/system/tb_cross_pqc_system.sv 
+# -- Compiling module tb_cross_pqc_system
+# 
+# Top level modules:
+# 	tb_cross_pqc_system
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# close $f
+# set opts {}
+# if {$mode eq "quick"} {lappend opts +QUICK}
+# +QUICK
+# if {$mode eq "case"} {lappend opts +CASE_ID=$case_id}
+# eval vsim -onfinish stop pqc_system_work.tb_cross_pqc_system $opts
+# vsim -onfinish stop pqc_system_work.tb_cross_pqc_system "+QUICK" 
+# Start time: 20:16:19 on Dec 09,2026
+# Loading sv_std.std
+# Loading pqc_system_work.tb_cross_pqc_system
+# Loading pqc_system_work.cross_pqc_system
+# Loading pqc_system_work.cross_p56_keygen
+# Loading pqc_system_work.cross_vector_profile
+# Loading pqc_system_work.cross_keygen_profile
+# Loading pqc_system_work.cross_sdp_ram
+# Loading pqc_system_work.cross_p56_sign
+# Loading pqc_system_work.cross_sign_pack_profile
+# Loading pqc_system_work.cross_sign_init_client
+# Loading pqc_system_work.cross_sign_round_client
+# Loading pqc_system_work.cross_sign_round_profile
+# Loading pqc_system_work.cross_sign_chall1_client
+# Loading pqc_system_work.cross_sign_chall1_profile
+# Loading pqc_system_work.cross_sign_disclosure_client
+# Loading pqc_system_work.cross_disclosure_layout
+# Loading pqc_system_work.cross_p56_chall2
+# Loading pqc_system_work.cross_sign_chall2_profile
+# Loading pqc_system_work.cross_exp_lut
+# Loading pqc_system_work.cross_mod127
+# Loading pqc_system_work.cross_mod509
+# Loading pqc_system_work.cross_challenge2_unit_client
+# Loading pqc_system_work.cross_fixed_weight_sampler
+# Loading pqc_system_work.cross_sign_pack
+# Loading pqc_system_work.cross_p56_verify
+# Loading pqc_system_work.cross_verify_frontend_full_client
+# Loading pqc_system_work.cross_verify_parse
+# Loading pqc_system_work.cross_sample_unit_v22_client
+# Loading pqc_system_work.cross_fixed_sampler
+# Loading pqc_system_work.cross_verify_seed_rebuild_full_client
+# Loading pqc_system_work.cross_tree_disclosure_ctrl
+# Loading pqc_system_work.cross_verify_merkle_full_client
+# Loading pqc_system_work.cross_verify_round_open_full_client
+# Loading pqc_system_work.cross_verify_round_hidden_full_client
+# Loading pqc_system_work.cross_verify_unpack
+# Loading pqc_system_work.cross_verify_digest_client
+# Loading pqc_system_work.cross_p56_datapath
+# Loading pqc_system_work.cross_p56_core
+# Loading pqc_system_work.cross_p56_tree
+# Loading pqc_system_work.cross_tree_fabric
+# Loading pqc_system_work.cross_seed_tree_ctrl
+# Loading pqc_system_work.cross_seed_layout
+# Loading pqc_system_work.cross_merkle_tree_ctrl
+# Loading pqc_system_work.cross_merkle_layout
+# Loading pqc_system_work.cross_shake_dsc
+# Loading pqc_system_work.cross_shake
+# Loading pqc_system_work.cross_keccak_f1600
+# Loading pqc_system_work.cross_keccak_round
+# Loading pqc_system_work.cross_tree_memory
+# Loading pqc_system_work.cross_arithmetic_unit_timing
+# Loading pqc_system_work.cross_arithmetic_unit
+# Loading pqc_system_work.cross_mod7
+# Loading pqc_system_work.cross_vector_engine
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: Design size of 10676 statements exceeds ModelSim-Intel FPGA Starter Edition recommended capacity.
+# Expect performance to be adversely affected.
+# run -all
+# PASS invalid opcode and profile rejected
+# PASS reset during active command
+# START case=0 profile=0 op=0 variant=0
+# PASS case=0 profile=0 op=0 variant=0 verified=0 in=32 out=109 cycles=13584 reads=0 writes=0 stalls=0
+# START case=0 profile=0 op=1 variant=0
+# PROGRESS case=0 op=1 variant=0 cycles=100000 in=112/112 out=0/18432
+# SIGN stage=5 round=7 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=200000 in=112/112 out=0/18432
+# SIGN stage=5 round=19 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=300000 in=112/112 out=0/18432
+# SIGN stage=5 round=31 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=400000 in=112/112 out=0/18432
+# SIGN stage=5 round=43 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=500000 in=112/112 out=0/18432
+# SIGN stage=5 round=55 feed_pos=0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/1 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=600000 in=112/112 out=0/18432
+# SIGN stage=5 round=68 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=13 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=700000 in=112/112 out=0/18432
+# SIGN stage=5 round=80 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=14 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=800000 in=112/112 out=0/18432
+# SIGN stage=5 round=92 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=900000 in=112/112 out=0/18432
+# SIGN stage=5 round=104 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1000000 in=112/112 out=0/18432
+# SIGN stage=5 round=116 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1100000 in=112/112 out=0/18432
+# SIGN stage=5 round=128 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1200000 in=112/112 out=0/18432
+# SIGN stage=5 round=141 feed_pos=0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1300000 in=112/112 out=0/18432
+# SIGN stage=5 round=153 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=11 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1400000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=84
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=1/0
+# PROGRESS case=0 op=1 variant=0 cycles=1500000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=119
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1600000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=26
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1700000 in=112/112 out=5344/18432
+# SIGN stage=9 round=156 feed_pos=3108
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1800000 in=112/112 out=9953/18432
+# SIGN stage=9 round=156 feed_pos=1
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1900000 in=112/112 out=15390/18432
+# SIGN stage=9 round=156 feed_pos=123
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/0
+# PASS case=0 profile=0 op=1 variant=0 verified=0 in=112 out=18432 cycles=1956269 reads=86288 writes=93586 stalls=8072
+# START case=0 profile=0 op=2 variant=0
+# PROGRESS case=0 op=2 variant=0 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=0 op=2 variant=0 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=0 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=1/1
+# PASS case=0 profile=0 op=2 variant=0 verified=1 in=18541 out=0 cycles=909913 reads=52000 writes=50430 stalls=2874
+# START case=0 profile=0 op=2 variant=1
+# PROGRESS case=0 op=2 variant=1 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/1 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=1 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=1 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=0 profile=0 op=2 variant=1 verified=0 in=18541 out=0 cycles=909918 reads=52000 writes=50430 stalls=2877
+# START case=0 profile=0 op=2 variant=7
+# PROGRESS case=0 op=2 variant=7 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/1 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=7 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=7 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=0 profile=0 op=2 variant=7 verified=0 in=18541 out=0 cycles=909918 reads=52000 writes=50430 stalls=2813
+# START case=18 profile=9 op=0 variant=0
+# PASS case=18 profile=9 op=0 variant=0 verified=0 in=32 out=86 cycles=5900 reads=0 writes=0 stalls=0
+# START case=18 profile=9 op=1 variant=0
+# PROGRESS case=18 op=1 variant=0 cycles=100000 in=112/112 out=0/11980
+# SIGN stage=5 round=20 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=200000 in=112/112 out=0/11980
+# SIGN stage=5 round=45 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=300000 in=112/112 out=0/11980
+# SIGN stage=5 round=71 feed_pos=0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=400000 in=112/112 out=0/11980
+# SIGN stage=5 round=96 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=500000 in=112/112 out=0/11980
+# SIGN stage=5 round=121 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=600000 in=112/112 out=0/11980
+# SIGN stage=6 round=146 feed_pos=208
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=700000 in=112/112 out=0/11980
+# SIGN stage=7 round=146 feed_pos=37
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=800000 in=112/112 out=3647/11980
+# SIGN stage=9 round=146 feed_pos=3551
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=18 op=1 variant=0 cycles=900000 in=112/112 out=10863/11980
+# SIGN stage=9 round=146 feed_pos=58
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PASS case=18 profile=9 op=1 variant=0 verified=0 in=112 out=11980 cycles=916855 reads=45613 writes=41883 stalls=3560
+# START case=18 profile=9 op=2 variant=0
+# PROGRESS case=18 op=2 variant=0 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=0 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=0 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=0 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=18 op=2 variant=0 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=18 profile=9 op=2 variant=0 verified=1 in=12066 out=0 cycles=539255 reads=31387 writes=29167 stalls=829
+# START case=18 profile=9 op=2 variant=1
+# PROGRESS case=18 op=2 variant=1 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=1 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/0 mem=0/1
+# PASS case=18 profile=9 op=2 variant=1 verified=0 in=12066 out=0 cycles=539252 reads=31387 writes=29167 stalls=799
+# START case=18 profile=9 op=2 variant=7
+# PROGRESS case=18 op=2 variant=7 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=18 profile=9 op=2 variant=7 verified=0 in=12066 out=0 cycles=539256 reads=31387 writes=29167 stalls=829
+# PASS chained RTL keys and signatures; busy start ignored; no external reset between commands
+# PASS keygen=2 sign=2 accepted=2 rejected=4
+# PASS P5.6 CROSS system integration regression
+# ** Note: $finish    : tb/system/tb_cross_pqc_system.sv(232)
+#    Time: 72401590 ns  Iteration: 1  Instance: /tb_cross_pqc_system
+# Break in Module tb_cross_pqc_system at tb/system/tb_cross_pqc_system.sv line 232
+# Stopped at tb/system/tb_cross_pqc_system.sv line 232
+# quit -sim
+# End time: 20:39:41 on Dec 09,2026, Elapsed time: 0:23:22
+# Errors: 0, Warnings: 34
+# set f [open $log r]
+# filefe3a940
+# set result [read $f]
+# if {![file exists work_pqc_system]} {vlib work_pqc_system}
+# vmap pqc_system_work work_pqc_system
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap pqc_system_work work_pqc_system 
+# Modifying modelsim.ini
+# set f [open tb/system/pqc_system_sources.txt r]
+# filefc91a48
+# while {[gets $f src]>=0} {
+#     set src [string trim $src]
+#     if {$src eq ""} {continue}
+#     if {[file extension $src] eq ".sv"} {
+#         vlog -sv +incdir+rtl/system -work pqc_system_work $src
+#     } else {
+#         vlog +incdir+rtl/system -work pqc_system_work $src
+#     }
+# }
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_keccak_round.v 
+# -- Compiling module cross_keccak_round
+# 
+# Top level modules:
+# 	cross_keccak_round
+# End time: 20:16:14 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_keccak_f1600.v 
+# -- Compiling module cross_keccak_f1600
+# 
+# Top level modules:
+# 	cross_keccak_f1600
+# End time: 20:16:14 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:14 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_shake.v 
+# -- Compiling module cross_shake
+# 
+# Top level modules:
+# 	cross_shake
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/keccak/cross_shake_dsc.v 
+# -- Compiling module cross_shake_dsc
+# 
+# Top level modules:
+# 	cross_shake_dsc
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/memory/cross_sdp_ram.v 
+# -- Compiling module cross_sdp_ram
+# 
+# Top level modules:
+# 	cross_sdp_ram
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/memory/cross_tree_memory.v 
+# -- Compiling module cross_tree_memory
+# 
+# Top level modules:
+# 	cross_tree_memory
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_seed_layout.v 
+# -- Compiling module cross_seed_layout
+# 
+# Top level modules:
+# 	cross_seed_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_merkle_layout.v 
+# -- Compiling module cross_merkle_layout
+# 
+# Top level modules:
+# 	cross_merkle_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_disclosure_layout.v 
+# -- Compiling module cross_disclosure_layout
+# 
+# Top level modules:
+# 	cross_disclosure_layout
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_seed_tree_ctrl.v 
+# -- Compiling module cross_seed_tree_ctrl
+# 
+# Top level modules:
+# 	cross_seed_tree_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_merkle_tree_ctrl.v 
+# -- Compiling module cross_merkle_tree_ctrl
+# 
+# Top level modules:
+# 	cross_merkle_tree_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_tree_disclosure_ctrl.v 
+# -- Compiling module cross_tree_disclosure_ctrl
+# 
+# Top level modules:
+# 	cross_tree_disclosure_ctrl
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/tree/cross_tree_fabric.v 
+# -- Compiling module cross_tree_fabric
+# 
+# Top level modules:
+# 	cross_tree_fabric
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/sampling/cross_fixed_sampler.v 
+# -- Compiling module cross_fixed_sampler
+# 
+# Top level modules:
+# 	cross_fixed_sampler
+# End time: 20:16:15 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:15 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/sampling/cross_fixed_weight_sampler.v 
+# -- Compiling module cross_fixed_weight_sampler
+# 
+# Top level modules:
+# 	cross_fixed_weight_sampler
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod7.v 
+# -- Compiling module cross_mod7
+# 
+# Top level modules:
+# 	cross_mod7
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod127.v 
+# -- Compiling module cross_mod127
+# 
+# Top level modules:
+# 	cross_mod127
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_mod509.v 
+# -- Compiling module cross_mod509
+# 
+# Top level modules:
+# 	cross_mod509
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_arithmetic_unit.v 
+# -- Compiling module cross_arithmetic_unit
+# 
+# Top level modules:
+# 	cross_arithmetic_unit
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/arithmetic/cross_arithmetic_unit_timing.v 
+# -- Compiling module cross_arithmetic_unit_timing
+# 
+# Top level modules:
+# 	cross_arithmetic_unit_timing
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sample_unit_v22_client.v 
+# -- Compiling module cross_sample_unit_v22_client
+# 
+# Top level modules:
+# 	cross_sample_unit_v22_client
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_challenge2_unit_client.v 
+# -- Compiling module cross_challenge2_unit_client
+# 
+# Top level modules:
+# 	cross_challenge2_unit_client
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_vector_profile.v 
+# -- Compiling module cross_vector_profile
+# 
+# Top level modules:
+# 	cross_vector_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_exp_lut.v 
+# -- Compiling module cross_exp_lut
+# 
+# Top level modules:
+# 	cross_exp_lut
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_vector_engine.v 
+# -- Compiling module cross_vector_engine
+# 
+# Top level modules:
+# 	cross_vector_engine
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_keygen_profile.v 
+# -- Compiling module cross_keygen_profile
+# 
+# Top level modules:
+# 	cross_keygen_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_round_profile.v 
+# -- Compiling module cross_sign_round_profile
+# 
+# Top level modules:
+# 	cross_sign_round_profile
+# End time: 20:16:16 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:16 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall1_profile.v 
+# -- Compiling module cross_sign_chall1_profile
+# 
+# Top level modules:
+# 	cross_sign_chall1_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall2_profile.v 
+# -- Compiling module cross_sign_chall2_profile
+# 
+# Top level modules:
+# 	cross_sign_chall2_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_pack_profile.v 
+# -- Compiling module cross_sign_pack_profile
+# 
+# Top level modules:
+# 	cross_sign_pack_profile
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_pack.v 
+# -- Compiling module cross_sign_pack
+# 
+# Top level modules:
+# 	cross_sign_pack
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_init_client.v 
+# -- Compiling module cross_sign_init_client
+# 
+# Top level modules:
+# 	cross_sign_init_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_round_client.v 
+# -- Compiling module cross_sign_round_client
+# 
+# Top level modules:
+# 	cross_sign_round_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_chall1_client.v 
+# -- Compiling module cross_sign_chall1_client
+# 
+# Top level modules:
+# 	cross_sign_chall1_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_sign_disclosure_client.v 
+# -- Compiling module cross_sign_disclosure_client
+# 
+# Top level modules:
+# 	cross_sign_disclosure_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_parse.v 
+# -- Compiling module cross_verify_parse
+# 
+# Top level modules:
+# 	cross_verify_parse
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_unpack.v 
+# -- Compiling module cross_verify_unpack
+# 
+# Top level modules:
+# 	cross_verify_unpack
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_digest_client.v 
+# -- Compiling module cross_verify_digest_client
+# 
+# Top level modules:
+# 	cross_verify_digest_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:17 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_frontend_full_client.v 
+# -- Compiling module cross_verify_frontend_full_client
+# 
+# Top level modules:
+# 	cross_verify_frontend_full_client
+# End time: 20:16:17 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_seed_rebuild_full_client.v 
+# -- Compiling module cross_verify_seed_rebuild_full_client
+# 
+# Top level modules:
+# 	cross_verify_seed_rebuild_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_merkle_full_client.v 
+# -- Compiling module cross_verify_merkle_full_client
+# 
+# Top level modules:
+# 	cross_verify_merkle_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_round_open_full_client.v 
+# -- Compiling module cross_verify_round_open_full_client
+# 
+# Top level modules:
+# 	cross_verify_round_open_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_verify_round_hidden_full_client.v 
+# -- Compiling module cross_verify_round_hidden_full_client
+# 
+# Top level modules:
+# 	cross_verify_round_hidden_full_client
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_tree.v 
+# -- Compiling module cross_p56_tree
+# 
+# Top level modules:
+# 	cross_p56_tree
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_core.v 
+# -- Compiling module cross_p56_core
+# 
+# Top level modules:
+# 	cross_p56_core
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_datapath.v 
+# -- Compiling module cross_p56_datapath
+# 
+# Top level modules:
+# 	cross_p56_datapath
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_keygen.v 
+# -- Compiling module cross_p56_keygen
+# 
+# Top level modules:
+# 	cross_p56_keygen
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_chall2.v 
+# -- Compiling module cross_p56_chall2
+# 
+# Top level modules:
+# 	cross_p56_chall2
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_sign.v 
+# -- Compiling module cross_p56_sign
+# 
+# Top level modules:
+# 	cross_p56_sign
+# End time: 20:16:18 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:18 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_p56_verify.v 
+# -- Compiling module cross_p56_verify
+# 
+# Top level modules:
+# 	cross_p56_verify
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:19 on Dec 09,2026
+# vlog "+incdir+rtl/system" -work pqc_system_work rtl/system/cross_pqc_system.v 
+# -- Compiling module cross_pqc_system
+# 
+# Top level modules:
+# 	cross_pqc_system
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:16:19 on Dec 09,2026
+# vlog -sv "+incdir+rtl/system" -work pqc_system_work tb/system/tb_cross_pqc_system.sv 
+# -- Compiling module tb_cross_pqc_system
+# 
+# Top level modules:
+# 	tb_cross_pqc_system
+# End time: 20:16:19 on Dec 09,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# close $f
+# set opts {}
+# if {$mode eq "quick"} {lappend opts +QUICK}
+# +QUICK
+# if {$mode eq "case"} {lappend opts +CASE_ID=$case_id}
+# eval vsim -onfinish stop pqc_system_work.tb_cross_pqc_system $opts
+# vsim -onfinish stop pqc_system_work.tb_cross_pqc_system "+QUICK" 
+# Start time: 20:16:19 on Dec 09,2026
+# Loading sv_std.std
+# Loading pqc_system_work.tb_cross_pqc_system
+# Loading pqc_system_work.cross_pqc_system
+# Loading pqc_system_work.cross_p56_keygen
+# Loading pqc_system_work.cross_vector_profile
+# Loading pqc_system_work.cross_keygen_profile
+# Loading pqc_system_work.cross_sdp_ram
+# Loading pqc_system_work.cross_p56_sign
+# Loading pqc_system_work.cross_sign_pack_profile
+# Loading pqc_system_work.cross_sign_init_client
+# Loading pqc_system_work.cross_sign_round_client
+# Loading pqc_system_work.cross_sign_round_profile
+# Loading pqc_system_work.cross_sign_chall1_client
+# Loading pqc_system_work.cross_sign_chall1_profile
+# Loading pqc_system_work.cross_sign_disclosure_client
+# Loading pqc_system_work.cross_disclosure_layout
+# Loading pqc_system_work.cross_p56_chall2
+# Loading pqc_system_work.cross_sign_chall2_profile
+# Loading pqc_system_work.cross_exp_lut
+# Loading pqc_system_work.cross_mod127
+# Loading pqc_system_work.cross_mod509
+# Loading pqc_system_work.cross_challenge2_unit_client
+# Loading pqc_system_work.cross_fixed_weight_sampler
+# Loading pqc_system_work.cross_sign_pack
+# Loading pqc_system_work.cross_p56_verify
+# Loading pqc_system_work.cross_verify_frontend_full_client
+# Loading pqc_system_work.cross_verify_parse
+# Loading pqc_system_work.cross_sample_unit_v22_client
+# Loading pqc_system_work.cross_fixed_sampler
+# Loading pqc_system_work.cross_verify_seed_rebuild_full_client
+# Loading pqc_system_work.cross_tree_disclosure_ctrl
+# Loading pqc_system_work.cross_verify_merkle_full_client
+# Loading pqc_system_work.cross_verify_round_open_full_client
+# Loading pqc_system_work.cross_verify_round_hidden_full_client
+# Loading pqc_system_work.cross_verify_unpack
+# Loading pqc_system_work.cross_verify_digest_client
+# Loading pqc_system_work.cross_p56_datapath
+# Loading pqc_system_work.cross_p56_core
+# Loading pqc_system_work.cross_p56_tree
+# Loading pqc_system_work.cross_tree_fabric
+# Loading pqc_system_work.cross_seed_tree_ctrl
+# Loading pqc_system_work.cross_seed_layout
+# Loading pqc_system_work.cross_merkle_tree_ctrl
+# Loading pqc_system_work.cross_merkle_layout
+# Loading pqc_system_work.cross_shake_dsc
+# Loading pqc_system_work.cross_shake
+# Loading pqc_system_work.cross_keccak_f1600
+# Loading pqc_system_work.cross_keccak_round
+# Loading pqc_system_work.cross_tree_memory
+# Loading pqc_system_work.cross_arithmetic_unit_timing
+# Loading pqc_system_work.cross_arithmetic_unit
+# Loading pqc_system_work.cross_mod7
+# Loading pqc_system_work.cross_vector_engine
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(23).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(28).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(140): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_seed_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_seed File: rtl/tree/cross_seed_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(22).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(27).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(35).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(38).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(49).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(51).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(52).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(55).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(56).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(207): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_merkle_tree_ctrl.v(57).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_merkle File: rtl/tree/cross_merkle_tree_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(31).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_wr_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(36).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rd_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(39).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(44).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'mem_rsp_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(47).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_in_ready'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(58).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (8) does not match connection size (32) for port 'shake_out_data'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(60).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_out_valid'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(61).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_busy'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(64).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_done'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(65).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: (vsim-3015) rtl/tree/cross_tree_fabric.v(273): [PCDPC] - Port size (1) does not match connection size (32) for port 'shake_error'. The port definition is at: rtl/tree/cross_tree_disclosure_ctrl.v(66).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cross_pqc_system/dut/u_dp/u_core/u_tree/u_fabric/u_disclosure File: rtl/tree/cross_tree_disclosure_ctrl.v
+# ** Warning: Design size of 10676 statements exceeds ModelSim-Intel FPGA Starter Edition recommended capacity.
+# Expect performance to be adversely affected.
+# run -all
+# PASS invalid opcode and profile rejected
+# PASS reset during active command
+# START case=0 profile=0 op=0 variant=0
+# PASS case=0 profile=0 op=0 variant=0 verified=0 in=32 out=109 cycles=13584 reads=0 writes=0 stalls=0
+# START case=0 profile=0 op=1 variant=0
+# PROGRESS case=0 op=1 variant=0 cycles=100000 in=112/112 out=0/18432
+# SIGN stage=5 round=7 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=200000 in=112/112 out=0/18432
+# SIGN stage=5 round=19 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=300000 in=112/112 out=0/18432
+# SIGN stage=5 round=31 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=400000 in=112/112 out=0/18432
+# SIGN stage=5 round=43 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=500000 in=112/112 out=0/18432
+# SIGN stage=5 round=55 feed_pos=0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/1 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=600000 in=112/112 out=0/18432
+# SIGN stage=5 round=68 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=13 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=700000 in=112/112 out=0/18432
+# SIGN stage=5 round=80 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=14 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=800000 in=112/112 out=0/18432
+# SIGN stage=5 round=92 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=900000 in=112/112 out=0/18432
+# SIGN stage=5 round=104 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1000000 in=112/112 out=0/18432
+# SIGN stage=5 round=116 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1100000 in=112/112 out=0/18432
+# SIGN stage=5 round=128 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1200000 in=112/112 out=0/18432
+# SIGN stage=5 round=141 feed_pos=0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1300000 in=112/112 out=0/18432
+# SIGN stage=5 round=153 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=11 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1400000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=84
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=1/0
+# PROGRESS case=0 op=1 variant=0 cycles=1500000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=119
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1600000 in=112/112 out=0/18432
+# SIGN stage=7 round=156 feed_pos=26
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1700000 in=112/112 out=5344/18432
+# SIGN stage=9 round=156 feed_pos=3108
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1800000 in=112/112 out=9953/18432
+# SIGN stage=9 round=156 feed_pos=1
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=1 variant=0 cycles=1900000 in=112/112 out=15390/18432
+# SIGN stage=9 round=156 feed_pos=123
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/0
+# PASS case=0 profile=0 op=1 variant=0 verified=0 in=112 out=18432 cycles=1956269 reads=86288 writes=93586 stalls=8072
+# START case=0 profile=0 op=2 variant=0
+# PROGRESS case=0 op=2 variant=0 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=0 op=2 variant=0 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=0 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=0 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=1/1
+# PASS case=0 profile=0 op=2 variant=0 verified=1 in=18541 out=0 cycles=909913 reads=52000 writes=50430 stalls=2874
+# START case=0 profile=0 op=2 variant=1
+# PROGRESS case=0 op=2 variant=1 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/1 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=1 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=1 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=1 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=0 profile=0 op=2 variant=1 verified=0 in=18541 out=0 cycles=909918 reads=52000 writes=50430 stalls=2877
+# START case=0 profile=0 op=2 variant=7
+# PROGRESS case=0 op=2 variant=7 cycles=100000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/1 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=200000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=300000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=400000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=500000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=7 cycles=600000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=700000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=0 op=2 variant=7 cycles=800000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PROGRESS case=0 op=2 variant=7 cycles=900000 in=18541/18541 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=0 profile=0 op=2 variant=7 verified=0 in=18541 out=0 cycles=909918 reads=52000 writes=50430 stalls=2813
+# START case=18 profile=9 op=0 variant=0
+# PASS case=18 profile=9 op=0 variant=0 verified=0 in=32 out=86 cycles=5900 reads=0 writes=0 stalls=0
+# START case=18 profile=9 op=1 variant=0
+# PROGRESS case=18 op=1 variant=0 cycles=100000 in=112/112 out=0/11980
+# SIGN stage=5 round=20 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=200000 in=112/112 out=0/11980
+# SIGN stage=5 round=45 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=300000 in=112/112 out=0/11980
+# SIGN stage=5 round=71 feed_pos=0
+# SHARED SHAKE_state=4 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=1/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=400000 in=112/112 out=0/11980
+# SIGN stage=5 round=96 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=500000 in=112/112 out=0/11980
+# SIGN stage=5 round=121 feed_pos=0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=600000 in=112/112 out=0/11980
+# SIGN stage=6 round=146 feed_pos=208
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=700000 in=112/112 out=0/11980
+# SIGN stage=7 round=146 feed_pos=37
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=1 variant=0 cycles=800000 in=112/112 out=3647/11980
+# SIGN stage=9 round=146 feed_pos=3551
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=18 op=1 variant=0 cycles=900000 in=112/112 out=10863/11980
+# SIGN stage=9 round=146 feed_pos=58
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PASS case=18 profile=9 op=1 variant=0 verified=0 in=112 out=11980 cycles=916855 reads=45613 writes=41883 stalls=3560
+# START case=18 profile=9 op=2 variant=0
+# PROGRESS case=18 op=2 variant=0 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=0 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=0 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=0 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=1/1
+# PROGRESS case=18 op=2 variant=0 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=18 profile=9 op=2 variant=0 verified=1 in=12066 out=0 cycles=539255 reads=31387 writes=29167 stalls=829
+# START case=18 profile=9 op=2 variant=1
+# PROGRESS case=18 op=2 variant=1 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=1 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/1
+# PROGRESS case=18 op=2 variant=1 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=1/1 XOF_out=0/0 mem=0/1
+# PASS case=18 profile=9 op=2 variant=1 verified=0 in=12066 out=0 cycles=539252 reads=31387 writes=29167 stalls=799
+# START case=18 profile=9 op=2 variant=7
+# PROGRESS case=18 op=2 variant=7 cycles=100000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=200000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=300000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=2 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=400000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=0 busy=0 Vector_state=1 busy=1
+# HANDSHAKE XOF_in=0/0 XOF_out=0/0 mem=0/0
+# PROGRESS case=18 op=2 variant=7 cycles=500000 in=12066/12066 out=0/0
+# SHARED SHAKE_state=1 busy=1 Vector_state=0 busy=0
+# HANDSHAKE XOF_in=0/1 XOF_out=0/0 mem=0/0
+# PASS case=18 profile=9 op=2 variant=7 verified=0 in=12066 out=0 cycles=539256 reads=31387 writes=29167 stalls=829
+# PASS chained RTL keys and signatures; busy start ignored; no external reset between commands
+# PASS keygen=2 sign=2 accepted=2 rejected=4
+# PASS P5.6 CROSS system integration regression
+# ** Note: $finish    : tb/system/tb_cross_pqc_system.sv(232)
+#    Time: 72401590 ns  Iteration: 1  Instance: /tb_cross_pqc_system
+# Break in Module tb_cross_pqc_system at tb/system/tb_cross_pqc_system.sv line 232
+# Stopped at tb/system/tb_cross_pqc_system.sv line 232
+# quit -sim
+# End time: 20:39:41 on Dec 09,2026, Elapsed time: 0:23:22
+# Errors: 0, Warnings: 34
+# set f [open $log r]
+# filefe3a940
+# set result [read $f]
+# 
+# close $f
+# if {[string first "PASS P5.6 CROSS system integration regression" $result]<0} {error "P5.6 regression failed"}
+# quit -f -code 0

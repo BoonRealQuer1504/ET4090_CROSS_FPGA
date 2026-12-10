@@ -1,0 +1,293 @@
+{
+  "reference_revision": "7e9a4d93ab072b7c59f89589d0eb2d90751330fb",
+  "jobs": [
+    {
+      "case": 0,
+      "profile": 0,
+      "sk": 32,
+      "pk": 77,
+      "message": 32,
+      "signature": 18432
+    },
+    {
+      "case": 1,
+      "profile": 0,
+      "sk": 32,
+      "pk": 77,
+      "message": 137,
+      "signature": 18432
+    },
+    {
+      "case": 2,
+      "profile": 1,
+      "sk": 32,
+      "pk": 77,
+      "message": 32,
+      "signature": 13152
+    },
+    {
+      "case": 3,
+      "profile": 1,
+      "sk": 32,
+      "pk": 77,
+      "message": 137,
+      "signature": 13152
+    },
+    {
+      "case": 4,
+      "profile": 2,
+      "sk": 32,
+      "pk": 77,
+      "message": 32,
+      "signature": 12432
+    },
+    {
+      "case": 5,
+      "profile": 2,
+      "sk": 32,
+      "pk": 77,
+      "message": 137,
+      "signature": 12432
+    },
+    {
+      "case": 6,
+      "profile": 3,
+      "sk": 48,
+      "pk": 115,
+      "message": 32,
+      "signature": 41406
+    },
+    {
+      "case": 7,
+      "profile": 3,
+      "sk": 48,
+      "pk": 115,
+      "message": 137,
+      "signature": 41406
+    },
+    {
+      "case": 8,
+      "profile": 4,
+      "sk": 48,
+      "pk": 115,
+      "message": 32,
+      "signature": 29853
+    },
+    {
+      "case": 9,
+      "profile": 4,
+      "sk": 48,
+      "pk": 115,
+      "message": 137,
+      "signature": 29853
+    },
+    {
+      "case": 10,
+      "profile": 5,
+      "sk": 48,
+      "pk": 115,
+      "message": 32,
+      "signature": 28391
+    },
+    {
+      "case": 11,
+      "profile": 5,
+      "sk": 48,
+      "pk": 115,
+      "message": 137,
+      "signature": 28391
+    },
+    {
+      "case": 12,
+      "profile": 6,
+      "sk": 64,
+      "pk": 153,
+      "message": 32,
+      "signature": 74590
+    },
+    {
+      "case": 13,
+      "profile": 6,
+      "sk": 64,
+      "pk": 153,
+      "message": 137,
+      "signature": 74590
+    },
+    {
+      "case": 14,
+      "profile": 7,
+      "sk": 64,
+      "pk": 153,
+      "message": 32,
+      "signature": 53527
+    },
+    {
+      "case": 15,
+      "profile": 7,
+      "sk": 64,
+      "pk": 153,
+      "message": 137,
+      "signature": 53527
+    },
+    {
+      "case": 16,
+      "profile": 8,
+      "sk": 64,
+      "pk": 153,
+      "message": 32,
+      "signature": 50818
+    },
+    {
+      "case": 17,
+      "profile": 8,
+      "sk": 64,
+      "pk": 153,
+      "message": 137,
+      "signature": 50818
+    },
+    {
+      "case": 18,
+      "profile": 9,
+      "sk": 32,
+      "pk": 54,
+      "message": 32,
+      "signature": 11980
+    },
+    {
+      "case": 19,
+      "profile": 9,
+      "sk": 32,
+      "pk": 54,
+      "message": 137,
+      "signature": 11980
+    },
+    {
+      "case": 20,
+      "profile": 10,
+      "sk": 32,
+      "pk": 54,
+      "message": 32,
+      "signature": 9120
+    },
+    {
+      "case": 21,
+      "profile": 10,
+      "sk": 32,
+      "pk": 54,
+      "message": 137,
+      "signature": 9120
+    },
+    {
+      "case": 22,
+      "profile": 11,
+      "sk": 32,
+      "pk": 54,
+      "message": 32,
+      "signature": 8960
+    },
+    {
+      "case": 23,
+      "profile": 11,
+      "sk": 32,
+      "pk": 54,
+      "message": 137,
+      "signature": 8960
+    },
+    {
+      "case": 24,
+      "profile": 12,
+      "sk": 48,
+      "pk": 83,
+      "message": 32,
+      "signature": 26772
+    },
+    {
+      "case": 25,
+      "profile": 12,
+      "sk": 48,
+      "pk": 83,
+      "message": 137,
+      "signature": 26772
+    },
+    {
+      "case": 26,
+      "profile": 13,
+      "sk": 48,
+      "pk": 83,
+      "message": 32,
+      "signature": 22464
+    },
+    {
+      "case": 27,
+      "profile": 13,
+      "sk": 48,
+      "pk": 83,
+      "message": 137,
+      "signature": 22464
+    },
+    {
+      "case": 28,
+      "profile": 14,
+      "sk": 48,
+      "pk": 83,
+      "message": 32,
+      "signature": 20452
+    },
+    {
+      "case": 29,
+      "profile": 14,
+      "sk": 48,
+      "pk": 83,
+      "message": 137,
+      "signature": 20452
+    },
+    {
+      "case": 30,
+      "profile": 15,
+      "sk": 64,
+      "pk": 106,
+      "message": 32,
+      "signature": 48102
+    },
+    {
+      "case": 31,
+      "profile": 15,
+      "sk": 64,
+      "pk": 106,
+      "message": 137,
+      "signature": 48102
+    },
+    {
+      "case": 32,
+      "profile": 16,
+      "sk": 64,
+      "pk": 106,
+      "message": 32,
+      "signature": 40100
+    },
+    {
+      "case": 33,
+      "profile": 16,
+      "sk": 64,
+      "pk": 106,
+      "message": 137,
+      "signature": 40100
+    },
+    {
+      "case": 34,
+      "profile": 17,
+      "sk": 64,
+      "pk": 106,
+      "message": 32,
+      "signature": 36454
+    },
+    {
+      "case": 35,
+      "profile": 17,
+      "sk": 64,
+      "pk": 106,
+      "message": 137,
+      "signature": 36454
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-module cross_shake_dsc #(parameter MSG_W=16) (
+module cross_shake_dsc #(parameter MSG_W=16, parameter INPUT_PIPELINE=0) (
     input  wire        clk,
     input  wire        rst_n,
     input  wire        start,
@@ -36,6 +36,9 @@ module cross_shake_dsc #(parameter MSG_W=16) (
     wire [7:0]  shake_in_data;
     wire        shake_in_valid;
     wire        shake_in_ready;
+    wire [7:0]  core_in_data;
+    wire        core_in_valid;
+    wire        core_in_ready;
     wire        shake_out_valid;
     wire        shake_busy;
     wire        shake_done;
@@ -66,6 +69,36 @@ module cross_shake_dsc #(parameter MSG_W=16) (
 
     assign out_valid = busy && shake_out_valid;
 
+    // Optional one-entry elastic input register. The DSC FSM advances on
+    // acceptance into this register; the core advances on its own handshake.
+    // The byte and valid bit stay unchanged while the downstream is stalled.
+    // A consumed byte can be replaced on the same rising edge (1 byte/clock).
+    generate
+        if (INPUT_PIPELINE != 0) begin : g_input_pipeline
+            reg [7:0] pipe_data;
+            reg       pipe_valid;
+
+            assign shake_in_ready = !pipe_valid || core_in_ready;
+            assign core_in_data = pipe_data;
+            assign core_in_valid = pipe_valid;
+
+            always @(posedge clk or negedge rst_n) begin
+                if (!rst_n) begin
+                    pipe_data  <= 8'd0;
+                    pipe_valid <= 1'b0;
+                end else if (shake_in_ready) begin
+                    pipe_valid <= shake_in_valid;
+                    if (shake_in_valid)
+                        pipe_data <= shake_in_data;
+                end
+            end
+        end else begin : g_input_bypass
+            assign shake_in_ready = core_in_ready;
+            assign core_in_data = shake_in_data;
+            assign core_in_valid = shake_in_valid;
+        end
+    endgenerate
+
     cross_shake #(.MSG_W(MSG_W)) u_shake (
         .clk(clk),
         .rst_n(rst_n),
@@ -74,9 +107,9 @@ module cross_shake_dsc #(parameter MSG_W=16) (
         .msg_len(shake_msg_len),
         .out_len(out_len),
 
-        .in_data(shake_in_data),
-        .in_valid(shake_in_valid),
-        .in_ready(shake_in_ready),
+        .in_data(core_in_data),
+        .in_valid(core_in_valid),
+        .in_ready(core_in_ready),
 
         .out_data(out_data),
         .out_valid(shake_out_valid),

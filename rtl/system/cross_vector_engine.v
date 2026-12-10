@@ -28,9 +28,7 @@ localparam LOAD_V=0, LOAD_W=1, SYNDROME=2, EXPAND=3,
            EXP=4, ADD=5, SUB=6, MUL=7;
 
 localparam IDLE=0, FEED=1, RD=2,
-           MUL_REQ=3, MUL_WAIT=4, MUL_GET=5,
-           ADD_REQ=6, ADD_WAIT=7, ADD_GET=8,
-           TAIL_RD=9,
+           DRAIN=3, TAIL_RD=9, TAIL_GET=10,
            VEC_REQ=11, VEC_WAIT=12, VEC_GET=13,
            OUT=14, COPY_RD=15, COPY_GET=16;
 
@@ -42,8 +40,10 @@ reg [7:0] n_reg, rows, cols, len_reg, row_idx, col_idx;
 reg [14:0] mat_addr, mat_count;
 reg [7:0] idx;
 
-reg [8:0] acc, product, a_reg, b_reg;
-reg tail_add;
+reg [8:0] acc, a_reg, b_reg;
+// Bits [0], [1], [2] mark a matrix read in the RAM output,
+// ALU input register, and ALU output register, respectively.
+reg [2:0] product_valid;
 
 wire cfg_valid, cfg_pg;
 wire [7:0] cfg_n, cfg_k, cfg_m;
@@ -136,20 +136,24 @@ cross_sdp_ram #(
 assign arith_field = field_reg;
 
 assign arith_op =
-    state==MUL_REQ ? 2'd2 :
+    product_valid[0] ? 2'd2 :
     state==VEC_REQ ?
         (op==ADD ? 2'd0 :
          op==SUB ? 2'd1 : 2'd2) :
     2'd0;
 
 assign arith_a =
-    state==MUL_REQ ? x_data :
-    state==VEC_REQ ? a_reg : acc;
+    product_valid[0] ? x_data : a_reg;
 
 assign arith_b =
-    state==MUL_REQ ? mat_data :
-    state==VEC_REQ ? b_reg :
-    tail_add ? x_data : product;
+    product_valid[0] ? mat_data : b_reg;
+
+// Both terms are canonical field elements, so one subtraction suffices.
+// Keep this feedback path independent of the two-stage multiplier.
+wire [8:0] addend = state==TAIL_GET ? x_data : arith_result;
+wire [9:0] sum = {1'b0,acc} + {1'b0,addend};
+wire [9:0] difference = sum - {1'b0,modulus};
+wire [8:0] next_acc = sum >= {1'b0,modulus} ? difference[8:0] : sum[8:0];
 
 always @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
@@ -176,10 +180,9 @@ always @(posedge clk or negedge rst_n) begin
         mat_count<=0;
 
         acc<=0;
-        product<=0;
+        product_valid<=3'b000;
         a_reg<=0;
         b_reg<=0;
-        tail_add<=0;
 
         out_data<=0;
         out_index<=0;
@@ -188,6 +191,7 @@ always @(posedge clk or negedge rst_n) begin
         done<=0;
         error<=0;
 
+        product_valid<={product_valid[1:0],state==RD};
         case (state)
 
         IDLE: if (start) begin
@@ -197,7 +201,6 @@ always @(posedge clk or negedge rst_n) begin
             acc<=0;
             row_idx<=0;
             col_idx<=0;
-            tail_add<=0;
             n_reg<=cfg_n;
 
             if (cmd>=ADD) begin
@@ -318,70 +321,45 @@ always @(posedge clk or negedge rst_n) begin
             end
         end
 
-        RD: state<=MUL_REQ;
-
-        MUL_REQ: state<=MUL_WAIT;
-
-        MUL_WAIT: state<=MUL_GET;
-
-        MUL_GET: if (!arith_valid) begin
-
-            done<=1;
-            error<=1;
-            state<=IDLE;
-
-        end else begin
-
-            product<=arith_result;
-            tail_add<=0;
-            state<=ADD_REQ;
-
-        end
-
-        ADD_REQ: state<=ADD_WAIT;
-
-        ADD_WAIT: state<=ADD_GET;
-
-        ADD_GET: if (!arith_valid) begin
-
-            done<=1;
-            error<=1;
-            state<=IDLE;
-
-        end else begin
-
-            acc<=arith_result;
-
-            if (tail_add) begin
-
-                out_data<=arith_result;
-                state<=OUT;
-
-            end else if (row_idx==rows-1'b1) begin
-
-                if (op==SYNDROME) begin
-
-                    state<=TAIL_RD;
-
-                end else begin
-
-                    out_data<=arith_result;
-                    state<=OUT;
-
+        // Issue one row per clock. Stay in DRAIN after the last read
+        // until its result reaches the accumulator three clocks later.
+        RD, DRAIN: begin
+            if (state==RD) begin
+                if (row_idx==rows-1'b1)
+                    state<=DRAIN;
+                else begin
+                    row_idx<=row_idx+1'b1;
+                    mat_addr<=mat_addr+{7'd0,cols};
                 end
+            end
 
-            end else begin
-
-                row_idx<=row_idx+1'b1;
-                mat_addr<=mat_addr+{7'd0,cols};
-                state<=RD;
-
+            if (product_valid[2]) begin
+                if (!arith_valid) begin
+                    product_valid<=0;
+                    done<=1;
+                    error<=1;
+                    state<=IDLE;
+                end else begin
+                    acc<=next_acc;
+                    // Reads are consecutive. An empty stage immediately
+                    // behind this result marks the last row of the column.
+                    if (state==DRAIN && !product_valid[1]) begin
+                        if (op==SYNDROME)
+                            state<=TAIL_RD;
+                        else begin
+                            out_data<=next_acc;
+                            state<=OUT;
+                        end
+                    end
+                end
             end
         end
 
-        TAIL_RD: begin
-            tail_add<=1;
-            state<=ADD_REQ;
+        TAIL_RD: state<=TAIL_GET;
+
+        TAIL_GET: begin
+            out_data<=next_acc;
+            state<=OUT;
         end
 
         VEC_REQ: state<=VEC_WAIT;
@@ -430,7 +408,6 @@ always @(posedge clk or negedge rst_n) begin
                         col_idx<=col_idx+1'b1;
                         row_idx<=0;
                         acc<=0;
-                        tail_add<=0;
 
                         mat_addr<=
                             mat_base+{7'd0,col_idx}+15'd1;
