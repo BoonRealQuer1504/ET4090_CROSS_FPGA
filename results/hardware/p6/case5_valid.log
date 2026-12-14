@@ -1,0 +1,34 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Tue Dec 15 01:29:30 2026
+Info: Command: quartus_stp -t scripts/p6/p6_host.tcl case 5 valid
+Info: Quartus(args): case 5 valid
+CABLE USB-Blaster [USB-0] DEVICE @1: 10CL120(Y|Z)/EP3C120/.. (0x020F70DD)
+PASS Virtual JTAG P6_ID
+RESULT KEYGEN profile=2 in=32 out=109 verified=0 cycles=13557 core_ms=0.271140 host_ms=429
+PASS KEYGEN byte-exact (109 bytes)
+DOWNLOAD 4096/12432 bytes
+DOWNLOAD 8192/12432 bytes
+DOWNLOAD 12288/12432 bytes
+RESULT SIGN profile=2 in=217 out=12432 verified=0 cycles=12181642 core_ms=243.632840 host_ms=28325
+PASS SIGN byte-exact (12432 bytes)
+UPLOAD 4096/12646 bytes
+UPLOAD 8192/12646 bytes
+UPLOAD 12288/12646 bytes
+RESULT VERIFY_VALID profile=2 in=12646 out=0 verified=1 cycles=3857083 core_ms=77.141660 host_ms=29340
+PASS VERIFY_VALID
+PASS P6 CASE 5 chained KeyGen Sign Verify

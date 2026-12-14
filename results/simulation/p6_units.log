@@ -1,0 +1,40 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 04:19:26 on Dec 14,2026
+# vlog -sv -work work_p6_units rtl/board/p6/cross_p6_sram.v rtl/board/p6/cross_p6_mailbox.v rtl/board/p6/cross_p6_ctrl.v tb/board/p6/tb_cross_p6_sram.sv tb/board/p6/tb_cross_p6_mailbox.sv tb/board/p6/tb_cross_p6_ctrl.sv 
+# -- Compiling module cross_p6_sram
+# -- Compiling module cross_p6_mailbox
+# -- Compiling module cross_p6_ctrl
+# -- Compiling module tb_cross_p6_sram
+# -- Compiling module tb_cross_p6_mailbox
+# -- Compiling module tb_cross_p6_ctrl
+# 
+# Top level modules:
+# 	tb_cross_p6_sram
+# 	tb_cross_p6_mailbox
+# 	tb_cross_p6_ctrl
+# End time: 04:19:26 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work_p6_units.tb_cross_p6_sram 
+# Start time: 04:19:28 on Dec 14,2026
+# Loading sv_std.std
+# Loading work_p6_units.tb_cross_p6_sram
+# Loading work_p6_units.cross_p6_sram
+# PASS P6 SRAM adapter ideal-model checks
+# End time: 04:19:28 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work_p6_units.tb_cross_p6_mailbox 
+# Start time: 04:19:29 on Dec 14,2026
+# Loading sv_std.std
+# Loading work_p6_units.tb_cross_p6_mailbox
+# Loading work_p6_units.cross_p6_mailbox
+# PASS P6 mailbox CDC functional test (not metastability sign-off)
+# End time: 04:19:29 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work_p6_units.tb_cross_p6_ctrl 
+# Start time: 04:19:29 on Dec 14,2026
+# Loading sv_std.std
+# Loading work_p6_units.tb_cross_p6_ctrl
+# Loading work_p6_units.cross_p6_ctrl
+# PASS P6 controller with mock core
+# End time: 04:19:29 on Dec 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

@@ -1,0 +1,44 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Mon Dec 14 18:12:07 2026
+Info: Command: quartus_stp -t scripts/p6/p6_host.tcl case 18 quick
+Info: Quartus(args): case 18 quick
+CABLE USB-Blaster [USB-0] DEVICE @1: 10CL120(Y|Z)/EP3C120/.. (0x020F70DD)
+PASS Virtual JTAG P6_ID
+RESULT KEYGEN profile=9 in=32 out=86 verified=0 cycles=5889 core_ms=0.117780 host_ms=340
+PASS KEYGEN byte-exact (86 bytes)
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741975 core_ms=34.839500 host_ms=27484
+PASS SIGN byte-exact (11980 bytes)
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY_VALID profile=9 in=12066 out=0 verified=1 cycles=1145416 core_ms=22.908320 host_ms=28285
+PASS VERIFY_VALID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY_MUTATION_1 profile=9 in=12066 out=0 verified=0 cycles=1145416 core_ms=22.908320 host_ms=27629
+PASS VERIFY_MUTATION_1 target=2 offset=0
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY_MUTATION_2 profile=9 in=12066 out=0 verified=0 cycles=1145410 core_ms=22.908200 host_ms=27374
+PASS VERIFY_MUTATION_2 target=1 offset=0
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY_MUTATION_3 profile=9 in=12066 out=0 verified=0 cycles=1145412 core_ms=22.908240 host_ms=25226230
+PASS VERIFY_MUTATION_3 target=3 offset=0
+PASS P6 CASE 18 chained KeyGen Sign Verify

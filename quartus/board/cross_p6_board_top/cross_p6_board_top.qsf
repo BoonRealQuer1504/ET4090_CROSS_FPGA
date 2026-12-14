@@ -1,0 +1,161 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY cross_p6_board_top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name SDC_FILE cross_p6_board_top.sdc
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_location_assignment PIN_Y2 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
+set_location_assignment PIN_M23 -to KEY[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY[0]
+set_location_assignment PIN_G19 -to LEDR[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[0]
+set_location_assignment PIN_F19 -to LEDR[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[1]
+set_location_assignment PIN_E19 -to LEDR[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[2]
+set_location_assignment PIN_F21 -to LEDR[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDR[3]
+set_location_assignment PIN_AB7 -to SRAM_ADDR[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[0]
+set_location_assignment PIN_AD7 -to SRAM_ADDR[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[1]
+set_location_assignment PIN_AE7 -to SRAM_ADDR[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[2]
+set_location_assignment PIN_AC7 -to SRAM_ADDR[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[3]
+set_location_assignment PIN_AB6 -to SRAM_ADDR[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[4]
+set_location_assignment PIN_AE6 -to SRAM_ADDR[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[5]
+set_location_assignment PIN_AB5 -to SRAM_ADDR[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[6]
+set_location_assignment PIN_AC5 -to SRAM_ADDR[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[7]
+set_location_assignment PIN_AF5 -to SRAM_ADDR[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[8]
+set_location_assignment PIN_T7 -to SRAM_ADDR[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[9]
+set_location_assignment PIN_AF2 -to SRAM_ADDR[10]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[10]
+set_location_assignment PIN_AD3 -to SRAM_ADDR[11]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[11]
+set_location_assignment PIN_AB4 -to SRAM_ADDR[12]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[12]
+set_location_assignment PIN_AC3 -to SRAM_ADDR[13]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[13]
+set_location_assignment PIN_AA4 -to SRAM_ADDR[14]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[14]
+set_location_assignment PIN_AB11 -to SRAM_ADDR[15]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[15]
+set_location_assignment PIN_AC11 -to SRAM_ADDR[16]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[16]
+set_location_assignment PIN_AB9 -to SRAM_ADDR[17]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[17]
+set_location_assignment PIN_AB8 -to SRAM_ADDR[18]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[18]
+set_location_assignment PIN_T8 -to SRAM_ADDR[19]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_ADDR[19]
+set_location_assignment PIN_AH3 -to SRAM_DQ[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[0]
+set_location_assignment PIN_AF4 -to SRAM_DQ[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[1]
+set_location_assignment PIN_AG4 -to SRAM_DQ[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[2]
+set_location_assignment PIN_AH4 -to SRAM_DQ[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[3]
+set_location_assignment PIN_AF6 -to SRAM_DQ[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[4]
+set_location_assignment PIN_AG6 -to SRAM_DQ[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[5]
+set_location_assignment PIN_AH6 -to SRAM_DQ[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[6]
+set_location_assignment PIN_AF7 -to SRAM_DQ[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[7]
+set_location_assignment PIN_AD1 -to SRAM_DQ[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[8]
+set_location_assignment PIN_AD2 -to SRAM_DQ[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[9]
+set_location_assignment PIN_AE2 -to SRAM_DQ[10]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[10]
+set_location_assignment PIN_AE1 -to SRAM_DQ[11]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[11]
+set_location_assignment PIN_AE3 -to SRAM_DQ[12]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[12]
+set_location_assignment PIN_AE4 -to SRAM_DQ[13]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[13]
+set_location_assignment PIN_AF3 -to SRAM_DQ[14]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[14]
+set_location_assignment PIN_AG3 -to SRAM_DQ[15]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_DQ[15]
+set_location_assignment PIN_AF8 -to SRAM_CE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_CE_N
+set_location_assignment PIN_AD5 -to SRAM_OE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_OE_N
+set_location_assignment PIN_AE8 -to SRAM_WE_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_WE_N
+set_location_assignment PIN_AD4 -to SRAM_LB_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_LB_N
+set_location_assignment PIN_AC4 -to SRAM_UB_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SRAM_UB_N
+
+set_global_assignment -name SEARCH_PATH ../../../rtl/system
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_keccak_round.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_keccak_f1600.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_shake.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/keccak/cross_shake_dsc.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/memory/cross_sdp_ram.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/memory/cross_tree_memory.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_seed_layout.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_merkle_layout.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_disclosure_layout.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_seed_tree_ctrl.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_merkle_tree_ctrl.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_tree_disclosure_ctrl.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/tree/cross_tree_fabric.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/sampling/cross_fixed_sampler.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/sampling/cross_fixed_weight_sampler.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod7.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod127.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_mod509.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_arithmetic_unit.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/arithmetic/cross_arithmetic_unit_timing.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sample_unit_v22_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_challenge2_unit_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_vector_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_exp_lut.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_vector_engine.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_keygen_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_round_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_chall1_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_chall2_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_pack_profile.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_pack.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_init_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_round_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_chall1_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_sign_disclosure_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_parse.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_unpack.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_digest_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_frontend_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_seed_rebuild_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_merkle_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_round_open_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_verify_round_hidden_full_client.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_tree.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_core.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_datapath.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_keygen.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_chall2.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_sign.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_p56_verify.v"
+set_global_assignment -name VERILOG_FILE "../../../rtl/system/cross_pqc_system.v"
+set_global_assignment -name VERILOG_FILE ../../../rtl/board/p6/cross_p6_board_top.v
+set_global_assignment -name VERILOG_FILE ../../../rtl/board/p6/cross_p6_ctrl.v
+set_global_assignment -name VERILOG_FILE ../../../rtl/board/p6/cross_p6_jtag.v
+set_global_assignment -name VERILOG_FILE ../../../rtl/board/p6/cross_p6_mailbox.v
+set_global_assignment -name VERILOG_FILE ../../../rtl/board/p6/cross_p6_sram.v
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"

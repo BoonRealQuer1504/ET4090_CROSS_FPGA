@@ -1,0 +1,1 @@
+b80a1a4c4d301efe514f7a12af0c001e44fef2b33f183e3b3f6ac84f85821d08  build/p6_lab_r01/cross_p6_board_top.sof

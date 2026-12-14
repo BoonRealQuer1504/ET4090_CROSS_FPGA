@@ -1,0 +1,30 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 01:37:13 on Dec 15,2026
+# vlog -sv -work work_p6_faults rtl/board/p6/cross_p6_ctrl.v tb/board/p6/tb_cross_p6_faults.sv 
+# -- Compiling module cross_p6_ctrl
+# -- Compiling module tb_cross_p6_faults
+# 
+# Top level modules:
+# 	tb_cross_p6_faults
+# End time: 01:37:13 on Dec 15,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work_p6_faults.tb_cross_p6_faults 
+# Start time: 01:37:15 on Dec 15,2026
+# Loading sv_std.std
+# Loading work_p6_faults.tb_cross_p6_faults
+# Loading work_p6_faults.cross_p6_ctrl
+# PASS F01 missing word
+# PASS F02 out of order and duplicate
+# PASS F03 buffer address overflow
+# PASS F04 oversized input/output
+# PASS F05 unknown opcode and zero SRAM write mask
+# PASS F06 busy command rejection
+# PASS F07 premature core done / short input
+# PASS F08 short core output
+# PASS F09 excess core output
+# PASS F10 propagated core error
+# PASS F11 reset during active transaction
+# PASS F12 recovery and input backpressure
+# PASS P6 FAULT SUITE 12/12
+# End time: 01:37:16 on Dec 15,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
