@@ -1,0 +1,21 @@
+mode=MOCK ONLY (NOT CROSS; NO HARDWARE)
+input_bytes=10 message_bytes=32 container_bytes=12023
+PASS F01 original data | expected=VALID actual=VALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F02 same signature replay (control) | expected=VALID actual=VALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F03 content bit flip | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F04 content byte deletion | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F05 content byte insertion | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F06 content byte duplication | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F07 digest bit flip | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F08 signature first byte flip | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F09 signature middle byte flip | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F10 signature last byte flip | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F11 wrong public key fingerprint | expected=KEY_MISMATCH actual=KEY_MISMATCH layer=PREFLIGHT | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F12 wrong valid key with matching header | expected=INVALID actual=INVALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F13 truncated signature container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F14 extra container byte | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F15 unsupported header version | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F16 opposite mode container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS F17 changed data signed again (control) | expected=VALID actual=VALID layer=BACKEND | fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS P7 FAULT DEMO 17/17 mode=mock executed=17
+Exit status: 0

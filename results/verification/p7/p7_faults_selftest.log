@@ -1,0 +1,12 @@
+PASS T01 all 17 mock fault/control cases
+PASS T02 preflight and backend call separation
+PASS T03 replay and authorized re-sign controls accepted
+PASS T04 one-byte boundary; deletion becomes empty content
+PASS T05 file snapshot, source unchanged and invalid file guards
+PASS T06 input bounds and explicit mode guards
+PASS T07 injected system error is not signature rejection; suite stops
+PASS T08 injected false acceptance detected; suite stops
+PASS T09 complete ordered evidence, no mock timing and no hardware subprocess
+PASS T10 injected re-sign failure before Verify remains system error
+PASS P7 FAULT SELFTEST 10/10 (MOCK ONLY; NO HARDWARE)
+Exit status: 0
