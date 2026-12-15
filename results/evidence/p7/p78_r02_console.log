@@ -1,0 +1,10 @@
+PASS baseline before closeout
+PASS P7.6 evidence 13/13
+PASS P7.7 evidence 14/14 + 8/8
+PASS historical P6 evidence
+INFO Quartus report decoding: cross_p6_board_top.fit.rpt = latin-1
+INFO Quartus report decoding: cross_p6_board_top.sta.rpt = utf-8-sig
+PASS P6 resource report extraction
+PASS P7 SOFTWARE CLOSEOUT (EVIDENCE ONLY; NO HARDWARE)
+Hardware acceptance: PENDING_HARDWARE
+Exit status: 0

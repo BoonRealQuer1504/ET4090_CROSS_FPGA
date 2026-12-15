@@ -1,0 +1,782 @@
+{
+  "created_utc": "2026-12-15T10:03:07.158992+00:00",
+  "baseline": {
+    "head": "db0e33a36f82110a3674250c3412ff8c874d5bd2",
+    "p6_commit": "a858edb776a45ad3b7b83b038200efa5a1e245aa",
+    "p7_commit": "755193afc2f7a679021a0b793351a15a885207a6",
+    "source_hashes": {
+      "p7_host.tcl": {
+        "sha256_raw": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262",
+        "sha256_lf": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262"
+      },
+      "p7_backend.py": {
+        "sha256_raw": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146",
+        "sha256_lf": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146"
+      },
+      "p7_keys.py": {
+        "sha256_raw": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257",
+        "sha256_lf": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257"
+      },
+      "p7_message.py": {
+        "sha256_raw": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c",
+        "sha256_lf": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c"
+      },
+      "p7_signature.py": {
+        "sha256_raw": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c",
+        "sha256_lf": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c"
+      },
+      "p7_mock.py": {
+        "sha256_raw": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31",
+        "sha256_lf": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31"
+      },
+      "p7_gui.py": {
+        "sha256_raw": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c",
+        "sha256_lf": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c"
+      },
+      "p7_faults.py": {
+        "sha256_raw": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a",
+        "sha256_lf": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a"
+      },
+      "test_p7_application.py": {
+        "sha256_raw": "024dfa1c3ea3469174a923ec8ee749a4258584d905714cd9d39f255664f1ac7e",
+        "sha256_lf": "024dfa1c3ea3469174a923ec8ee749a4258584d905714cd9d39f255664f1ac7e"
+      },
+      "p7_spark.py": {
+        "sha256_raw": "74e1a27dfb19272471409333cb251c9328176001b0889ad37fa13b8464a4b7ff",
+        "sha256_lf": "74e1a27dfb19272471409333cb251c9328176001b0889ad37fa13b8464a4b7ff"
+      }
+    }
+  },
+  "software_status": "PASS",
+  "hardware_status": "PENDING_HARDWARE",
+  "p6": {
+    "cases": [
+      2,
+      3,
+      4,
+      5,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "profiles": [
+      1,
+      2,
+      9,
+      10,
+      11
+    ],
+    "unique_transactions": 40,
+    "successful_rows": 52,
+    "sof_sha256": "b80a1a4c4d301efe514f7a12af0c001e44fef2b33f183e3b3f6ac84f85821d08",
+    "local_archived_sof": "MATCH",
+    "receipts": [
+      {
+        "log": "case18_all.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case18_quick.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case18_valid_gui_20261215_013618_314834.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": 0
+      },
+      {
+        "log": "case19_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case20_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case21_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case22_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case22_valid_gui_20261215_013803_733775.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": 0
+      },
+      {
+        "log": "case23_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case2_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case3_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case4_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "case5_valid.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      },
+      {
+        "log": "smoke.log",
+        "hash_mode": "raw",
+        "marker_pass": false,
+        "exit_status": null
+      },
+      {
+        "log": "smoke_fix03.log",
+        "hash_mode": "raw",
+        "marker_pass": true,
+        "exit_status": null
+      }
+    ],
+    "host_review_rows": [
+      {
+        "log": "case18_quick.log",
+        "case": 18,
+        "mode": "quick",
+        "marker_pass": true,
+        "operation": "VERIFY_MUTATION_3",
+        "profile": 9,
+        "input_bytes": 12066,
+        "output_bytes": 0,
+        "verified": 0,
+        "cycles": 1145412,
+        "core_ms": 22.90824,
+        "host_ms": 25226230,
+        "host_review": true
+      }
+    ],
+    "selected": [
+      {
+        "log": "case2_valid.log",
+        "case": 2,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 1,
+        "input_bytes": 32,
+        "output_bytes": 109,
+        "verified": 0,
+        "cycles": 13561,
+        "core_ms": 0.27122,
+        "host_ms": 374,
+        "host_review": false
+      },
+      {
+        "log": "case2_valid.log",
+        "case": 2,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 1,
+        "input_bytes": 112,
+        "output_bytes": 13152,
+        "verified": 0,
+        "cycles": 6100535,
+        "core_ms": 122.0107,
+        "host_ms": 31349,
+        "host_review": false
+      },
+      {
+        "log": "case2_valid.log",
+        "case": 2,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 1,
+        "input_bytes": 13261,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 2250808,
+        "core_ms": 45.01616,
+        "host_ms": 30309,
+        "host_review": false
+      },
+      {
+        "log": "case3_valid.log",
+        "case": 3,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 1,
+        "input_bytes": 32,
+        "output_bytes": 109,
+        "verified": 0,
+        "cycles": 13570,
+        "core_ms": 0.2714,
+        "host_ms": 380,
+        "host_review": false
+      },
+      {
+        "log": "case3_valid.log",
+        "case": 3,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 1,
+        "input_bytes": 217,
+        "output_bytes": 13152,
+        "verified": 0,
+        "cycles": 6103676,
+        "core_ms": 122.07352,
+        "host_ms": 30810,
+        "host_review": false
+      },
+      {
+        "log": "case3_valid.log",
+        "case": 3,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 1,
+        "input_bytes": 13366,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 2251169,
+        "core_ms": 45.02338,
+        "host_ms": 31461,
+        "host_review": false
+      },
+      {
+        "log": "case4_valid.log",
+        "case": 4,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 2,
+        "input_bytes": 32,
+        "output_bytes": 109,
+        "verified": 0,
+        "cycles": 13561,
+        "core_ms": 0.27122,
+        "host_ms": 388,
+        "host_review": false
+      },
+      {
+        "log": "case4_valid.log",
+        "case": 4,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 2,
+        "input_bytes": 112,
+        "output_bytes": 12432,
+        "verified": 0,
+        "cycles": 12178555,
+        "core_ms": 243.5711,
+        "host_ms": 28789,
+        "host_review": false
+      },
+      {
+        "log": "case4_valid.log",
+        "case": 4,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 2,
+        "input_bytes": 12541,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 3856852,
+        "core_ms": 77.13704,
+        "host_ms": 28696,
+        "host_review": false
+      },
+      {
+        "log": "case5_valid.log",
+        "case": 5,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 2,
+        "input_bytes": 32,
+        "output_bytes": 109,
+        "verified": 0,
+        "cycles": 13557,
+        "core_ms": 0.27114,
+        "host_ms": 429,
+        "host_review": false
+      },
+      {
+        "log": "case5_valid.log",
+        "case": 5,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 2,
+        "input_bytes": 217,
+        "output_bytes": 12432,
+        "verified": 0,
+        "cycles": 12181642,
+        "core_ms": 243.63284,
+        "host_ms": 28325,
+        "host_review": false
+      },
+      {
+        "log": "case5_valid.log",
+        "case": 5,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 2,
+        "input_bytes": 12646,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 3857083,
+        "core_ms": 77.14166,
+        "host_ms": 29340,
+        "host_review": false
+      },
+      {
+        "log": "case18_all.log",
+        "case": 18,
+        "mode": "all",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 9,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5889,
+        "core_ms": 0.11778,
+        "host_ms": 370,
+        "host_review": false
+      },
+      {
+        "log": "case18_all.log",
+        "case": 18,
+        "mode": "all",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 9,
+        "input_bytes": 112,
+        "output_bytes": 11980,
+        "verified": 0,
+        "cycles": 1741975,
+        "core_ms": 34.8395,
+        "host_ms": 27491,
+        "host_review": false
+      },
+      {
+        "log": "case18_all.log",
+        "case": 18,
+        "mode": "all",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 9,
+        "input_bytes": 12066,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 1145416,
+        "core_ms": 22.90832,
+        "host_ms": 27383,
+        "host_review": false
+      },
+      {
+        "log": "case19_valid.log",
+        "case": 19,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 9,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5892,
+        "core_ms": 0.11784,
+        "host_ms": 369,
+        "host_review": false
+      },
+      {
+        "log": "case19_valid.log",
+        "case": 19,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 9,
+        "input_bytes": 217,
+        "output_bytes": 11980,
+        "verified": 0,
+        "cycles": 1744987,
+        "core_ms": 34.89974,
+        "host_ms": 27901,
+        "host_review": false
+      },
+      {
+        "log": "case19_valid.log",
+        "case": 19,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 9,
+        "input_bytes": 12171,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 1145734,
+        "core_ms": 22.91468,
+        "host_ms": 28121,
+        "host_review": false
+      },
+      {
+        "log": "case20_valid.log",
+        "case": 20,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 10,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5885,
+        "core_ms": 0.1177,
+        "host_ms": 350,
+        "host_review": false
+      },
+      {
+        "log": "case20_valid.log",
+        "case": 20,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 10,
+        "input_bytes": 112,
+        "output_bytes": 9120,
+        "verified": 0,
+        "cycles": 3073376,
+        "core_ms": 61.46752,
+        "host_ms": 21260,
+        "host_review": false
+      },
+      {
+        "log": "case20_valid.log",
+        "case": 20,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 10,
+        "input_bytes": 9206,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 1569680,
+        "core_ms": 31.3936,
+        "host_ms": 21541,
+        "host_review": false
+      },
+      {
+        "log": "case21_valid.log",
+        "case": 21,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 10,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5894,
+        "core_ms": 0.11788,
+        "host_ms": 365,
+        "host_review": false
+      },
+      {
+        "log": "case21_valid.log",
+        "case": 21,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 10,
+        "input_bytes": 217,
+        "output_bytes": 9120,
+        "verified": 0,
+        "cycles": 3076560,
+        "core_ms": 61.5312,
+        "host_ms": 21726,
+        "host_review": false
+      },
+      {
+        "log": "case21_valid.log",
+        "case": 21,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 10,
+        "input_bytes": 9311,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 1569791,
+        "core_ms": 31.39582,
+        "host_ms": 21525,
+        "host_review": false
+      },
+      {
+        "log": "case22_valid.log",
+        "case": 22,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 11,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5888,
+        "core_ms": 0.11776,
+        "host_ms": 331,
+        "host_review": false
+      },
+      {
+        "log": "case22_valid.log",
+        "case": 22,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 11,
+        "input_bytes": 112,
+        "output_bytes": 8960,
+        "verified": 0,
+        "cycles": 6015746,
+        "core_ms": 120.31492,
+        "host_ms": 21235,
+        "host_review": false
+      },
+      {
+        "log": "case22_valid.log",
+        "case": 22,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 11,
+        "input_bytes": 9046,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 2816560,
+        "core_ms": 56.3312,
+        "host_ms": 20953,
+        "host_review": false
+      },
+      {
+        "log": "case23_valid.log",
+        "case": 23,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "KEYGEN",
+        "profile": 11,
+        "input_bytes": 32,
+        "output_bytes": 86,
+        "verified": 0,
+        "cycles": 5888,
+        "core_ms": 0.11776,
+        "host_ms": 371,
+        "host_review": false
+      },
+      {
+        "log": "case23_valid.log",
+        "case": 23,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "SIGN",
+        "profile": 11,
+        "input_bytes": 217,
+        "output_bytes": 8960,
+        "verified": 0,
+        "cycles": 6018780,
+        "core_ms": 120.3756,
+        "host_ms": 21948,
+        "host_review": false
+      },
+      {
+        "log": "case23_valid.log",
+        "case": 23,
+        "mode": "valid",
+        "marker_pass": true,
+        "operation": "VERIFY_VALID",
+        "profile": 11,
+        "input_bytes": 9151,
+        "output_bytes": 0,
+        "verified": 1,
+        "cycles": 2816929,
+        "core_ms": 56.33858,
+        "host_ms": 20404,
+        "host_review": false
+      }
+    ],
+    "controller_mock_faults": 12
+  },
+  "resources": {
+    "le": {
+      "used": 56681,
+      "total": 114480,
+      "percent": 49.5117
+    },
+    "registers": {
+      "used": 24765,
+      "total": 117053,
+      "percent": 21.1571
+    },
+    "memory_bits": {
+      "used": 1789341,
+      "total": 3981312,
+      "percent": 44.9435
+    },
+    "m9k": {
+      "used": 268,
+      "total": 432,
+      "percent": 62.037
+    },
+    "mult9": {
+      "used": 25,
+      "total": 532,
+      "percent": 4.6992
+    },
+    "fmax_mhz_min_reported": 52.74,
+    "report_decoding": [
+      {
+        "file": "cross_p6_board_top.fit.rpt",
+        "decoding": "latin-1",
+        "fallback": true,
+        "first_invalid_utf8_offset": 1750990,
+        "sha256_raw": "f1585d6341054dcac3067176500a717bf899a553e2275aebb84532e9f5a5ea3e"
+      },
+      {
+        "file": "cross_p6_board_top.sta.rpt",
+        "decoding": "utf-8-sig",
+        "fallback": false,
+        "sha256_raw": "5d753fd37b2c26f5feabe2eab6d7d56784060be4368a3153e99061ce347eb71b"
+      }
+    ]
+  },
+  "p76": [
+    {
+      "id": "R01_backend",
+      "markers": 12,
+      "status": "PASS",
+      "log": "R01_backend.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R02_tcl",
+      "markers": 8,
+      "status": "PASS",
+      "log": "R02_tcl.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R03_keys",
+      "markers": 12,
+      "status": "PASS",
+      "log": "R03_keys.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R04_message",
+      "markers": 13,
+      "status": "PASS",
+      "log": "R04_message.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R05_signature",
+      "markers": 13,
+      "status": "PASS",
+      "log": "R05_signature.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R06_mock",
+      "markers": 14,
+      "status": "PASS",
+      "log": "R06_mock.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R07_faults",
+      "markers": 10,
+      "status": "PASS",
+      "log": "R07_faults.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R08_gui_service",
+      "markers": 23,
+      "status": "PASS",
+      "log": "R08_gui_service.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R09_gui_ui",
+      "markers": 10,
+      "status": "PASS",
+      "log": "R09_gui_ui.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R10_mock_text",
+      "markers": 0,
+      "status": "PASS",
+      "log": "R10_mock_text.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R11_mock_file",
+      "markers": 0,
+      "status": "PASS",
+      "log": "R11_mock_file.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R12_fault_text",
+      "markers": 17,
+      "status": "PASS",
+      "log": "R12_fault_text.log",
+      "hash_mode": "raw"
+    },
+    {
+      "id": "R13_fault_file",
+      "markers": 17,
+      "status": "PASS",
+      "log": "R13_fault_file.log",
+      "hash_mode": "raw"
+    }
+  ],
+  "spark": {
+    "selftest": 14,
+    "demo": 8,
+    "inner_verify": "NOT_EXECUTED",
+    "mode": "mock"
+  },
+  "scope": "ARCHIVED_EVIDENCE_ONLY"
+}
