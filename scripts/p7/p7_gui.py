@@ -1,4 +1,4 @@
-"""P7.4B: CROSS Security Studio desktop prototype (Tkinter, Python 3.8+).
+"""P7.5B: CROSS Security Studio desktop prototype (Tkinter, Python 3.8+).
 Default MOCK is publicly forgeable, NOT CROSS or cryptographic security.
 --hardware starts in FPGA mode (P7 arbitrary input and P6 reference vectors).
 Mode may be changed explicitly while idle; never falls back to mock.
@@ -24,6 +24,8 @@ from p7_keys import (default_key_root, generate_keypair, load_keypair,
                      public_key_fingerprint)
 from p7_message import prepare_text, prepare_file
 from p7_mock import MockBackend
+from p7_faults import (CASE_COUNT, MAX_INPUT_BYTES, read_sample, validate_data,
+                       run_suite, suite_passed)
 from p7_signature import (make_envelope, save_signature, load_signature,
                           verify_prepared, PublicKeyMismatch, SignatureFormatError,
                           CONTAINER_BYTES)
@@ -150,6 +152,57 @@ class Studio:
         prepared = prepare(kind, value)
         result = verify_prepared(self.backend, pk, prepared, envelope, mode=self.mode)
         return prepared, result
+
+
+def fault_line(row, mode):
+    measured = (timing(mode, row.metrics) if row.metrics is not None
+                else "FPGA cycles / core / transport: N/A")
+    return (f"{'PASS' if row.passed else 'FAIL'} {row.case_id} {row.label} | "
+            f"expected={row.expected} actual={row.actual} layer={row.layer} | {measured}")
+
+
+def run_fault_lab(studio, kind, value, progress=None):
+    """Run the original fault engine, record each row immediately, no retry/fallback.
+
+    Only fresh ephemeral keys are used; no user data, digest or key bytes in log.
+    progress is a worker-safe callback, never a direct Tk widget update.
+    """
+    directory = studio.repo / ("results/hardware/p7" if studio.mode == "hardware"
+                               else "results/verification/p7")
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / ("fault_" + studio.mode + "_gui_" +
+                        datetime.now().strftime("%Y%m%d_%H%M%S_%f") + ".log")
+    rows = []
+    with path.open("x", encoding="utf-8", buffering=1) as handle:
+        handle.write(f"mode={studio.mode} | application data mutation only\n")
+        if studio.mode == "mock":
+            handle.write("MOCK ONLY; NOT CROSS; NO HARDWARE; NO SECURITY\n")
+        try:
+            if kind == "text":
+                data = validate_data(value.encode("utf-8", errors="strict"))
+            elif kind == "file" and value:
+                data = read_sample(value)
+            else:
+                raise ValueError("Choose nonempty text or a file")
+            handle.write(f"input_kind={kind} input_bytes={len(data)}\n")
+            def emit(row):
+                rows.append(row)
+                handle.write(fault_line(row, studio.mode) + "\n")
+                handle.flush()
+                if progress is not None:
+                    progress(row)
+            returned = run_suite(studio.backend, data, mode=studio.mode, emit=emit)
+            passed = returned == rows and suite_passed(rows)
+            status = "PASS" if passed else "FAIL"
+        except Exception as exc:
+            # Do not log arbitrary exception text: it may contain private paths.
+            status = error_status(exc)
+            handle.write(f"ERROR {status} {type(exc).__name__}\n")
+        count = sum(row.passed for row in rows)
+        handle.write(f"{'PASS' if status == 'PASS' else 'FAIL'} P7 GUI FAULT LAB "
+                     f"{count}/{CASE_COUNT} mode={studio.mode} executed={len(rows)} "
+                     f"status={status}\n")
+    return status, path, rows
 
 
 # P6 R01 known-compatible cases. The actual reference inventory is checked
@@ -361,7 +414,39 @@ def selftest():
             rejects(BackendError, hardware.generate, "no-board")
             checked(not forbidden.called and not hardware.pair_path("no-board").exists())
         print("PASS T18 hardware failure does not fall back to mock or save keys")
-    print("PASS P7 GUI SERVICE SELFTEST 18/18 (MOCK + FAKE PROCESS; NO HARDWARE)")
+        # Fault lab runs the actual P7.5A engine with ephemeral keys.
+        emitted = []
+        state, log, rows = run_fault_lab(studio, "text", "Hello FPGA", emitted.append)
+        checked(state == "PASS" and rows == emitted and suite_passed(rows)
+                and log.parent == repo / "results/verification/p7"
+                and "PASS P7 GUI FAULT LAB 17/17 mode=mock executed=17" in log.read_text()
+                and "Hello FPGA" not in log.read_text())
+        print("PASS T19 fault lab text, incremental rows and mock evidence")
+        sample = base / "fault.bin"
+        original = b"\x00\xfftest sample"
+        sample.write_bytes(original)
+        state, log, rows = run_fault_lab(studio, "file", str(sample))
+        checked(state == "PASS" and sample.read_bytes() == original and suite_passed(rows)
+                and sum(r.layer == "PREFLIGHT" for r in rows) == 5
+                and all("N/A" in fault_line(r, "mock") for r in rows))
+        print("PASS T20 file mutation laboratory, original unchanged")
+        state, log, rows = run_fault_lab(studio, "text", "")
+        checked(state == "INPUT / STORAGE ERROR" and not rows
+                and "executed=0" in log.read_text())
+        print("PASS T21 invalid input recorded without backend access")
+        with patch.object(hardware.backend, "keygen", side_effect=BackendError("fake failure")), \
+                patch.object(MockBackend, "keygen") as forbidden:
+            state, log, rows = run_fault_lab(hardware, "text", "sample")
+            checked(state == "SYSTEM ERROR" and not rows and not forbidden.called
+                    and log.parent == repo / "results/hardware/p7"
+                    and "mode=hardware executed=0" in log.read_text())
+        print("PASS T22 hardware setup failure, no fallback; partial log retained (FAKE)")
+        with patch.object(studio.backend, "verify", side_effect=BackendError("fake verify failure")):
+            state, log, rows = run_fault_lab(studio, "text", "sample")
+            checked(state == "FAIL" and len(rows) == 1 and rows[0].actual == "SYSTEM_ERROR"
+                    and "FAIL F01" in log.read_text() and "executed=1" in log.read_text())
+        print("PASS T23 unexpected fault result stops suite and retains evidence")
+    print("PASS P7 GUI SERVICE SELFTEST 23/23 (MOCK + FAKE PROCESS; NO HARDWARE)")
 
 
 class Window:
@@ -373,6 +458,7 @@ class Window:
         self.test_only = test_only
         self.busy = False
         self.events = queue.Queue()
+        self.fault_events = queue.Queue()
         self.controls = []
         self.last_status = "READY"
         mode = studio.mode.upper()
@@ -449,6 +535,34 @@ class Window:
         self.smoke_run.pack(anchor="w", pady=5)
         ttk.Label(self.vector_tab, text="valid: 3 operations | quick: one mutation per target | all: all 10 mutations.\n"
                   "Full raw logs are saved in results/hardware/p7/. The result pane shows a summary.", wraplength=750).pack(anchor="w", pady=8)
+        fault = self.tab("5  Fault laboratory")
+        ttk.Label(fault, text="Application mutation lab — 17 fault/control cases", style="Section.TLabel").pack(anchor="w")
+        ttk.Label(fault, text="Fresh temporary keys; input is never modified. 1 byte to 8 MiB. Replay and re-sign are ACCEPT controls.",
+                  wraplength=750).pack(anchor="w")
+        self.fault_input = self.input_panel(fault)
+        self.fault_input[1].configure(height=2)
+        bar = ttk.Frame(fault)
+        bar.pack(fill="x", pady=4)
+        self.fault_run = self.button(bar, "Run F01–F17", self.fault)
+        self.fault_run.pack(side="left")
+        self.fault_progress = tk.StringVar(value="0/17 completed")
+        ttk.Label(bar, textvariable=self.fault_progress).pack(side="left", padx=12)
+        self.fault_bar = ttk.Progressbar(bar, maximum=CASE_COUNT, length=160)
+        self.fault_bar.pack(side="left", fill="x", expand=True)
+        table = ttk.Frame(fault)
+        table.pack(fill="both", expand=True)
+        columns = ("id", "fault", "expected", "actual", "layer", "test")
+        self.fault_table = ttk.Treeview(table, columns=columns, show="headings", height=6)
+        for col, title, width in zip(columns, ("ID", "Fault / control", "Expected", "Actual", "Layer", "Test"),
+                                     (42, 240, 115, 115, 85, 55)):
+            self.fault_table.heading(col, text=title)
+            self.fault_table.column(col, width=width, minwidth=35, stretch=col == "fault")
+        self.fault_table.tag_configure("pass", foreground="#17643c")
+        self.fault_table.tag_configure("fail", foreground="#a32121")
+        scrollbar = ttk.Scrollbar(table, orient="vertical", command=self.fault_table.yview)
+        self.fault_table.configure(yscrollcommand=scrollbar.set)
+        scrollbar.pack(side="right", fill="y")
+        self.fault_table.pack(side="left", fill="both", expand=True)
         self.status = tk.StringVar(value="READY")
         ttk.Label(outer, textvariable=self.status, style="Section.TLabel").pack(anchor="w")
         result_frame = ttk.Frame(outer)
@@ -548,11 +662,12 @@ class Window:
         self.key.set("demo01")
         for var in (self.public, self.signature, self.output):
             var.set("")
-        for kind, text, path in (self.sign_input, self.verify_input):
+        for kind, text, path in (self.sign_input, self.verify_input, self.fault_input):
             kind.set("text")
             text.delete("1.0", "end")
             path.set("")
         self.update_mode()
+        self.clear_fault()
         self.report("READY", "Mode changed explicitly; no hardware access performed.")
 
     def vector(self, operation):
@@ -566,12 +681,46 @@ class Window:
         self.report("FPGA VECTOR PASS" if passed else "FPGA VECTOR FAIL",
                     f"Exit: {rc} | {why}\nLog: {path}\n{rows}")
 
-    def start(self, action, args, callback):
+    def clear_fault(self):
+        for item in self.fault_table.get_children():
+            self.fault_table.delete(item)
+        self.fault_bar.configure(value=0)
+        self.fault_progress.set(f"0/{CASE_COUNT} completed")
+
+    def fault(self):
+        if self.busy:
+            return
+        # start() asks for FPGA confirmation before clearing any previous results.
+        self.start(run_fault_lab, (self.studio, *self.snapshot(self.fault_input),
+                                  self.fault_events.put), self.fault_done,
+                   on_start=self.clear_fault)
+
+    def fault_row(self, row):
+        self.fault_table.insert("", "end", iid=row.case_id,
+                                values=(row.case_id, row.label, row.expected, row.actual,
+                                        row.layer, "PASS" if row.passed else "FAIL"),
+                                tags=("pass" if row.passed else "fail",))
+        self.fault_table.see(row.case_id)
+        count = len(self.fault_table.get_children())
+        self.fault_bar.configure(value=count)
+        self.fault_progress.set(f"{count}/{CASE_COUNT} completed")
+
+    def fault_done(self, value):
+        status, path, rows = value
+        count = sum(row.passed for row in rows)
+        prefix = "MOCK" if self.studio.mode == "mock" else "FPGA"
+        self.report(f"{prefix} FAULT {status}",
+                    f"Passed: {count}/{CASE_COUNT} | Executed: {len(rows)}\nLog: {path}\n" +
+                    "\n".join(fault_line(row, self.studio.mode) for row in rows))
+
+    def start(self, action, args, callback, *, on_start=None):
         if self.busy:
             return
         if self.studio.mode == "hardware" and not self.messagebox.askyesno(
                 "Exclusive FPGA access", "Confirm correct R01 SOF is loaded, board is connected, and no other program is using JTAG. Start operation?", parent=self.root):
             return
+        if on_start is not None:
+            on_start()
         self.busy = True
         for control in self.controls:
             control.configure(state="disabled")
@@ -583,12 +732,22 @@ class Window:
                 self.events.put((callback, None, exc))
         threading.Thread(target=work, daemon=True).start()
 
+    def drain_fault_events(self):
+        while True:
+            try:
+                row = self.fault_events.get_nowait()
+            except queue.Empty:
+                break
+            self.fault_row(row)
+
     def poll(self):
+        self.drain_fault_events()
         try:
             callback, value, exc = self.events.get_nowait()
         except queue.Empty:
             pass
         else:
+            self.drain_fault_events()
             self.busy = False
             for control in self.controls:
                 control.configure(state="normal")
@@ -708,9 +867,43 @@ def ui_selftest():
                     checked(vector.call_args.args[1:] == ("case", 18, "valid"))
                 app.switch_mode()
             print("PASS U07 vector tab worker and status callback (FAKE PROCESS)")
+            app.tabs.select(4)
+            app.fault_input[1].insert("1.0", "Hello FPGA")
+            app.fault_run.invoke()
+            checked(app.busy and str(app.fault_run.cget("state")) == "disabled")
+            wait("MOCK FAULT PASS")
+            checked(len(app.fault_table.get_children()) == CASE_COUNT
+                    and app.fault_table.item("F02", "values")[3] == "VALID"
+                    and app.fault_table.item("F03", "values")[3] == "INVALID"
+                    and app.fault_table.item("F11", "values")[4] == "PREFLIGHT")
+            print("PASS U08 fault tab text, worker, progress and result table")
+            data.write_bytes(b"file sample")
+            app.fault_input[0].set("file")
+            app.fault_input[2].set(str(data))
+            app.fault_run.invoke()
+            wait("MOCK FAULT PASS")
+            checked(data.read_bytes() == b"file sample" and len(app.fault_table.get_children()) == 17)
+            app.fault_input[2].set(str(base / "missing.bin"))
+            app.fault_run.invoke()
+            wait("MOCK FAULT INPUT / STORAGE ERROR")
+            checked(not app.fault_table.get_children() and str(app.fault_run.cget("state")) == "normal")
+            print("PASS U09 fault file input, reset results and error recovery")
+            with patch.object(app.messagebox, "askyesno", return_value=True):
+                app.switch_mode()
+                checked(not app.fault_input[2].get() and not app.fault_table.get_children())
+                app.fault_input[1].insert("1.0", "sample")
+                with patch.object(app.studio.backend, "keygen", side_effect=BackendError("fake failure")):
+                    app.fault_run.invoke()
+                    wait("FPGA FAULT SYSTEM ERROR")
+                with patch.object(app.messagebox, "askyesno", return_value=False), \
+                        patch(__name__ + ".run_fault_lab") as forbidden:
+                    app.fault_run.invoke()
+                    checked(not app.busy and not forbidden.called)
+                app.switch_mode()
+            print("PASS U10 explicit hardware fault path, failure and cancel (FAKE)")
         finally:
             root.destroy()
-    print("PASS P7 GUI UI SELFTEST 7/7 (TK + MOCK + FAKE PROCESS ONLY)")
+    print("PASS P7 GUI UI SELFTEST 10/10 (TK + MOCK + FAKE PROCESS ONLY)")
 
 
 def main():
