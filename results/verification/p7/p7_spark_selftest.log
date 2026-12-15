@@ -1,0 +1,16 @@
+PASS T01 exact binary header, digest and round trip
+PASS T02 modified report and signature rejected by backend
+PASS T03 session and nonce mismatch rejected before backend
+PASS T04 original outer accepted once; replay rejected
+PASS T05 fresh challenge rejects old frame and prevents overwrite
+PASS T06 independently pinned wrong key rejected
+PASS T07 malformed length, magic, version, profile and scheme rejected
+PASS T08 explicit mock/hardware separation and signed mode
+PASS T09 expired challenge rejected before backend
+PASS T10 expiration during backend call prevents acceptance
+PASS T11 system error propagated, not invalid or consumed
+PASS T12 ordinary file signature not accepted as SPARK outer signature
+PASS T13 concurrent replay permits only one acceptance
+PASS T14 report bounds, stable file and TTL guards
+PASS P7 SPARK OUTER SELFTEST 14/14 (MOCK ONLY; NO INNER SPARK VERIFY)
+Exit status: 0
