@@ -1,0 +1,14 @@
+PASS T01 KeyGen binary round trip and key split
+PASS T02 Sign binary round trip and metrics
+PASS T03 Verify accept
+PASS T04 Verify reject with exit 2
+PASS T05 Input type and length guards before subprocess
+PASS T06 System error distinct from rejection
+PASS T07 Exit code and terminal marker consistency
+PASS T08 Profile, duplicate RESULT and mock-marker rejection
+PASS T09 Missing, short and oversized output rejected and cleaned
+PASS T10 Subprocess timeout and temporary cleanup
+PASS T11 Temporary input/output cleanup after success
+PASS T12 Missing executable rejected without JTAG
+PASS P7 BACKEND SELFTEST 12/12 (MOCK CLI ONLY)
+Exit status: 0

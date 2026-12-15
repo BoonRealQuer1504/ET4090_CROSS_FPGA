@@ -1,0 +1,14 @@
+id,status,exit_code,expected_markers,seconds,log,log_sha256,reason
+R01_backend,PASS,0,12,1.906,R01_backend.log,7af55baba9005863fe8d0f596fee57ac810d8d8cd91be68ac861b87bddcfa4ee,exact ordered markers and exit 0
+R02_tcl,PASS,0,8,6.125,R02_tcl.log,f42b12ff55b382cd4514f9eb6708184a18d6aa56943bd065ab45f42524387353,exact ordered markers and exit 0
+R03_keys,PASS,0,12,0.734,R03_keys.log,e1a0c1fad39ca526b98bfb86cce533e1e017729abfcf1a77bd071f49bd569816,exact ordered markers and exit 0
+R04_message,PASS,0,13,0.641,R04_message.log,7a57f9b7c0430e0e462ecb6966fe8eac98e3629d2d7828586001f870a7585ab0,exact ordered markers and exit 0
+R05_signature,PASS,0,13,0.625,R05_signature.log,099e47d786ea2a43b966ae86d6a853f38bde1b30254dc309a27f8a95cdd3564f,exact ordered markers and exit 0
+R06_mock,PASS,0,14,0.64,R06_mock.log,ce70635fd3265db695bc432ec80171c294aa6690dfe7454b3a7b3eed0e6912f9,exact ordered markers and exit 0
+R07_faults,PASS,0,10,0.422,R07_faults.log,18260ca5503e68409f8d90ba455c464a856bc4a07f196e930e5be70ced25ba68,exact ordered markers and exit 0
+R08_gui_service,PASS,0,23,0.578,R08_gui_service.log,db1181b2fbdcac9453d48e7fb33a64a3fda1231cab2aa9c52b5bc720bdfc07d9,exact ordered markers and exit 0
+R09_gui_ui,PASS,0,10,2.156,R09_gui_ui.log,010a202b8c4f9004135210cb7dc6cdcb8b8d43aaaa2eb20166b39226616e9eea,exact ordered markers and exit 0
+R10_mock_text,PASS,0,0,0.593,R10_mock_text.log,cc8625c21d984c6d0187e9aca0a8ba4aa54ca1d645181e282ec6d791f30172b0,exact ordered markers and exit 0
+R11_mock_file,PASS,0,0,0.563,R11_mock_file.log,19b61adeb5794fe9213f1c404f700827bf782d472b9cd70bdfcb6c6a844d2eb9,exact ordered markers and exit 0
+R12_fault_text,PASS,0,17,0.563,R12_fault_text.log,4da41210759268c7c3e54fa1f094f54267f9482b3f23dfc22f9b13f31c2ede0e,exact ordered markers and exit 0
+R13_fault_file,PASS,0,17,0.312,R13_fault_file.log,d661d2c121a7c782c50e75db1c36f164812a74d23fe2a03a37aca1671a6c8ebe,exact ordered markers and exit 0

@@ -1,0 +1,25 @@
+PASS T01 explicit backend selection; no startup I/O to hardware
+PASS T02 managed keys and no overwrite
+PASS T03 invalid key names and repository storage guard
+PASS T04 text sign, self-verify and detached export
+PASS T05 original accepted and modified text rejected (MOCK)
+PASS T06 reopen with fresh service and persisted files
+PASS T07 file sign and actual file mutation rejected (MOCK)
+PASS T08 output mode suffix and no overwrite
+PASS T09 independent wrong public key rejected
+PASS T10 mode separation before hardware calls
+PASS T11 self-verification prevents mismatched pair export
+PASS T12 mock timing and error classification
+PASS T13 vector mode and supported case guards
+PASS T14 original P6 command and marker validation (FAKE PROCESS)
+PASS T15 wrong vector result or nonzero exit rejected
+PASS T16 vector timeout and partial evidence preserved
+PASS T17 quick/all mutation coverage and smoke validation (FAKE PROCESS)
+PASS T18 hardware failure does not fall back to mock or save keys
+PASS T19 fault lab text, incremental rows and mock evidence
+PASS T20 file mutation laboratory, original unchanged
+PASS T21 invalid input recorded without backend access
+PASS T22 hardware setup failure, no fallback; partial log retained (FAKE)
+PASS T23 unexpected fault result stops suite and retains evidence
+PASS P7 GUI SERVICE SELFTEST 23/23 (MOCK + FAKE PROCESS; NO HARDWARE)
+Exit status: 0

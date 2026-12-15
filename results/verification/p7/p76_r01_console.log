@@ -1,0 +1,19 @@
+PASS baseline before regression
+PASS R01_backend | exit=0 | exact ordered markers and exit 0
+PASS R02_tcl | exit=0 | exact ordered markers and exit 0
+PASS R03_keys | exit=0 | exact ordered markers and exit 0
+PASS R04_message | exit=0 | exact ordered markers and exit 0
+PASS R05_signature | exit=0 | exact ordered markers and exit 0
+PASS R06_mock | exit=0 | exact ordered markers and exit 0
+PASS R07_faults | exit=0 | exact ordered markers and exit 0
+PASS R08_gui_service | exit=0 | exact ordered markers and exit 0
+PASS R09_gui_ui | exit=0 | exact ordered markers and exit 0
+PASS R10_mock_text | exit=0 | exact ordered markers and exit 0
+PASS R11_mock_file | exit=0 | exact ordered markers and exit 0
+PASS R12_fault_text | exit=0 | exact ordered markers and exit 0
+PASS R13_fault_file | exit=0 | exact ordered markers and exit 0
+PASS baseline after regression
+PASS P7 APPLICATION REGRESSION 13/13 (NO HARDWARE)
+Hardware acceptance: PENDING_HARDWARE
+Reports: C:\FPGA\cross-fpga-de2-115\results\verification\p7\p76_r01
+Exit status: 0

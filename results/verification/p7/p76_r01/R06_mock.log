@@ -1,0 +1,16 @@
+PASS T01 deterministic mock KeyGen and distinct keys
+PASS T02 deterministic mock Sign and exact byte layout
+PASS T03 valid signature accepted by fresh backend instance
+PASS T04 changed entropy produces another accepted mock signature
+PASS T05 modified message rejected
+PASS T06 wrong public key rejected by mock verifier
+PASS T07 signature mutations across entropy and payload rejected
+PASS T08 strict input type and length guards
+PASS T09 API metrics sizes and unavailable timing sentinel
+PASS T10 integration with key lifecycle helpers
+PASS T11 explicit mock container and preflight guards
+PASS T12 file, key and container persistence; changed file rejected
+PASS T13 mock is publicly reproducible (NOT cryptographic security)
+PASS T14 no hardware subprocess for mock verification
+PASS P7 MOCK SELFTEST 14/14 (NOT CROSS; NO HARDWARE)
+Exit status: 0

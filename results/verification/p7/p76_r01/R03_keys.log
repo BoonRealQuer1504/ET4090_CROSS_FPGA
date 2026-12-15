@@ -1,0 +1,14 @@
+PASS T01 OS random byte lengths
+PASS T02 fresh seed forwarded for each KeyGen
+PASS T03 fresh entropy forwarded for each Sign
+PASS T04 invalid inputs rejected before RNG/backend
+PASS T05 malformed backend output rejected
+PASS T06 raw key pair save/load round trip
+PASS T07 no overwrite of existing key directory
+PASS T08 missing/short/oversized key files rejected
+PASS T09 repository secret storage guard
+PASS T10 rollback after injected write failure
+PASS T11 files created (Windows ACL not tested)
+PASS T12 fingerprint and secret repr suppression
+PASS P7 KEYS SELFTEST 12/12 (MOCK BACKEND ONLY)
+Exit status: 0

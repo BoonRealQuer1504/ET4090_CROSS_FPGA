@@ -1,0 +1,15 @@
+PASS T01 empty content known answer
+PASS T02 abc known answer and domain separation
+PASS T03 strict UTF-8 encoding
+PASS T04 arbitrary binary bytes
+PASS T05 text-file equivalence and empty file
+PASS T06 chunk boundary independence
+PASS T07 multi-megabyte streaming and final partial chunk
+PASS T08 bit flip, deletion, insertion and duplication
+PASS T09 no newline, Unicode or whitespace normalization
+PASS T10 invalid type, UTF-8, chunk and message guards
+PASS T11 missing and non-regular file rejection
+PASS T12 simulated concurrent file change rejection
+PASS T13 Windows stat/fstat compatibility and size guard (simulated)
+PASS P7 MESSAGE SELFTEST 13/13 (HOST ONLY)
+Exit status: 0

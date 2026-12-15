@@ -1,0 +1,284 @@
+{
+  "run_id": "p76_r01",
+  "created_utc": "2026-12-15T09:45:13.570810+00:00",
+  "python": "3.12.5",
+  "scope": "HOST_MOCK_FAKE_PROCESS_ONLY",
+  "runs": [
+    {
+      "id": "R01_backend",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 12,
+      "seconds": 1.906,
+      "log": "R01_backend.log",
+      "log_sha256": "7af55baba9005863fe8d0f596fee57ac810d8d8cd91be68ac861b87bddcfa4ee",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R02_tcl",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 8,
+      "seconds": 6.125,
+      "log": "R02_tcl.log",
+      "log_sha256": "f42b12ff55b382cd4514f9eb6708184a18d6aa56943bd065ab45f42524387353",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R03_keys",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 12,
+      "seconds": 0.734,
+      "log": "R03_keys.log",
+      "log_sha256": "e1a0c1fad39ca526b98bfb86cce533e1e017729abfcf1a77bd071f49bd569816",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R04_message",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 13,
+      "seconds": 0.641,
+      "log": "R04_message.log",
+      "log_sha256": "7a57f9b7c0430e0e462ecb6966fe8eac98e3629d2d7828586001f870a7585ab0",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R05_signature",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 13,
+      "seconds": 0.625,
+      "log": "R05_signature.log",
+      "log_sha256": "099e47d786ea2a43b966ae86d6a853f38bde1b30254dc309a27f8a95cdd3564f",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R06_mock",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 14,
+      "seconds": 0.64,
+      "log": "R06_mock.log",
+      "log_sha256": "ce70635fd3265db695bc432ec80171c294aa6690dfe7454b3a7b3eed0e6912f9",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R07_faults",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 10,
+      "seconds": 0.422,
+      "log": "R07_faults.log",
+      "log_sha256": "18260ca5503e68409f8d90ba455c464a856bc4a07f196e930e5be70ced25ba68",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R08_gui_service",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 23,
+      "seconds": 0.578,
+      "log": "R08_gui_service.log",
+      "log_sha256": "db1181b2fbdcac9453d48e7fb33a64a3fda1231cab2aa9c52b5bc720bdfc07d9",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R09_gui_ui",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 10,
+      "seconds": 2.156,
+      "log": "R09_gui_ui.log",
+      "log_sha256": "010a202b8c4f9004135210cb7dc6cdcb8b8d43aaaa2eb20166b39226616e9eea",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R10_mock_text",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 0,
+      "seconds": 0.593,
+      "log": "R10_mock_text.log",
+      "log_sha256": "cc8625c21d984c6d0187e9aca0a8ba4aa54ca1d645181e282ec6d791f30172b0",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R11_mock_file",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 0,
+      "seconds": 0.563,
+      "log": "R11_mock_file.log",
+      "log_sha256": "19b61adeb5794fe9213f1c404f700827bf782d472b9cd70bdfcb6c6a844d2eb9",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R12_fault_text",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 17,
+      "seconds": 0.563,
+      "log": "R12_fault_text.log",
+      "log_sha256": "4da41210759268c7c3e54fa1f094f54267f9482b3f23dfc22f9b13f31c2ede0e",
+      "reason": "exact ordered markers and exit 0"
+    },
+    {
+      "id": "R13_fault_file",
+      "status": "PASS",
+      "exit_code": 0,
+      "expected_markers": 17,
+      "seconds": 0.312,
+      "log": "R13_fault_file.log",
+      "log_sha256": "d661d2c121a7c782c50e75db1c36f164812a74d23fe2a03a37aca1671a6c8ebe",
+      "reason": "exact ordered markers and exit 0"
+    }
+  ],
+  "baseline_before": {
+    "head": "755193afc2f7a679021a0b793351a15a885207a6",
+    "p6_commit": "a858edb776a45ad3b7b83b038200efa5a1e245aa",
+    "p7_commit": "755193afc2f7a679021a0b793351a15a885207a6",
+    "source_hashes": {
+      "p7_host.tcl": {
+        "sha256_raw": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262",
+        "sha256_lf": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262"
+      },
+      "p7_backend.py": {
+        "sha256_raw": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146",
+        "sha256_lf": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146"
+      },
+      "p7_keys.py": {
+        "sha256_raw": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257",
+        "sha256_lf": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257"
+      },
+      "p7_message.py": {
+        "sha256_raw": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c",
+        "sha256_lf": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c"
+      },
+      "p7_signature.py": {
+        "sha256_raw": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c",
+        "sha256_lf": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c"
+      },
+      "p7_mock.py": {
+        "sha256_raw": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31",
+        "sha256_lf": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31"
+      },
+      "p7_gui.py": {
+        "sha256_raw": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c",
+        "sha256_lf": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c"
+      },
+      "p7_faults.py": {
+        "sha256_raw": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a",
+        "sha256_lf": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a"
+      }
+    }
+  },
+  "fixture": {
+    "bytes": 524291,
+    "sha256": "5fbe817707f5edb9a402b12008459d96f996e2e03d90afe88aa0201efb4287a2"
+  },
+  "baseline_after": {
+    "head": "755193afc2f7a679021a0b793351a15a885207a6",
+    "p6_commit": "a858edb776a45ad3b7b83b038200efa5a1e245aa",
+    "p7_commit": "755193afc2f7a679021a0b793351a15a885207a6",
+    "source_hashes": {
+      "p7_host.tcl": {
+        "sha256_raw": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262",
+        "sha256_lf": "9430734214d4b094e6fc54062c87db2827aa359d39f520dcdacc7ad501343262"
+      },
+      "p7_backend.py": {
+        "sha256_raw": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146",
+        "sha256_lf": "f2336a35571835db4fed8055ad64d7492e65e0d017506476d203312c4bb59146"
+      },
+      "p7_keys.py": {
+        "sha256_raw": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257",
+        "sha256_lf": "39ee779aec9ec509271d469681510b8e5ade5d941866db615be8d1cbd98ad257"
+      },
+      "p7_message.py": {
+        "sha256_raw": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c",
+        "sha256_lf": "969ba84aa58c8680a02816014f7019b9da5a5c7650a90fcb7854ad28927b4e8c"
+      },
+      "p7_signature.py": {
+        "sha256_raw": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c",
+        "sha256_lf": "c555e4db946204077ec8e36618c424ec4fad3d12be9a365681268cae3623244c"
+      },
+      "p7_mock.py": {
+        "sha256_raw": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31",
+        "sha256_lf": "47ed685cb41696c088ab536c5759c193f37f87d8d19d159c91e4b490f238ee31"
+      },
+      "p7_gui.py": {
+        "sha256_raw": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c",
+        "sha256_lf": "5ce8013c7d2b214a5cfaa53947157da4b5f3a74df211e14d5c6e654a43e64c1c"
+      },
+      "p7_faults.py": {
+        "sha256_raw": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a",
+        "sha256_lf": "0ea7d79f8bcb0d8e268313e4076ec1c2f9a386db63be44bcbb359f9dc6216c5a"
+      }
+    }
+  },
+  "software_status": "PASS",
+  "hardware_status": "PENDING_HARDWARE",
+  "hardware_plan": [
+    {
+      "id": "HW01",
+      "task": "Load R01 SOF; check hash, P6_ID, smoke and SRAM",
+      "acceptance": "All P6 smoke checks pass",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW02",
+      "task": "GUI reference vector case 18 valid and all",
+      "acceptance": "Byte-exact KeyGen/Sign, valid Verify, 10 negative variants rejected",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW03",
+      "task": "GUI reference vector supported cases",
+      "acceptance": "10/10 R01-compatible cases; do not claim 36/36",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW04",
+      "task": "Fresh hardware KeyGen and save keys",
+      "acceptance": "SK 32 B, PK 54 B; no secret in Git/logs",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW05",
+      "task": "Arbitrary text sign, export and verify",
+      "acceptance": "12,023 B container, original valid, changed text invalid",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW06",
+      "task": "Arbitrary image/file sign and verify after restart",
+      "acceptance": "Original valid, modified file invalid; rehash current file",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW07",
+      "task": "Application fault suite F01-F17",
+      "acceptance": "3 valid controls, 9 backend rejects, 5 preflight rejects",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW08",
+      "task": "Hardware failure and invalid Verify exit code",
+      "acceptance": "No Mock fallback; rejection distinct from transport failure",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW09",
+      "task": "Independent CROSS C reference cross-verification",
+      "acceptance": "C verifies FPGA signature and FPGA verifies C signature for identical digest/profile",
+      "status": "PENDING_HARDWARE"
+    },
+    {
+      "id": "HW10",
+      "task": "Collect real timing and reproducibility evidence",
+      "acceptance": "Cycles, core and JTAG latency separately; retain raw logs",
+      "status": "PENDING_HARDWARE"
+    }
+  ]
+}
