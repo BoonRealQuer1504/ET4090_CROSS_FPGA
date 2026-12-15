@@ -1,0 +1,15 @@
+PASS T01 exact header layout and binary payload
+PASS T02 encode/decode round trip
+PASS T03 truncated, oversized and non-bytes rejection
+PASS T04 magic, version, profile and scheme rejection
+PASS T05 key, fingerprint, signature and mode guards
+PASS T06 explicit mock/hardware format separation
+PASS T07 independent public key and fingerprint checks
+PASS T08 detached file save/load round trip
+PASS T09 existing signature file not overwritten
+PASS T10 missing, directory and oversized file rejection
+PASS T11 partial write rollback
+PASS T12 actual prepared bytes forwarded; mock accept/reject
+PASS T13 preflight guards and backend error propagation
+PASS P7 SIGNATURE SELFTEST 13/13 (HOST + TEST DOUBLE ONLY)
+Exit status: 0
