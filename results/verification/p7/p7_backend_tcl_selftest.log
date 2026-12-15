@@ -1,0 +1,45 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Tue Dec 15 15:19:09 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl selftest
+Info: Quartus(args): selftest
+PASS T01 binary byte conversion
+PASS T02 operation layouts
+PASS T03 invalid inputs rejected
+MOCK_RESULT KEYGEN profile=9 in=32 out=86 verified=0 cycles=100 core_ms=0.002000 host_ms=1
+PASS T04 mock KeyGen transport
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+MOCK_RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=100 core_ms=0.002000 host_ms=8
+PASS T05 mock Sign transport
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+MOCK_RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=100 core_ms=0.002000 host_ms=8
+PASS T06 mock Verify accept
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+MOCK_RESULT VERIFY profile=9 in=12066 out=0 verified=0 cycles=100 core_ms=0.002000 host_ms=5
+PASS T07 mock Verify reject
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+PASS T08 mock system errors distinct from rejection
+PASS P7 HOST SELFTEST 8/8 (MOCK ONLY)
+Tcl exit status: 0
+PASS P7 BACKEND TO TCL SELFTEST (MOCK ONLY)
+Exit status: 0
