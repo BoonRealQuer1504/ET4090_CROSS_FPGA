@@ -1,0 +1,10 @@
+mode=MOCK ONLY (NOT CROSS; NO HARDWARE)
+input_bytes=473831
+message_bytes=32
+signature_bytes=11980
+container_bytes=12023
+MOCK VERIFY original=VALID
+MOCK VERIFY flipped_digest=INVALID
+fpga_cycles=N/A fpga_core_ms=N/A host_transport_ms=N/A
+PASS P7 MOCK DEMO (temporary artifacts removed)
+Exit status: 0
