@@ -1,0 +1,10 @@
+Mode: hardware
+Container bytes: 12023
+Signature bytes: 11980
+Public key fingerprint: 36f23e508d7974d789d5480c9842eb628350ec9ee63bd6e18aee41ca7377d356
+Container fingerprint: 36f23e508d7974d789d5480c9842eb628350ec9ee63bd6e18aee41ca7377d356
+Original digest: a606ee57e1bca0813c6dee0a53091442b6edb6a8408a3b081b1daceae0143cdc
+Modified digest: 1be8d559418f16b4e9462f8fa46330e87789897d500c88937929681d810b75c7
+Container SHA256: 900e709a0e12f8c28f3ef9c25d694ce3fd582bf4bf00c5d3a5bf8351b87f2085
+PASS HW05 SIGNATURE ARTIFACT
+Exit status: 0

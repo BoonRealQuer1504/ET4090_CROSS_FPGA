@@ -1,0 +1,19 @@
+Original bytes: 473831
+Modified bytes: 473870
+Metadata chunk bytes: 39
+Original digest: a6fb02225917f10b22156616f2fa03e2ff55ae67ff9934e1489efff401fb7765
+Modified digest: 1371a88cd41c7b3a142c7f1d3fc120fa369a30638749051ca45c9b5962e21441
+Container SHA256: 354df3ff6b477867e110fc5210dc9d68da3cdc21632892486423dcde6a4a50ce
+PASS Original PNG signature
+PASS Original PNG IEND
+PASS Original SHA256 preserved
+PASS Exact metadata mutation and CRC
+PASS Modified size
+PASS Different message digests
+PASS Hardware signature mode
+PASS Raw signature size
+PASS Container size
+PASS Public key fingerprint
+PASS Signature artifact unchanged
+PASS HW06 IMAGE ARTIFACT FIX01
+Exit status: 0
