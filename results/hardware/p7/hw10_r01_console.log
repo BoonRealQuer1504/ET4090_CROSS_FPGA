@@ -1,0 +1,30 @@
+PASS frozen tracked source files and archived SOF hash
+Mode: HARDWARE | Profile: 9 | 50 MHz | no fallback
+Output: C:\FPGA\cross-fpga-de2-115\results\hardware\p7\hw10_r01
+PASS text prehash 20/20
+PASS image prehash 20/20
+=== text trial 1 SIGN ===
+PASS text 1 SIGN cycles=1741920 core_ms=34.838400 host_ms=26936 wall_ms=28222.357
+=== text trial 1 VERIFY ===
+PASS text 1 VERIFY cycles=1145373 core_ms=22.907460 host_ms=26081 wall_ms=27867.730
+=== image trial 1 SIGN ===
+PASS image 1 SIGN cycles=1741960 core_ms=34.839200 host_ms=26791 wall_ms=28074.406
+=== image trial 1 VERIFY ===
+PASS image 1 VERIFY cycles=1145412 core_ms=22.908240 host_ms=27208 wall_ms=28731.208
+=== text trial 2 SIGN ===
+PASS text 2 SIGN cycles=1741908 core_ms=34.838160 host_ms=27169 wall_ms=28784.940
+=== text trial 2 VERIFY ===
+PASS text 2 VERIFY cycles=1145370 core_ms=22.907400 host_ms=25487 wall_ms=27395.131
+=== image trial 2 SIGN ===
+PASS image 2 SIGN cycles=1741916 core_ms=34.838320 host_ms=26332 wall_ms=27636.273
+=== image trial 2 VERIFY ===
+PASS image 2 VERIFY cycles=1145377 core_ms=22.907540 host_ms=27467 wall_ms=29314.977
+=== text trial 3 SIGN ===
+PASS text 3 SIGN cycles=1741981 core_ms=34.839620 host_ms=26125 wall_ms=28193.428
+=== text trial 3 VERIFY ===
+PASS text 3 VERIFY cycles=1145438 core_ms=22.908760 host_ms=25578 wall_ms=26817.986
+=== image trial 3 SIGN ===
+PASS image 3 SIGN cycles=1741938 core_ms=34.838760 host_ms=25930 wall_ms=27257.261
+=== image trial 3 VERIFY ===
+PASS image 3 VERIFY cycles=1145369 core_ms=22.907380 host_ms=25580 wall_ms=27370.874
+PASS HW10 HARDWARE BENCHMARK 12/12

@@ -1,0 +1,7 @@
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SYSTEM ERROR
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SIGNATURE VALID
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SIGNATURE INVALID
+Exit status: 0

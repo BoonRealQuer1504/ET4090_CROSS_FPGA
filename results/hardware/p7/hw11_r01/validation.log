@@ -1,0 +1,15 @@
+PASS Hardware mode
+PASS Exact frame dimensions
+PASS Exactly eight cases
+PASS Terminal marker
+PASS Normal exit
+S01: PASS
+S02: PASS
+S03: PASS
+S04: PASS
+S05: PASS
+S06: PASS
+S07: PASS
+S08: PASS
+PASS HW11
+Exit status: 0

@@ -1,0 +1,226 @@
+=== REFERENCE REVISION ===
+7e9a4d93ab072b7c59f89589d0eb2d90751330fb
+
+=== GCC ENVIRONMENT ===
+/c/msys64/ucrt64/bin/gcc
+gcc.exe (Rev3, Built by MSYS2 project) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+=== REFERENCE SOURCE FILES ===
+/c/FPGA/CROSS-reference/Reference_Implementation/include/api.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/build_defs.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/CROSS.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/csprng_hash.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/fips202.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/fp_arith.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/keccakf1600.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/merkle_tree.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/pack_unpack.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/parameters.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/restr_arith.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/seedtree.h
+/c/FPGA/CROSS-reference/Reference_Implementation/include/sha3.h
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/CROSS.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/csprng_hash.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/fips202.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/keccakf1600.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/merkle.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/pack_unpack.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/seedtree.c
+/c/FPGA/CROSS-reference/Reference_Implementation/lib/sign.c
+
+=== CROSS API ===
+Reference_Implementation/include/CROSS.h-78-
+Reference_Implementation/include/CROSS.h-79-/* keygen cannot fail */
+Reference_Implementation/include/CROSS.h:80:void CROSS_keygen(sk_t *SK,
+Reference_Implementation/include/CROSS.h-81-                 pk_t *PK);
+Reference_Implementation/include/CROSS.h-82-
+Reference_Implementation/include/CROSS.h-83-/* sign cannot fail */
+Reference_Implementation/include/CROSS.h:84:void CROSS_sign(const sk_t * const SK,
+Reference_Implementation/include/CROSS.h-85-                const char * const m,
+Reference_Implementation/include/CROSS.h-86-                const uint64_t mlen,
+Reference_Implementation/include/CROSS.h-87-                CROSS_sig_t * const sig);
+Reference_Implementation/include/CROSS.h-88-
+Reference_Implementation/include/CROSS.h-89-/* verify returns 1 if signature is ok, 0 otherwise */
+Reference_Implementation/include/CROSS.h:90:int CROSS_verify(const pk_t * const PK,
+Reference_Implementation/include/CROSS.h-91-                 const char * const m,
+Reference_Implementation/include/CROSS.h-92-                 const uint64_t mlen,
+Reference_Implementation/include/CROSS.h-93-                 const CROSS_sig_t * const sig);
+
+=== EXISTING FPGA PROJECT BUILD FLAGS ===
+scripts/cross_merkle_probe.c:9:#ifndef NO_TREES
+scripts/cross_merkle_probe.c:37:#if defined(NO_TREES)
+scripts/cross_seed_tree_probe.c:39:#if defined(NO_TREES)
+scripts/cross_sign_init_probe.c:59:#if defined(NO_TREES)
+scripts/cross_tree_disclosure_probe.c:12:#ifdef NO_TREES
+scripts/cross_tree_disclosure_probe.c:36:#ifndef NO_TREES
+scripts/cross_tree_disclosure_probe.c:109:#ifdef NO_TREES
+scripts/cross_tree_disclosure_probe.c:169:#ifndef NO_TREES
+scripts/gen_keygen.py:110:            cmd+=["-DNO_TREES=1"]
+scripts/gen_merkle_tree_vectors.py:44:        cmd.insert(1, "-DNO_TREES=1")
+scripts/gen_seed_tree_vectors.py:245:        command.insert(1, "-DNO_TREES=1")
+scripts/gen_sign_chall1.py:146:            cmd += ["-DNO_TREES=1"]
+scripts/gen_sign_chall2.py:146:            cmd+=["-DNO_TREES=1"]
+scripts/gen_sign_init.py:70:            cmd += ["-DNO_TREES=1"]
+scripts/gen_sign_reference.py:276:        "-std=c11", "-DSKIP_ASSERT=1",
+scripts/gen_sign_reference.py:286:        flags.append("-DNO_TREES=1")
+scripts/gen_sign_round.py:77:            cmd+=["-DNO_TREES=1"]
+scripts/gen_tree_disclosure_vectors.py:66:        cmd.insert(1, "-DNO_TREES=1")
+scripts/gen_verify_reference.py:417:    int valid = CROSS_verify(
+scripts/gen_verify_reference.py:479:                "-DSKIP_ASSERT=1",
+scripts/gen_verify_reference.py:489:                cmd += ["-DNO_TREES=1"]
+scripts/gen_verify_reference.py:651:        "CROSS_verify compiled with SKIP_ASSERT=1.",
+
+=== ORIGINAL DIRECT BUILD SCRIPT ===
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TMP = Path(sys.argv[1]).resolve()
+
+REF = TMP / "Reference_Implementation"
+INC = REF / "include"
+LIB = REF / "lib"
+
+GCC = shutil.which("gcc")
+
+if not GCC:
+    raise RuntimeError("GCC not found")
+
+database = json.loads(
+    (TMP / "build/compile_commands.json").read_text()
+)
+
+parameters = (INC / "parameters.h").read_text(
+    encoding="utf-8", errors="replace"
+)
+
+sources = [
+    ROOT / "scripts/cross_ref_probe.c",
+    LIB / "csprng_hash.c",
+    LIB / "fips202.c",
+    LIB / "keccakf1600.c",
+]
+
+for source in sources:
+    if not source.is_file():
+        raise FileNotFoundError(source)
+
+configs = {}
+
+for entry in database:
+    if Path(entry["file"]).name != "CROSS_benchmark.c":
+        continue
+
+    command = entry["command"]
+
+    match = re.search(
+        r'CMakeFiles[\\/](CROSS_benchmark_[^/\\\s"]+)\.dir',
+        command
+    )
+
+    if match is None:
+        raise RuntimeError("Cannot identify benchmark target")
+
+    target = match.group(1)
+
+    definitions = re.findall(
+        r'(?:^|\s|")-D\s*([A-Za-z_]\w*(?:=[^\s"]+)?)',
+        command
+    )
+
+    flags = []
+
+    for definition in definitions:
+        name = definition.split("=")[0]
+
+        if name == "SHA_3_LIBKECCAK":
+            continue
+
+        if re.search(r"\b" + re.escape(name) + r"\b",
+                     parameters):
+            flags.append("-D" + definition)
+
+    if not flags:
+        raise RuntimeError(
+            f"Missing parameter definitions: {target}"
+        )
+
+    configs[target] = flags
+
+if len(configs) != 18:
+    raise RuntimeError(
+        f"Expected 18 configurations, found {len(configs)}"
+    )
+
+print("PASS: 18 parameter configurations detected", flush=True)
+
+OUT = Path(tempfile.mkdtemp(
+    prefix="sampling_direct_", dir=TMP
+))
+
+manifest = []
+
+for index, (target, flags) in enumerate(
+    sorted(configs.items()), 1
+):
+    print(f"\n[{index}/18] {target}", flush=True)
+    print("Parameters:", " ".join(flags), flush=True)
+
+    objdir = OUT / "obj" / target
+    objdir.mkdir(parents=True)
+
+    objects = []
+
+    for source in sources:
+        obj = objdir / (source.stem + ".o")
+
+        cmd = [
+            GCC, "-std=gnu11", "-O2",
+            "-I", str(INC),
+            *flags,
+            "-c", str(source),
+            "-o", str(obj)
+        ]
+
+        subprocess.run(cmd, check=True)
+
+        objects.append(str(obj))
+
+        manifest.append({
+            "directory": str(ROOT),
+            "file": source.as_posix(),
+            "arguments": cmd,
+            "output": str(obj)
+        })
+
+    exe = OUT / (target + ".exe")
+
+    subprocess.run(
+        [GCC, *objects, "-lm", "-o", str(exe)],
+        check=True
+    )
+
+    print(f"PASS: built {exe.name}", flush=True)
+
+(OUT / "compile_commands.json").write_text(
+    json.dumps(manifest, indent=2),
+    encoding="utf-8"
+)
+
+print("\nPASS: 18/18 direct reference builds", flush=True)
+print("Reference build directory:", OUT, flush=True)
+
+subprocess.run([
+    sys.executable,
+    str(ROOT / "scripts/check_cross_reference.py"),
+    str(OUT)
+], check=True)

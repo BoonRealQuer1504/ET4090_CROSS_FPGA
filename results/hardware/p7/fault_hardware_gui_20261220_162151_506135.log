@@ -1,0 +1,20 @@
+mode=hardware | application data mutation only
+input_kind=file input_bytes=473831
+PASS F01 original data | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,357 | core: 22.907140 ms | host: 25899 ms
+PASS F02 same signature replay (control) | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,357 | core: 22.907140 ms | host: 27468 ms
+PASS F03 content bit flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,370 | core: 22.907400 ms | host: 26821 ms
+PASS F04 content byte deletion | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,371 | core: 22.907420 ms | host: 27123 ms
+PASS F05 content byte insertion | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,371 | core: 22.907420 ms | host: 27322 ms
+PASS F06 content byte duplication | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,370 | core: 22.907400 ms | host: 27508 ms
+PASS F07 digest bit flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,370 | core: 22.907400 ms | host: 26678 ms
+PASS F08 signature first byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,381 | core: 22.907620 ms | host: 25642 ms
+PASS F09 signature middle byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,357 | core: 22.907140 ms | host: 26358 ms
+PASS F10 signature last byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,357 | core: 22.907140 ms | host: 26279 ms
+PASS F11 wrong public key fingerprint | expected=KEY_MISMATCH actual=KEY_MISMATCH layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F12 wrong valid key with matching header | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,364 | core: 22.907280 ms | host: 25609 ms
+PASS F13 truncated signature container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F14 extra container byte | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F15 unsupported header version | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F16 opposite mode container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F17 changed data signed again (control) | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,387 | core: 22.907740 ms | host: 25271 ms
+PASS P7 GUI FAULT LAB 17/17 mode=hardware executed=17 status=PASS

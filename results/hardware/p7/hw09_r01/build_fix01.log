@@ -1,0 +1,5 @@
+PASS: Reference revision and tracked source
+=== GCC BUILD FIX01 ===
+PASS: HW09B C Reference build FIX01
+9531c9128fa7e1c47477bd37c1dd1d6c20550d5622d8e5c18a3b605b9857e936 *build/p7_hw09_r01/p7_ref_interop_fix01.exe
+Exit status: 0

@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "mode": "hardware",
+  "profile": 9,
+  "clock_hz": 50000000,
+  "frozen_tag": "p7-r01-software-pass",
+  "baseline_files": 176,
+  "archived_sof_sha256": "b80a1a4c4d301efe514f7a12af0c001e44fef2b33f183e3b3f6ac84f85821d08",
+  "public_key_sha256": "36f23e508d7974d789d5480c9842eb628350ec9ee63bd6e18aee41ca7377d356",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hash_samples_per_dataset": 20,
+  "trials_per_dataset": 3,
+  "transactions": 12,
+  "prehash": {
+    "text": {
+      "n": 20,
+      "mean": 0.00291,
+      "min": 0.0016,
+      "max": 0.0143,
+      "stdev": 0.003101425818113849
+    },
+    "image": {
+      "n": 20,
+      "mean": 0.87676,
+      "min": 0.7878,
+      "max": 0.9953,
+      "stdev": 0.06214274230392985
+    }
+  },
+  "operations": {
+    "text_SIGN": {
+      "cycles": {
+        "n": 3,
+        "mean": 1741936.3333333333,
+        "min": 1741908,
+        "max": 1741981,
+        "stdev": 39.145029484384516
+      },
+      "core_ms": {
+        "n": 3,
+        "mean": 34.838726666666666,
+        "min": 34.83816,
+        "max": 34.83962,
+        "stdev": 0.0007829005896849461
+      },
+      "host_ms": {
+        "n": 3,
+        "mean": 26743.333333333332,
+        "min": 26125,
+        "max": 27169,
+        "stdev": 548.0185519974058
+      },
+      "backend_wall_ms": {
+        "n": 3,
+        "mean": 28400.241833333333,
+        "min": 28193.4281,
+        "max": 28784.9402,
+        "stdev": 333.47240994376693
+      }
+    },
+    "text_VERIFY": {
+      "cycles": {
+        "n": 3,
+        "mean": 1145393.6666666667,
+        "min": 1145370,
+        "max": 1145438,
+        "stdev": 38.42308333974947
+      },
+      "core_ms": {
+        "n": 3,
+        "mean": 22.907873333333335,
+        "min": 22.9074,
+        "max": 22.90876,
+        "stdev": 0.0007684616667956857
+      },
+      "host_ms": {
+        "n": 3,
+        "mean": 25715.333333333332,
+        "min": 25487,
+        "max": 26081,
+        "stdev": 319.92863787621974
+      },
+      "backend_wall_ms": {
+        "n": 3,
+        "mean": 27360.282433333334,
+        "min": 26817.9861,
+        "max": 27867.7297,
+        "stdev": 525.738765472829
+      }
+    },
+    "image_SIGN": {
+      "cycles": {
+        "n": 3,
+        "mean": 1741938,
+        "min": 1741916,
+        "max": 1741960,
+        "stdev": 22.0
+      },
+      "core_ms": {
+        "n": 3,
+        "mean": 34.83876,
+        "min": 34.83832,
+        "max": 34.8392,
+        "stdev": 0.00043999999999755346
+      },
+      "host_ms": {
+        "n": 3,
+        "mean": 26351,
+        "min": 25930,
+        "max": 26791,
+        "stdev": 430.8143451650606
+      },
+      "backend_wall_ms": {
+        "n": 3,
+        "mean": 27655.980066666667,
+        "min": 27257.2606,
+        "max": 28074.4064,
+        "stdev": 408.92919321047833
+      }
+    },
+    "image_VERIFY": {
+      "cycles": {
+        "n": 3,
+        "mean": 1145386,
+        "min": 1145369,
+        "max": 1145412,
+        "stdev": 22.869193252058544
+      },
+      "core_ms": {
+        "n": 3,
+        "mean": 22.90772,
+        "min": 22.90738,
+        "max": 22.90824,
+        "stdev": 0.0004573838650406331
+      },
+      "host_ms": {
+        "n": 3,
+        "mean": 26751.666666666668,
+        "min": 25580,
+        "max": 27467,
+        "stdev": 1022.9234249607022
+      },
+      "backend_wall_ms": {
+        "n": 3,
+        "mean": 28472.352633333336,
+        "min": 27370.8735,
+        "max": 29314.9768,
+        "stdev": 997.5664542243401
+      }
+    }
+  },
+  "limitations": [
+    "Warm-cache preparation; includes checks and file I/O, not pure SHA-256 throughput.",
+    "Tcl host_ms includes the FPGA core and transaction overhead; not pure JTAG latency.",
+    "Backend wall time includes subprocess, temporary files and evidence logging; not GUI end-to-end.",
+    "Three trials per operation; no broad statistical or side-channel claim.",
+    "Archived SOF hash does not independently establish the currently programmed image.",
+    "Completed Tcl output retained; timeout exceptions may not contain partial stdout."
+  ]
+}

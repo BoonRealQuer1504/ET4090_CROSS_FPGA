@@ -1,0 +1,24 @@
+Source log: results\hardware\p7\fault_hardware_gui_20261220_162151_506135.log
+PASS Hardware mode
+PASS Correct input
+PASS Exactly 17 cases
+PASS Terminal marker
+F01: PASS
+F02: PASS
+F03: PASS
+F04: PASS
+F05: PASS
+F06: PASS
+F07: PASS
+F08: PASS
+F09: PASS
+F10: PASS
+F11: PASS
+F12: PASS
+F13: PASS
+F14: PASS
+F15: PASS
+F16: PASS
+F17: PASS
+PASS HW07
+Exit status: 0

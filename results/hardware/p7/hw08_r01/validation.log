@@ -1,0 +1,7 @@
+FAIL Exact operation sequence
+PASS Hardware mode preserved
+FAIL System error distinguished from invalid
+FAIL Recovery without restart
+PASS Normal application exit
+FAIL HW08
+Exit status: 1

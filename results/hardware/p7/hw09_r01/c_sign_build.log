@@ -1,0 +1,4 @@
+PASS: Reference revision and tracked source
+PASS: HW09C C Reference build
+41200c7b53be4af05fd201a4999bcd3ba58e2261420cbfe1878a6bd14fd84407 *build/p7_hw09_r01/p7_ref_sign.exe
+Exit status: 0

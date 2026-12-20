@@ -1,0 +1,8 @@
+Profile: RSDPG-1-fast | SK=32 PK=54 SIG=11980 MSG=32
+Scope: FPGA-generated raw signatures; independent C verification
+PASS C01 original text expected=VALID actual=VALID c_return=1
+PASS C02 modified text expected=INVALID actual=INVALID c_return=0
+PASS C03 original image expected=VALID actual=VALID c_return=1
+PASS C04 modified image expected=INVALID actual=INVALID c_return=0
+PASS HW09B FPGA TO C 4/4
+Exit status: 0

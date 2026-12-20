@@ -1,0 +1,28 @@
+
+Dataset: text
+Original bytes: 10
+Modified bytes: 10
+Original digest: a606ee57e1bca0813c6dee0a53091442b6edb6a8408a3b081b1daceae0143cdc
+Modified digest: 1be8d559418f16b4e9462f8fa46330e87789897d500c88937929681d810b75c7
+Container SHA256: 900e709a0e12f8c28f3ef9c25d694ce3fd582bf4bf00c5d3a5bf8351b87f2085
+
+Dataset: image
+Original bytes: 473831
+Modified bytes: 473870
+Original digest: a6fb02225917f10b22156616f2fa03e2ff55ae67ff9934e1489efff401fb7765
+Modified digest: 1371a88cd41c7b3a142c7f1d3fc120fa369a30638749051ca45c9b5962e21441
+Container SHA256: 354df3ff6b477867e110fc5210dc9d68da3cdc21632892486423dcde6a4a50ce
+
+=== EXPORT PUBLIC TEST ARTIFACTS ===
+Saved: public_key.bin bytes: 54
+Saved: text_digest.bin bytes: 32
+Saved: text_modified_digest.bin bytes: 32
+Saved: text_fpga_signature.bin bytes: 11980
+Saved: image_digest.bin bytes: 32
+Saved: image_modified_digest.bin bytes: 32
+Saved: image_fpga_signature.bin bytes: 11980
+Public key fingerprint: 36f23e508d7974d789d5480c9842eb628350ec9ee63bd6e18aee41ca7377d356
+PASS HW09A ARTIFACT PREPARATION
+NO SECRET KEY EXPORTED
+NO FPGA TRANSACTIONS
+Exit status: 0

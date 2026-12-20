@@ -1,0 +1,16 @@
+=== CAPTURED GUI SEQUENCE ===
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SYSTEM ERROR
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SIGNATURE VALID
+GUI mode=HARDWARE status=BUSY
+GUI mode=HARDWARE status=SIGNATURE INVALID
+
+=== HW08 VALIDATION ===
+PASS Exact operation sequence
+PASS Hardware mode preserved
+PASS System error distinguished from invalid
+PASS Recovery in captured GUI session
+PASS Normal application exit
+PASS HW08
+Exit status: 0

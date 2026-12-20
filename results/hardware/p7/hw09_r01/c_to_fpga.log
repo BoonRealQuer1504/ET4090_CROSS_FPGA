@@ -1,0 +1,21 @@
+Mode: HARDWARE
+Signature source: CROSS C Reference
+Profile: 9
+FPGA operations: VERIFY ONLY
+Text signature SHA256: 31f98022073f3b038e5835cd63648f783b68377f8c53ac58c0e9581a52fd333d
+Image signature SHA256: f4ee9b958e7eea38254c2c9d2f46c5957c3b7a08c6896d72da3602576b1f033d
+
+=== C05 original text ===
+PASS C05 expected=VALID actual=VALID cycles=1145401 core_ms=22.908020 host_ms=26471
+
+=== C06 modified text ===
+PASS C06 expected=INVALID actual=INVALID cycles=1145415 core_ms=22.908300 host_ms=26678
+
+=== C07 original image ===
+PASS C07 expected=VALID actual=VALID cycles=1145396 core_ms=22.907920 host_ms=26882
+
+=== C08 modified image ===
+PASS C08 expected=INVALID actual=INVALID cycles=1145382 core_ms=22.907640 host_ms=26635
+
+PASS HW09C C TO FPGA 4/4
+Exit status: 0

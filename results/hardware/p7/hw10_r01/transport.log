@@ -1,0 +1,336 @@
+
+=== TX 01 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:16:58 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2w5dhdgo\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741920 core_ms=34.838400 host_ms=26936
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 02 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:17:27 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 dan50zn3\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145373 core_ms=22.907460 host_ms=26081
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0
+
+=== TX 03 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:17:54 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 9snu9gcl\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741960 core_ms=34.839200 host_ms=26791
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 04 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:18:22 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 eius7bou\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145412 core_ms=22.908240 host_ms=27208
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0
+
+=== TX 05 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:18:51 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 16b_y1ua\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741908 core_ms=34.838160 host_ms=27169
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 06 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:19:20 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 3lsr77ok\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145370 core_ms=22.907400 host_ms=25487
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0
+
+=== TX 07 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:19:47 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 p40a9suu\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741916 core_ms=34.838320 host_ms=26332
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 08 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:20:15 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 4wwgupro\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145377 core_ms=22.907540 host_ms=27467
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0
+
+=== TX 09 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:20:45 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 2b8sem35\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741981 core_ms=34.839620 host_ms=26125
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 10 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:21:12 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 l7jyr5bv\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145438 core_ms=22.908760 host_ms=25578
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0
+
+=== TX 11 sign ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:21:39 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl sign "C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\sk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\entropy.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\output.bin"
+Info: Quartus(args): sign {C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\sk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\entropy.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 hq6ounup\output.bin}
+PASS Virtual JTAG P6_ID
+DOWNLOAD 4096/11980 bytes
+DOWNLOAD 8192/11980 bytes
+RESULT SIGN profile=9 in=112 out=11980 verified=0 cycles=1741938 core_ms=34.838760 host_ms=25930
+PASS P7 SIGN TRANSPORT (not C-reference comparison)
+
+Tcl exit status: 0
+
+=== TX 12 verify ===
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Sun Dec 20 17:22:07 2026
+Info: Command: quartus_stp -t C:\FPGA\cross-fpga-de2-115\scripts\p7\p7_host.tcl verify "C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\pk.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\message.bin" "C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\signature.bin"
+Info: Quartus(args): verify {C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\pk.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\message.bin} {C:\Users\speci\AppData\Local\Temp\cross p7 sbu0mp26\signature.bin}
+PASS Virtual JTAG P6_ID
+UPLOAD 4096/12066 bytes
+UPLOAD 8192/12066 bytes
+RESULT VERIFY profile=9 in=12066 out=0 verified=1 cycles=1145369 core_ms=22.907380 host_ms=25580
+PASS P7 VERIFY VALID
+
+Tcl exit status: 0

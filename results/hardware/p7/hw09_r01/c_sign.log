@@ -1,0 +1,14 @@
+image_digest.bin: OK
+image_modified_digest.bin: OK
+public_key.bin: OK
+text_digest.bin: OK
+text_modified_digest.bin: OK
+Profile: RSDPG-1-fast | SK=32 PK=54 SIG=11980 MSG=32
+RNG: Windows BCryptGenRandom | raw signatures only | no FPGA
+PASS C SIGN text | self_valid=1 modified_valid=0 | rng_calls=2 rng_bytes=48
+PASS C SIGN image | self_valid=1 modified_valid=0 | rng_calls=2 rng_bytes=48
+PASS HW09C C SIGN 2/2 (C SELF-CHECKS; FPGA VERIFY PENDING)
+31f98022073f3b038e5835cd63648f783b68377f8c53ac58c0e9581a52fd333d *text_c_signature.bin
+f4ee9b958e7eea38254c2c9d2f46c5957c3b7a08c6896d72da3602576b1f033d *image_c_signature.bin
+PASS: C signature artifacts exported
+Exit status: 0
