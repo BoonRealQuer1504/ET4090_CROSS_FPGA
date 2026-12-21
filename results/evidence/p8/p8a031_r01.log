@@ -1,0 +1,46 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 06:55:01 on Dec 22,2026
+vlog -sv -work work ../../rtl/board/p8/cross_p8_bin2bcd.v ../../tb/board/p8/tb_cross_p8_bin2bcd.v 
+-- Compiling module cross_p8_bin2bcd
+-- Compiling module tb_cross_p8_bin2bcd
+
+Top level modules:
+	tb_cross_p8_bin2bcd
+End time: 06:55:01 on Dec 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop work.tb_cross_p8_bin2bcd -do "../../sim/scripts/run_p8a031.do" 
+# Start time: 06:55:02 on Dec 22,2026
+# Loading sv_std.std
+# Loading work.tb_cross_p8_bin2bcd
+# Loading work.cross_p8_bin2bcd
+# do ../../sim/scripts/run_p8a031.do
+# PASS T 1 zero value=0 bcd=0000000000 overflow=0
+# PASS T 2 one value=1 bcd=0000000001 overflow=0
+# PASS T 3 digit boundary 9 value=9 bcd=0000000009 overflow=0
+# PASS T 4 digit boundary 10 value=10 bcd=0000000010 overflow=0
+# PASS T 5 digit boundary 99 value=99 bcd=0000000099 overflow=0
+# PASS T 6 digit boundary 100 value=100 bcd=0000000100 overflow=0
+# PASS T 7 HW04 KEYGEN cycles value=5888 bcd=0000005888 overflow=0
+# PASS T 8 HW10 SIGN cycles example value=1741938 bcd=0001741938 overflow=0
+# PASS T 9 HW09 VERIFY cycles value=1145396 bcd=0001145396 overflow=0
+# PASS T10 maximum eight digits value=99999999 bcd=0099999999 overflow=0
+# PASS T11 first display overflow value=100000000 bcd=0100000000 overflow=1
+# PASS T12 nine digits value=999999999 bcd=0999999999 overflow=1
+# PASS T13 ten digits value=1000000000 bcd=1000000000 overflow=1
+# PASS T14 maximum uint32 value=4294967295 bcd=4294967295 overflow=1
+# PASS T15 ignores start while busy
+# PASS T16 reset aborts conversion
+# PASS T17 conversion after reset value=42 bcd=0000000042 overflow=0
+# PASS T18 deterministic random vectors 256/256
+# PASS P8A031 BIN2BCD 18/18
+# ** Note: $finish    : ../../tb/board/p8/tb_cross_p8_bin2bcd.v(131)
+#    Time: 185831 ns  Iteration: 0  Instance: /tb_cross_p8_bin2bcd
+# Break in Module tb_cross_p8_bin2bcd at ../../tb/board/p8/tb_cross_p8_bin2bcd.v line 131
+# Stopped at ../../tb/board/p8/tb_cross_p8_bin2bcd.v line 131
+# End time: 06:55:02 on Dec 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+Exit status: 0
