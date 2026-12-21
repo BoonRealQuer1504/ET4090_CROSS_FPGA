@@ -1,0 +1,51 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 06:24:24 on Dec 22,2026
+vlog -sv -work work ../../rtl/board/p8/cross_p8_led_status.v ../../tb/board/p8/tb_cross_p8_led_status.v 
+-- Compiling module cross_p8_led_status
+-- Compiling module tb_cross_p8_led_status
+
+Top level modules:
+	tb_cross_p8_led_status
+End time: 06:24:24 on Dec 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop work.tb_cross_p8_led_status -do "onerror {quit -code 1}; run -all; quit -code 0" 
+# Start time: 06:24:30 on Dec 22,2026
+# Loading sv_std.std
+# Loading work.tb_cross_p8_led_status
+# Loading work.cross_p8_led_status
+# onerror {quit -code 1}
+#  Warning: onerror command for use within macro
+#  run -all
+# PASS T01 reset
+# PASS T02 ready and heartbeat before toggle
+# PASS T03 heartbeat first toggle
+# PASS T04 heartbeat second toggle
+# PASS T05 KEYGEN active
+# PASS T06 KEYGEN done
+# PASS T07 pulse hold before expiration
+# PASS T08 hold expires result persists
+# PASS T09 SIGN clears previous result
+# PASS T10 SIGN stays visible while active
+# PASS T11 SIGN cannot assert VALID
+# PASS T12 configuration preserves snapshot
+# PASS T13 VERIFY active
+# PASS T14 VERIFY VALID
+# PASS T15 sticky finished does not recapture
+# PASS T16 VERIFY INVALID
+# PASS T17 error takes priority
+# PASS T18 unsupported opcode display
+# PASS T19 reset during active
+# PASS T20 no stale result after reset
+# PASS P8A02 LED STATUS 20/20
+# ** Note: $finish    : ../../tb/board/p8/tb_cross_p8_led_status.v(96)
+#    Time: 671 ns  Iteration: 0  Instance: /tb_cross_p8_led_status
+# Break in Module tb_cross_p8_led_status at ../../tb/board/p8/tb_cross_p8_led_status.v line 96
+# Stopped at ../../tb/board/p8/tb_cross_p8_led_status.v line 96
+#  quit -code 0
+# End time: 06:24:31 on Dec 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Exit status: 0
