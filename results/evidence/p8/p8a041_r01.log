@@ -1,0 +1,40 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 07:18:32 on Dec 22,2026
+vlog -sv -work work ../../rtl/board/p8/cross_p8_lcd_writer.v ../../tb/board/p8/tb_cross_p8_lcd_writer.v 
+-- Compiling module cross_p8_lcd_writer
+-- Compiling module tb_cross_p8_lcd_writer
+
+Top level modules:
+	tb_cross_p8_lcd_writer
+End time: 07:18:32 on Dec 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop work.tb_cross_p8_lcd_writer -do "../../sim/scripts/run_p8a041.do" 
+# Start time: 07:18:33 on Dec 22,2026
+# Loading sv_std.std
+# Loading work.tb_cross_p8_lcd_writer
+# Loading work.cross_p8_lcd_writer
+# do ../../sim/scripts/run_p8a041.do
+# PASS T 1 reset safe outputs
+# PASS T 2 eight initialization bytes, setup/pulse/hold and wait gaps
+# PASS T 3 startup request ignored and no external done during init
+# PASS T 4 DDRAM row 1 command
+# PASS T 5 ASCII C data and busy request ignored
+# PASS T 6 DDRAM row 2 command
+# PASS T 7 clear display long wait
+# PASS T 8 return home DB0 don't care long wait
+# PASS T 9 data 01 is not a clear command
+# PASS T10 idle and single-cycle done
+# PASS T11 reset aborts in-flight request
+# PASS T12 reinitialize and recover after reset
+# PASS P8A041 LCD WRITER 12/12
+# ** Note: $finish    : ../../tb/board/p8/tb_cross_p8_lcd_writer.v(168)
+#    Time: 7232 ns  Iteration: 0  Instance: /tb_cross_p8_lcd_writer
+# Break in Module tb_cross_p8_lcd_writer at ../../tb/board/p8/tb_cross_p8_lcd_writer.v line 168
+# Stopped at ../../tb/board/p8/tb_cross_p8_lcd_writer.v line 168
+# End time: 07:18:33 on Dec 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+Exit status: 0
