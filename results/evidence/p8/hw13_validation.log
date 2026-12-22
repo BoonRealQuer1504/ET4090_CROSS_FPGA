@@ -1,0 +1,14 @@
+PASS frozen R01 tracked sources unchanged
+PASS bitstream, GUI, nine RTL source hashes, generated top/QSF verified
+PASS ModelSim 9/9 regression logs; initial dashboard attempt preserved
+PASS GUI FIX01 12/12 MOCK + FIXTURE
+PASS Quartus reports: 124/124 pins, 30/30 positive slacks, Fmax 53.81 MHz; external timing NOT signed off
+PASS HW01 programming + smoke
+PASS HW09 28/28; 15/15 distinct valid cycle comparisons to R01; 10 mutations rejected
+PASS HW10 17/17 accepted run; earlier failed/incomplete attempt preserved
+PASS HW11 8/8 outer only
+PASS HW12 six hardware statuses and screenshot hashes; no mid-transaction disconnect claim
+PASS HW03 key sizes / HW04 HW07 container sizes (no secret read or export)
+WROTE results\evidence\p8\hw13_r02_acceptance.json
+PASS HW13.2 AUTOMATED EVIDENCE CHECKS (manual evidence review and Git freeze pending)
+Exit status: 0

@@ -1,0 +1,18 @@
+spark_hardware_20261222_133635_656937.log PASS
+mode=HARDWARE source=synthetic inner_spark_verify=NOT_EXECUTED
+scope=outer signature and verifier-local freshness; NOT full SPARK
+report_bytes=822 header_bytes=63 signature_bytes=11980 frame_bytes=12865 digest_bytes=32
+PASS S01 report mutation expected=OUTER_INVALID actual=OUTER_INVALID layer=BACKEND cycles=1145349 core_ms=22.906980 transport_ms=26426
+PASS S02 signature mutation expected=OUTER_INVALID actual=OUTER_INVALID layer=BACKEND cycles=1145363 core_ms=22.907260 transport_ms=26256
+PASS S03 nonce mismatch expected=CHALLENGE_MISMATCH actual=CHALLENGE_MISMATCH layer=FRESHNESS cycles=N/A core_ms=N/A transport_ms=N/A
+PASS S04 truncated frame expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT cycles=N/A core_ms=N/A transport_ms=N/A
+PASS S05 original outer frame expected=OUTER_VALID actual=OUTER_VALID layer=BACKEND cycles=1145363 core_ms=22.907260 transport_ms=27416
+PASS S06 replay same frame expected=NO_ACTIVE_CHALLENGE actual=NO_ACTIVE_CHALLENGE layer=FRESHNESS cycles=N/A core_ms=N/A transport_ms=N/A
+PASS S07 old frame in fresh session expected=CHALLENGE_MISMATCH actual=CHALLENGE_MISMATCH layer=FRESHNESS cycles=N/A core_ms=N/A transport_ms=N/A
+PASS S08 new challenge outer frame expected=OUTER_VALID actual=OUTER_VALID layer=BACKEND cycles=1145357 core_ms=22.907140 transport_ms=27463
+PASS P7 SPARK OUTER DEMO 8/8 mode=hardware inner_spark_verify=NOT_EXECUTED
+
+Exit status: 0
+
+PASS HW11 SPARK OUTER 8/8
+Exit status: 0

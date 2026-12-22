@@ -1,0 +1,12 @@
+test,operation,gui_cycles,core_ms_at_50mhz,host_ms,hex_cycles,gui_photo,board_photo,source
+HW03,KeyGen,5897,0.117940,363,5897,hw03_gui.webp,hw03_board.webp,manual screenshot transcription
+HW04,Sign text,1741953,34.839060,26900,1741953,hw04_gui.webp,hw04_sign_board.webp,manual screenshot transcription
+HW04,Self-Verify text,1145367,22.907340,26996,,hw04_gui.webp,,manual screenshot transcription
+HW05,Verify text valid,1145367,22.907340,27749,1145367,hw05_gui.webp,hw05_board.webp,manual screenshot transcription
+HW06,Verify text invalid,1145393,22.907860,25837,1145393,hw06_gui.webp,hw06_board.webp,manual screenshot transcription
+HW07,Sign image,1741956,34.839120,26614,1741956,hw07_sign_gui.webp,hw07_sign_board.webp,manual screenshot transcription
+HW07,Verify original image,1145404,22.908080,27124,1145404,hw07_valid_gui.webp,hw07_valid_board.webp,manual screenshot transcription
+HW07,Verify modified image,1145390,22.907800,26135,1145390,hw07_invalid_gui.webp,hw07_invalid_board.webp,manual screenshot transcription
+HW09,Case 18 reference Sign,1741975,34.839500,26677,1741975,hw09_v01_gui.webp,hw09_v01_sign_board.webp,manual screenshot transcription
+HW12,Recovered valid,1145367,22.907340,27291,,hw12_02_recovered_valid.webp,,manual screenshot transcription
+HW12,Recovered invalid,1145393,22.907860,26724,,hw12_03_recovered_invalid.webp,,manual screenshot transcription

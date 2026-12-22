@@ -1,0 +1,24 @@
+SHA256 e44ba7f41e566755c8ba16b216d250c8e67d632b05ded2f2dd0917f521d01383 rtl\board\p8\cross_p8_ctrl.v
+SHA256 98e9c0723fc11ec21ea16ab9cc3338e7564e2020953022efc55fca0563e0a9d8 rtl\board\p8\cross_p8_led_status.v
+SHA256 c643ab231e4a1be51a9b4754e0f335523fcd6eca7200a2e8ea0440b87c10b152 rtl\board\p8\cross_p8_bin2bcd.v
+SHA256 837c3bb343e845c62884d528e1ab9dd6f9365cb549854d5bb3125e17101f8274 rtl\board\p8\cross_p8_hex7seg.v
+SHA256 a6df15e981cb2ca84b420afcdbb87f0ad621b3f17dc7cbabae8742d960d65b28 rtl\board\p8\cross_p8_hex_display.v
+SHA256 dd92ea900f231213286d1233ba17f12771a8d9e9cac3771845c4d1e9f2010274 rtl\board\p8\cross_p8_lcd_writer.v
+SHA256 2b568377d21b2ef3d35056cdfe0512f897a0f28e5d4b7f1a11d3252d632a3334 rtl\board\p8\cross_p8_lcd_text.v
+SHA256 6546e4b2fb8e7d166ad294c8736d5845a9d396d0c695557179acd310f7ab2a02 rtl\board\p8\cross_p8_lcd_status.v
+SHA256 996aba1881224a930857ccaf4fa89f413fa9d256d7a356e066c7e3ecb90c5bc8 rtl\board\p8\cross_p8_dashboard.v
+PASS log p8a02_r01
+PASS log p8a031_r01
+PASS log p8a032_r01
+PASS log p8a033_r01
+PASS log p8a041_r01
+PASS log p8a042_r01
+PASS log p8a043_r01
+PASS log p8a051_fix01
+PASS log p8a052_r01
+CREATED rtl\board\p8\cross_p8_board_top.v
+CREATED results\evidence\p8\p8a053_pin_plan.csv
+PASS R01 frozen RTL unchanged; R02 telemetry-only controller
+PASS static pin audit: 47 existing + 77 new = 124 unique pins
+PASS static source audit: 64 unique Verilog files
+PENDING physical JP6/JP7 confirmation; no Quartus project generated

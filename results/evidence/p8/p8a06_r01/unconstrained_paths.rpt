@@ -1,0 +1,339 @@
++---------------------+
+; Unconstrained Paths ;
++---------------------+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 19    ; 19   ;
+; Unconstrained Input Port Paths  ; 71    ; 71   ;
+; Unconstrained Output Ports      ; 121   ; 121  ;
+; Unconstrained Output Port Paths ; 699   ; 699  ;
++---------------------------------+-------+------+
+
++----------------------------------------------------------------+
+; Clock Status Summary                                           ;
++---------------------+---------------------+------+-------------+
+; Target              ; Clock               ; Type ; Status      ;
++---------------------+---------------------+------+-------------+
+; CLOCK_50            ; clk                 ; Base ; Constrained ;
+; altera_reserved_tck ; altera_reserved_tck ; Base ; Constrained ;
++---------------------+---------------------+------+-------------+
+
++----------------+
+; Setup Analysis ;
++----------------+
++------------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                                  ;
++---------------------+--------------------------------------------------------------------------------------+
+; Input Port          ; Comment                                                                              ;
++---------------------+--------------------------------------------------------------------------------------+
+; KEY[0]              ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[0]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[1]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[2]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[3]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[4]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[5]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[6]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[7]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[8]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[9]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[10]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[11]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[12]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[13]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[14]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[15]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tdi ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tms ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++---------------------+--------------------------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                                  ;
++---------------------+---------------------------------------------------------------------------------------+
+; Output Port         ; Comment                                                                               ;
++---------------------+---------------------------------------------------------------------------------------+
+; HEX0[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[0]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[1]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[2]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[3]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[4]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[5]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[6]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[7]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_EN              ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_RS              ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[7]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[8]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[0]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[1]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[2]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[3]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[4]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[5]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[6]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[7]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[8]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[9]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[10]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[11]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[12]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[13]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[14]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[15]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[16]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[17]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[18]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[19]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_CE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[0]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[1]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[2]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[3]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[4]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[5]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[6]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[7]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[8]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[9]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[10]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[11]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[12]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[13]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[14]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[15]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_LB_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_OE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_UB_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_WE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tdo ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++---------------------+---------------------------------------------------------------------------------------+
+
++---------------+
+; Hold Analysis ;
++---------------+
++------------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                                  ;
++---------------------+--------------------------------------------------------------------------------------+
+; Input Port          ; Comment                                                                              ;
++---------------------+--------------------------------------------------------------------------------------+
+; KEY[0]              ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[0]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[1]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[2]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[3]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[4]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[5]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[6]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[7]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[8]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[9]          ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[10]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[11]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[12]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[13]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[14]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[15]         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tdi ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tms ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++---------------------+--------------------------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                                  ;
++---------------------+---------------------------------------------------------------------------------------+
+; Output Port         ; Comment                                                                               ;
++---------------------+---------------------------------------------------------------------------------------+
+; HEX0[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX1[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX2[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX3[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX4[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX5[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX6[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX7[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[0]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[1]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[2]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[3]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[4]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[5]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[6]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_DATA[7]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_EN              ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LCD_RS              ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[4]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[5]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[6]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[7]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDG[8]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[0]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[1]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[2]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; LEDR[3]             ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[0]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[1]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[2]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[3]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[4]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[5]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[6]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[7]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[8]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[9]        ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[10]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[11]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[12]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[13]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[14]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[15]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[16]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[17]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[18]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_ADDR[19]       ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_CE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[0]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[1]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[2]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[3]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[4]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[5]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[6]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[7]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[8]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[9]          ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[10]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[11]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[12]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[13]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[14]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_DQ[15]         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_LB_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_OE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_UB_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; SRAM_WE_N           ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; altera_reserved_tdo ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++---------------------+---------------------------------------------------------------------------------------+
+

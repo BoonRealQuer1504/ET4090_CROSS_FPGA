@@ -1,0 +1,22 @@
+=== FLOW STATUS AND RESOURCES ===
+; Flow Status                        ; Successful - Tue Dec 22 08:29:36 2026       ;
+; Total logic elements               ; 57,538 / 114,480 ( 50 % )                   ;
+; Total registers                    ; 25393                                       ;
+; Total pins                         ; 124 / 529 ( 23 % )                          ;
+; Total memory bits                  ; 1,789,341 / 3,981,312 ( 45 % )              ;
+; Embedded Multiplier 9-bit elements ; 25 / 532 ( 5 % )                            ;
+
+=== M9K BLOCKS ===
+; M9Ks                                        ; 268 / 432 ( 62 % )             ;
+
+=== FMAX ===
+; 53.81 MHz  ; 53.81 MHz       ; clk                 ;      ;
+; 132.14 MHz ; 132.14 MHz      ; altera_reserved_tck ;      ;
+; 59.11 MHz  ; 59.11 MHz       ; clk                 ;      ;
+; 147.45 MHz ; 147.45 MHz      ; altera_reserved_tck ;      ;
+
+=== CRITICAL WARNINGS AND ERRORS ===
+
+=== BITSTREAM ===
+-rw-r--r-- 1 Radagon 197609 3.4M Dec 22 08:29 build/p8a06_r01/project/output_files/cross_p8_board_top.sof
+fa0c442e634596de6fbe521d4e9ec1dd9583a4c2a0289110ef7c7b995fbd7b71 *build/p8a06_r01/project/output_files/cross_p8_board_top.sof

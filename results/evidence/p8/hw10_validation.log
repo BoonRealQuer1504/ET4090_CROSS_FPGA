@@ -1,0 +1,41 @@
+
+=== fault_hardware_gui_20261222_132506_626794.log ===
+All 17 cases: FAIL
+Hardware PASS marker: FAIL
+No FAIL/ERROR lines: FAIL
+LOG STATUS: INCOMPLETE OR FAIL
+
+=== fault_hardware_gui_20261222_132716_549507.log ===
+All 17 cases: PASS
+Hardware PASS marker: PASS
+No FAIL/ERROR lines: PASS
+LOG STATUS: PASS
+
+=== SELECTED ACCEPTANCE LOG ===
+fault_hardware_gui_20261222_132716_549507.log
+mode=hardware | application data mutation only
+input_kind=text input_bytes=10
+PASS F01 original data | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 26137 ms
+PASS F02 same signature replay (control) | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 26077 ms
+PASS F03 content bit flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 25841 ms
+PASS F04 content byte deletion | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 26172 ms
+PASS F05 content byte insertion | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 26236 ms
+PASS F06 content byte duplication | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 25581 ms
+PASS F07 digest bit flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 25745 ms
+PASS F08 signature first byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,420 | core: 22.908400 ms | host: 26094 ms
+PASS F09 signature middle byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 26211 ms
+PASS F10 signature last byte flip | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,416 | core: 22.908320 ms | host: 25921 ms
+PASS F11 wrong public key fingerprint | expected=KEY_MISMATCH actual=KEY_MISMATCH layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F12 wrong valid key with matching header | expected=INVALID actual=INVALID layer=BACKEND | FPGA cycles: 1,145,407 | core: 22.908140 ms | host: 25933 ms
+PASS F13 truncated signature container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F14 extra container byte | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F15 unsupported header version | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F16 opposite mode container | expected=FORMAT_REJECTED actual=FORMAT_REJECTED layer=PREFLIGHT | FPGA cycles / core / transport: N/A
+PASS F17 changed data signed again (control) | expected=VALID actual=VALID layer=BACKEND | FPGA cycles: 1,145,383 | core: 22.907660 ms | host: 26650 ms
+PASS P7 GUI FAULT LAB 17/17 mode=hardware executed=17 status=PASS
+
+Total logs: 2
+Passing logs: 1
+PASS HW10 FAULT LAB 17/17
+Saved: results\hardware\p8\hw10_r01\fault_hardware_gui_20261222_132716_549507.log
+Exit status: 0

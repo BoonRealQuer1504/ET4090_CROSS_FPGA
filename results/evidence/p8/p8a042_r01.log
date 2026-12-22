@@ -1,0 +1,42 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 07:23:42 on Dec 22,2026
+vlog -sv -work work ../../rtl/board/p8/cross_p8_lcd_writer.v ../../rtl/board/p8/cross_p8_lcd_text.v ../../tb/board/p8/tb_cross_p8_lcd_text.v 
+-- Compiling module cross_p8_lcd_writer
+-- Compiling module cross_p8_lcd_text
+-- Compiling module tb_cross_p8_lcd_text
+
+Top level modules:
+	tb_cross_p8_lcd_text
+End time: 07:23:42 on Dec 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop work.tb_cross_p8_lcd_text -do "../../sim/scripts/run_p8a042.do" 
+# Start time: 07:23:42 on Dec 22,2026
+# Loading sv_std.std
+# Loading work.tb_cross_p8_lcd_text
+# Loading work.cross_p8_lcd_text
+# Loading work.cross_p8_lcd_writer
+# do ../../sim/scripts/run_p8a042.do
+# PASS T 1 reset safe outputs
+# PASS T 2 initialization and startup backpressure
+# PASS T 3 frame accepted through valid-ready
+# PASS T 4 snapshot stable despite input changes and busy pulse
+# PASS T 5 34 ordered LCD bytes including row commands and spaces
+# PASS T 6 done after final byte execution and one cycle only
+# PASS T 7 idle no retransmission
+# PASS T 8 held valid accepted after busy backpressure
+# PASS T 9 successive frames preserve both rows and character order
+# PASS T10 reset aborts in-flight frame
+# PASS T11 reinitialization without stale frame
+# PASS T12 complete frame after reset
+# PASS P8A042 LCD TEXT 12/12
+# ** Note: $finish    : ../../tb/board/p8/tb_cross_p8_lcd_text.v(172)
+#    Time: 43972 ns  Iteration: 0  Instance: /tb_cross_p8_lcd_text
+# Break in Module tb_cross_p8_lcd_text at ../../tb/board/p8/tb_cross_p8_lcd_text.v line 172
+# Stopped at ../../tb/board/p8/tb_cross_p8_lcd_text.v line 172
+# End time: 07:23:42 on Dec 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+Exit status: 0

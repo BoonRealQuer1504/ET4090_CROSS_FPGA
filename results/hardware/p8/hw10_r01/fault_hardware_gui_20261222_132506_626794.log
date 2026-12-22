@@ -1,0 +1,3 @@
+mode=hardware | application data mutation only
+ERROR INPUT / STORAGE ERROR ValueError
+FAIL P7 GUI FAULT LAB 0/17 mode=hardware executed=0 status=INPUT / STORAGE ERROR

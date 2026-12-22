@@ -1,0 +1,265 @@
+{
+  "status": "PASS_AUTOMATED_EVIDENCE_CHECKS",
+  "baseline": "d27099e90941db8ca22b7a881aa49f18744560ca",
+  "head_before_freeze": "d046169e38b33ff48a7a843f48b9045c14e8517e",
+  "bitstream_sha256": "fa0c442e634596de6fbe521d4e9ec1dd9583a4c2a0289110ef7c7b995fbd7b71",
+  "gui_sha256_lf": "ed717adfdd9b86099c30e491dcd61021020dd9d6c07c8c15f509badfb1793ce5",
+  "modelsim_suites": 9,
+  "gui_mock_fixture_checks": 12,
+  "pins": 124,
+  "min_fmax_mhz": 53.81,
+  "logic_elements": 57538,
+  "dashboard_le": 934,
+  "registers": 25393,
+  "m9k": 268,
+  "slacks": [
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Setup",
+      "clock": "clk",
+      "slack_ns": "1.416",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Setup",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "46.216",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Hold",
+      "clock": "clk",
+      "slack_ns": "0.288",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Hold",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "0.404",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Recovery",
+      "clock": "clk",
+      "slack_ns": "7.599",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Recovery",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "97.859",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Removal",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "1.393",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Removal",
+      "clock": "clk",
+      "slack_ns": "1.943",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Minimum Pulse Width",
+      "clock": "clk",
+      "slack_ns": "9.416",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 85C",
+      "check": "Minimum Pulse Width",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "49.559",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Setup",
+      "clock": "clk",
+      "slack_ns": "3.082",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Setup",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "46.609",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Hold",
+      "clock": "clk",
+      "slack_ns": "0.302",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Hold",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "0.356",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Recovery",
+      "clock": "clk",
+      "slack_ns": "8.775",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Recovery",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "98.080",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Removal",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "1.282",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Removal",
+      "clock": "clk",
+      "slack_ns": "1.763",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Minimum Pulse Width",
+      "clock": "clk",
+      "slack_ns": "9.444",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Slow 1200mV 0C",
+      "check": "Minimum Pulse Width",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "49.491",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Setup",
+      "clock": "clk",
+      "slack_ns": "10.743",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Setup",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "48.468",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Hold",
+      "clock": "clk",
+      "slack_ns": "0.103",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Hold",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "0.183",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Recovery",
+      "clock": "clk",
+      "slack_ns": "13.595",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Recovery",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "98.877",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Removal",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "0.655",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Removal",
+      "clock": "clk",
+      "slack_ns": "0.907",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Minimum Pulse Width",
+      "clock": "clk",
+      "slack_ns": "9.199",
+      "tns_ns": "0.000"
+    },
+    {
+      "corner": "Fast 1200mV 0C",
+      "check": "Minimum Pulse Width",
+      "clock": "altera_reserved_tck",
+      "slack_ns": "49.303",
+      "tns_ns": "0.000"
+    }
+  ],
+  "vector_transactions": 28,
+  "valid_cycle_comparisons": 15,
+  "fault_cases": 17,
+  "spark_outer_cases": 8,
+  "recovery_states": [
+    [
+      "HARDWARE",
+      "BUSY"
+    ],
+    [
+      "HARDWARE",
+      "SYSTEM ERROR"
+    ],
+    [
+      "HARDWARE",
+      "BUSY"
+    ],
+    [
+      "HARDWARE",
+      "SIGNATURE VALID"
+    ],
+    [
+      "HARDWARE",
+      "BUSY"
+    ],
+    [
+      "HARDWARE",
+      "SIGNATURE INVALID"
+    ]
+  ],
+  "limitations": [
+    "HW02-HW08 display observations are manual; not established by automated log checks",
+    "HW10 first failed/incomplete attempt preserved; cause not inferred",
+    "HW12 recovery is GUI/host evidence, no direct post-recovery HEX evidence",
+    "external SRAM I/O timing and CDC not fully signed off",
+    "SPARK inner proof/network/TPM not executed",
+    "Bitstream file hash is checked, not a cryptographic readback of configured FPGA"
+  ]
+}

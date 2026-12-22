@@ -1,0 +1,1 @@
+fa0c442e634596de6fbe521d4e9ec1dd9583a4c2a0289110ef7c7b995fbd7b71 *build/p8a06_r01/project/output_files/cross_p8_board_top.sof
