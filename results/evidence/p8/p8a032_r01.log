@@ -1,0 +1,33 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+Start time: 07:00:18 on Dec 22,2026
+vlog -sv -work work ../../rtl/board/p8/cross_p8_hex7seg.v ../../tb/board/p8/tb_cross_p8_hex7seg.v 
+-- Compiling module cross_p8_hex7seg
+-- Compiling module tb_cross_p8_hex7seg
+
+Top level modules:
+	tb_cross_p8_hex7seg
+End time: 07:00:18 on Dec 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -onfinish stop work.tb_cross_p8_hex7seg -do "../../sim/scripts/run_p8a032.do" 
+# Start time: 07:00:20 on Dec 22,2026
+# Loading sv_std.std
+# Loading work.tb_cross_p8_hex7seg
+# Loading work.cross_p8_hex7seg
+# do ../../sim/scripts/run_p8a032.do
+# PASS T1 blank=0 dash=0 16/16
+# PASS T2 blank=0 dash=1 16/16
+# PASS T3 blank=1 dash=0 16/16
+# PASS T4 blank=1 dash=1 16/16
+# PASS T5 X/Z digit fallback 2/2
+# PASS P8A032 HEX7SEG 66/66
+# ** Note: $finish    : ../../tb/board/p8/tb_cross_p8_hex7seg.v(65)
+#    Time: 66 ns  Iteration: 0  Instance: /tb_cross_p8_hex7seg
+# Break in Module tb_cross_p8_hex7seg at ../../tb/board/p8/tb_cross_p8_hex7seg.v line 65
+# Stopped at ../../tb/board/p8/tb_cross_p8_hex7seg.v line 65
+# End time: 07:00:20 on Dec 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+Exit status: 0
